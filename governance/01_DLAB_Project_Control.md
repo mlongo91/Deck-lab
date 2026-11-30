@@ -1,6 +1,6 @@
 # Deck Lab iOS — Project Control Document
 
-**Version:** 0.2 · **Status:** PROPOSED · **Date:** 30 Nov 2026 · **Owner:** repo owner (`mlongo91`)
+**Version:** 0.3 · **Status:** APPROVED · **Date:** 30 Nov 2026 · **Owner:** repo owner (`mlongo91`)
 
 This is the framework's combined control document, used because the project is *Lightweight / personal*. Split it into separate artifacts when the project becomes *Team operational* (at App Store submission, see D-04).
 
@@ -35,6 +35,8 @@ Knowledge-state labels used below: **[F]** fact verified in this repo · **[I]**
   - Moxfield `api2.moxfield.com/v3/...` and `/v2/decks/all/7HGwyHiwzE27ue2Jadlwdg` both returned **HTTP 403** from `server: cloudflare` with an "Attention Required! | Cloudflare" HTML page. Moxfield's bot protection blocks automated API clients.
   - Archidekt `archidekt.com/api/decks/6182278/` returned **HTTP 200** `application/json` (`server: nginx`), with deck `"Golgari Elf Tribal"`, `"deckFormat":3` and `"private":false`. Archidekt's public API works without credentials.
 - **[F] E-02 (30 Nov 2026):** the owner uploaded the full Archidekt JSON for deck 6182278 (245 KB) and it was profiled here. The field map is in §5.1.
+- **[F] E-03 (owner's screen recording, 29 Nov 2026, Safari on the Mac, deck "Wyleth"):** Moxfield's *Share → Copy URL* produces `https://moxfield.com/decks/<id>`. *More → Export* opens "Export Options" with **Copy for Moxfield / Copy for Arena / Copy for MTGO / Copy Plain Text**. The "Copy for Moxfield" text puts the commander on the first line as `1 Wyleth, Soul of Steel (CMR) 362 *F*` (`*F*` marks a foil, not the commander). This deck also has a **60-card Sideboard**.
+- **[I] Parser gap found from E-03:** `parseDecklist()` identifies the commander only from `*CMDR*`, a `[Commander]` tag or a `//Commander` header. A Moxfield export uses none of these, so the commander isn't detected from the text alone. Whether the export separates the sideboard is **[U]**. If it doesn't, the 60 sideboard cards would be imported as main-deck cards (160 total). Evidence needed: the exact copied text (next action).
 - **[I]** The app's native HTTP would get the same Moxfield 403 as curl did. Getting around Cloudflare (browser impersonation, scraping through a hidden web view) would bypass the site's access control. That's rejected as a matter of principle, not just for technical risk.
 
 ## 3. Working agreement (project-specific)
@@ -52,7 +54,7 @@ Follows framework §2–§3 in full. For this project specifically:
 |---|---|---|---|---|
 | REQ-IMP-01 | Paste a decklist (current behavior) | owner | accepted | T-01 |
 | REQ-IMP-02 | Open a `.txt`/`.dek` decklist from Files, or via "Open in Deck Lab" | owner | accepted | T-02 |
-| REQ-IMP-03 | Paste or share a **Moxfield** deck URL and import it | owner | **blocked by E-01. Owner decision needed: OQ-02** | T-03 |
+| REQ-IMP-03 | **(revised by D-10)** A pasted or shared Moxfield URL is recognized and the user is guided to More → Export → Copy for Moxfield/Plain Text; the copied text imports through REQ-IMP-01/05. Upgrade to direct import if Moxfield grants API access | owner | accepted | T-03 |
 | REQ-IMP-04 | Paste or share an **Archidekt** deck URL and import it | owner | accepted; feasible (E-01); contract C-ARCH-01 drafted (E-02) | T-04 |
 | REQ-IMP-05 | Receive a deck (text or URL) shared to Deck Lab from another app's share sheet | owner | accepted | T-05 |
 | REQ-IMP-06 | A failed import shows a specific reason (private deck, not found, offline, unsupported site) and never leaves a half-loaded deck | AI (framework §7.4) | proposed | T-06 |
@@ -124,7 +126,8 @@ Expected result for the fixture: 80 entries, total quantity **100**, commander *
 | D-06 | 30 Nov 2026 | Exception to framework §4.1: version numbers go inside the document, not in the filename | git keeps the version history; renaming files breaks links | Versioned filenames |
 | D-07 | 30 Nov 2026 | App name **Deck Lab**, bundle ID **`io.github.mlongo91.decklab`** (owner-approved) | Resolves OQ-03 | — |
 | D-08 | 30 Nov 2026 | Start with a **free Apple ID (Personal Team)** instead of the paid Developer Program (owner decision) | No cost while proving the app works | Paid enrollment now |
-| D-PENDING-01 | — | Approve the §5 architecture | needs the owner | — |
+| D-09 | 30 Nov 2026 | **§5 architecture approved** by the owner (closes D-PENDING-01) | — | — |
+| D-10 | 30 Nov 2026 | Moxfield handled by **option (a)**: the app recognizes a Moxfield link and guides the user to Moxfield's text export. API access is requested separately; the AI drafts the request and the owner sends it. Inferred from the owner's reply, which asked how to request access and included a recording of the export flow | Moxfield blocks API clients (E-01) | (b) defer; (c) bypass Cloudflare, rejected |
 
 ## 7. Issue / lesson log
 
@@ -138,7 +141,7 @@ Expected result for the fixture: 80 entries, total quantity **100**, commander *
 |---|---|---|---|
 | OQ-01 | **Resolved by D-08 (free tier).** Consequences: installs expire after 7 days and must be reinstalled from Xcode; no TestFlight; **no App Store release until paid enrollment** (the objective's App Store step is deferred, not dropped) | owner | — |
 | R-03 | [U] A free Personal Team may not be allowed to use **App Groups**, which the planned share extension (REQ-IMP-05) relies on. The first Mac build will show whether it's allowed. Fallback: the extension passes the shared URL to the app through a custom `decklab://` link | AI | Share-sheet import may need the fallback design, or may have to wait for paid enrollment |
-| OQ-02 | **Moxfield blocks API access (E-01).** Options: **(a, recommended)** when a Moxfield link is pasted or shared, the app recognizes it and shows a 2-step guide to Moxfield's text export (More → Export → Copy plain text), which then imports through REQ-IMP-01/05; in parallel the owner asks Moxfield for API access, and REQ-IMP-03 is upgraded if they grant it. **(b)** Defer Moxfield entirely. **(c)** Bypass Cloudflare: rejected (bypasses the site's access control; would break unpredictably) | owner | Changes an accepted requirement, so the owner must decide |
+| OQ-02 | **Resolved by D-10 (option a).** History: Moxfield blocks API access (E-01). Options: **(a, recommended)** when a Moxfield link is pasted or shared, the app recognizes it and shows a 2-step guide to Moxfield's text export (More → Export → Copy plain text), which then imports through REQ-IMP-01/05; in parallel the owner asks Moxfield for API access, and REQ-IMP-03 is upgraded if they grant it. **(b)** Defer Moxfield entirely. **(c)** Bypass Cloudflare: rejected (bypasses the site's access control; would break unpredictably) | owner | Changes an accepted requirement, so the owner must decide |
 | OQ-03 | **Resolved by D-07** | owner | — |
 | OQ-04 | Moving saved decks from the Safari Home Screen version into the app: storage is separate, so they won't carry over automatically | owner | Users lose saved decks unless an export/import feature is added |
 | R-01 | Apple guideline 4.2 ("minimum functionality") can reject apps that look like a web wrapper | AI | Mitigated by the share extension, file handling and offline data |
