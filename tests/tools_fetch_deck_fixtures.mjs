@@ -27,6 +27,14 @@ for (const [id, deck] of Object.entries(decks)){
   const estimate = await estimateBracket(deck);
   const combos = await findMyCombos(deck);
   const edhrec = await fetchCommanderPage(deck.commanders.map(e => e.name));
-  writeFileSync(new URL("./fixtures/decks/" + id + ".json", import.meta.url), JSON.stringify({ _source: "Scryfall + Commander Spellbook live, " + new Date().toISOString().slice(0, 10), deck, cards, spellbook: { estimate, combos }, edhrec }, null, 1));
-  console.log(id, "cards", cards.length, "| SB tag", estimate.tag, "| SB combos in deck", estimate.combos.length, "| almost", combos.almost.length, "| included", combos.included.length, "| EDHREC decks", edhrec && edhrec.numDecks, "cards", edhrec && edhrec.cards.length);
+  // Candidate pool for recommendation tests: EDHREC cards + missing combo pieces not already in the deck.
+  const have = new Set(cards.map(c => c.name));
+  const pool = [...new Set([...(edhrec ? edhrec.cards.map(c => c.name) : []), ...combos.almost.flatMap(c => c.missing)])].filter(n => !have.has(n));
+  const candidates = [];
+  for (let i = 0; i < pool.length; i += 75){
+    const r = await request("https://api.scryfall.com/cards/collection", { json: { identifiers: pool.slice(i, i + 75).map(n => ({ name: frontName(n) })) } });
+    candidates.push(...r.data.data.map(keep)); await new Promise(r => setTimeout(r, 150));
+  }
+  writeFileSync(new URL("./fixtures/decks/" + id + ".json", import.meta.url), JSON.stringify({ _source: "Scryfall + Commander Spellbook + EDHREC live, " + new Date().toISOString().slice(0, 10), deck, cards, candidates, spellbook: { estimate, combos }, edhrec }));
+  console.log(id, "cards", cards.length, "| SB tag", estimate.tag, "| SB combos in deck", estimate.combos.length, "| almost", combos.almost.length, "| included", combos.included.length, "| EDHREC decks", edhrec && edhrec.numDecks, "cards", edhrec && edhrec.cards.length, "| candidates", candidates.length);
 }

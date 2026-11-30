@@ -19,3 +19,16 @@ export function deckFixture(id){
 export const ROLES_JSON = JSON.parse(readFileSync(new URL("../app/data/roles.json", import.meta.url), "utf8"));
 export const BRACKETS = JSON.parse(readFileSync(new URL("../app/data/brackets.json", import.meta.url), "utf8"));
 export const STYLES = JSON.parse(readFileSync(new URL("../app/data/styles.json", import.meta.url), "utf8"));
+export const RECSET = JSON.parse(readFileSync(new URL("../app/data/recommend.json", import.meta.url), "utf8"));
+/** Full analysis + recommendation inputs for a reference deck fixture. */
+export async function recSetup(id){
+  const { roleIndex } = await import("../app/engine/roles.js");
+  const { analyze } = await import("../app/engine/analyze.js");
+  const f = JSON.parse(fixture("decks/" + id + ".json"));
+  const cards = indexCards(f.cards.map(normalizeCard));
+  const candidates = indexCards(f.candidates.map(normalizeCard));
+  const ri = roleIndex(ROLES_JSON);
+  const analysis = analyze({ deck: f.deck, cards, roleIndex: ri, spellbook: f.spellbook.estimate, bracketRules: BRACKETS, styleCatalog: STYLES, edhrec: f.edhrec });
+  return { analysis, deckCards: cards, candidates, roleIndex: ri, edhrec: f.edhrec, almostCombos: f.spellbook.combos.almost, rules: BRACKETS, settings: RECSET, catalog: STYLES, creatureTypes: CREATURE_TYPES };
+}
+export const CREATURE_TYPES = JSON.parse(readFileSync(new URL("../app/data/creature-types.json", import.meta.url), "utf8")).types;

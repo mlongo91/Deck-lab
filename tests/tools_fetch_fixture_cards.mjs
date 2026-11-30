@@ -10,7 +10,7 @@ const NAMES = [
   "Shorikai, Genesis Engine","Parhelion II","Hearthhull, the Worldseed","Westvale Abbey","Daretti, Scrap Savant","Jace, the Mind Sculptor","Delver of Secrets",
   "Relentless Rats","Seven Dwarves","Sol Ring","Demonic Tutor","Counterspell","Mana Crypt","Forest","Swamp","Plains","Snow-Covered Forest","Llanowar Elves",
   "Kitchen Finks","Brazen Borrower","Lurrus of the Dream-Den","Wear // Tear","Lightning Bolt","Opt","Krark, the Thumbless","Sakashima of a Thousand Faces",
-  "Armageddon","Time Warp","Temporal Manipulation","Capture of Jingzhou","Thassa's Oracle","Demonic Consultation","Rhystic Study","Smothering Tithe","Cyclonic Rift","Exquisite Blood","Sanguine Bond","Kiki-Jiki, Mirror Breaker","Zealous Conscripts","Cultivate","Swords to Plowshares","Blood Moon"
+  "Armageddon","Time Warp","Temporal Manipulation","Capture of Jingzhou","Thassa's Oracle","Demonic Consultation","Rhystic Study","Smothering Tithe","Cyclonic Rift","Exquisite Blood","Sanguine Bond","Kiki-Jiki, Mirror Breaker","Zealous Conscripts","Cultivate","Swords to Plowshares","Blood Moon","Avenger of Zendikar","Elvish Archdruid","Llanowar Elves"
 ];
 const keep = r => { const o = {}; for (const k of ["object","id","oracle_id","name","layout","type_line","oracle_text","mana_cost","cmc","power","toughness","color_identity","keywords","game_changer","edhrec_rank"]) if (r[k] !== undefined) o[k] = r[k];
   o.legalities = { commander: r.legalities.commander }; if (r.card_faces) o.card_faces = r.card_faces.map(f => ({ name:f.name, type_line:f.type_line, oracle_text:f.oracle_text, mana_cost:f.mana_cost, power:f.power, toughness:f.toughness })); return o; };

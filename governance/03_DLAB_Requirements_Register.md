@@ -25,6 +25,10 @@ Built and tested: **BRK-01 to BRK-06, DAT-04** (roles.json plus weekly workflow)
 
 Built and tested: **STY-01** (17 styles + Kindred in `styles.json`; validation 13/17 top-1, 17/17 top-2 on deck evidence alone; Spellslinger has no validation deck yet), **STY-02, STY-03, STY-04, STY-05**, and the EDHREC adapter. Evidence: `npm test` 47/47, `npm run test:live` 9/9.
 
+## Status after M4 (30 Nov 2026, cloud)
+
+Built and tested: **REC-01 to REC-07** (`engine/recommend.js`, `data/recommend.json`), IMP-03 at the engine/adapter level (`sources/archidekt.js`, live), and `app/pipeline.js` (sources → engine, failing gracefully). Evidence: `npm test` 56/56, `npm run test:live` 12/12, including end-to-end runs on the owner's Archidekt link and Moxfield text. REC-06 is proven by applying the suggested swaps and re-grading: both owner decks reach Bracket 2. NF-02 timing in the cloud: 4.8 s cold analysis plus 5.0 s cold recommendations; 0.4 s cached. Device timing is pending (M7).
+
 ## O1 — Import (iOS)
 
 | ID | P | Requirement | Acceptance test |
@@ -79,7 +83,7 @@ Built and tested: **STY-01** (17 styles + Kindred in `styles.json`; validation 1
 | REC-02 | M | Candidate sources: EDHREC commander card lists (synergy, inclusion), Spellbook `almostIncluded` (combo completions), and Scryfall role searches within the color identity | — |
 | REC-03 | M | Every candidate is re-validated: commander-legal, color identity, not already in the deck, budget, **and bracket impact** (is it a Game Changer, does it complete a combo, would it push the deck past the target) | Nothing shown breaks a filter |
 | REC-04 | M | Every recommendation shows its reason and source | Review |
-| REC-05 | M | Cuts: low EDHREC inclusion and synergy, no role, off-style (e.g. a type payoff with no matching creatures), with the reason given | Avenger of Zendikar is flagged in a deck with no Plants |
+| REC-05 | M | Cuts: low EDHREC inclusion and synergy, no role, off-style (e.g. a type payoff with no matching creatures), with the reason given | **(revised, D-21)** A kindred payoff for a type the deck lacks is flagged (Elvish Archdruid with no Elves); a card that makes its own tokens of that type isn't (Avenger of Zendikar makes Plants); a type lord in its own kindred deck isn't (Imperious Perfect in Lathril) |
 | REC-06 | M | "Move down" goal: name the cards responsible for the higher bracket and suggest replacements that keep the same role | B4 deck → B3 plan |
 | REC-07 | S | Swap pairs (cut X → add Y) that keep the deck at 100 cards | — |
 | REC-08 | L | AI-written narrative (D-17, deferred). The engine exposes a structured summary it could consume | — |

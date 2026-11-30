@@ -6,7 +6,7 @@
 | Owner | Repo owner (`mlongo91`) — accountable human owner |
 | Governing framework | AI-Assisted Project Development Framework v1.0 (29 Nov 2026) |
 | Project class | Lightweight / personal → **Team operational at App Store submission** |
-| Current state | **APPROVED** (D-20). **M1–M3 BUILT + TESTED in the cloud** (30 Nov 2026): import, rules, card roles, bracket, play style, plus the Scryfall/Spellbook/EDHREC adapters. 47 offline + 9 live tests pass |
+| Current state | **APPROVED** (D-20). **M1–M4 BUILT + TESTED in the cloud** (30 Nov 2026): the whole analysis engine and the pipeline (import → rules → roles → bracket → style → recommendations). 56 offline + 12 live tests pass |
 | Web app baseline | **build 18** on `main` ("Archidekt link import + MTGO/Moxfield commander fix"). Pages deploy **confirmed live** (E-05). **Build 19** (Archidekt diagnostics + export fallback) prepared on branch |
 | Latest iOS release | none |
 | App identity | Deck Lab · `io.github.mlongo91.decklab` · free Personal Team (D-07, D-08) |
@@ -29,13 +29,13 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Open gates
 
-1. M4: recommendations (all goals, REC-01–REC-07).
-2. WebKit/Safari compatibility is checked on the device in M6.
-3. R-05: Spellbook's E/P/S letters aren't mapped. A Spellslinger validation deck is still missing.
+1. M5: the UI (import → overview → tabs → goal picker), with Playwright screenshots for owner review.
+2. Owner to confirm D-21 (REC-05 test correction).
+3. WebKit/Safari compatibility is checked on the device in M6. R-05 (Spellbook E/P/S letters) is open; there's no Spellslinger validation deck yet.
 
 ## Next action
 
-**AI:** Start M4 (goal-driven recommendations). No owner action needed until the M5 screenshots. **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
+**AI:** Start M5 (UI). **Owner:** review the M5 screenshots when they're sent. **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
 
 ## Fresh-session handoff prompt
 

@@ -1583,6 +1583,74 @@
    "legalities": {
     "commander": "legal"
    }
+  },
+  {
+   "object": "card",
+   "id": "c6f1e60f-a195-4590-80b0-86767de6c423",
+   "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+   "name": "Avenger of Zendikar",
+   "layout": "normal",
+   "type_line": "Creature — Elemental",
+   "oracle_text": "When this creature enters, create a 0/1 green Plant creature token for each land you control.\nLandfall — Whenever a land you control enters, you may put a +1/+1 counter on each Plant creature you control.",
+   "mana_cost": "{5}{G}{G}",
+   "cmc": 7,
+   "power": "5",
+   "toughness": "5",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Landfall"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 304,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "006ff5a3-355b-4a7d-b402-bb3c8d32a585",
+   "oracle_id": "6e2c2423-d854-4478-99e6-64f29851f026",
+   "name": "Elvish Archdruid",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Other Elf creatures you control get +1/+1.\n{T}: Add {G} for each Elf you control.",
+   "mana_cost": "{1}{G}{G}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 897,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd",
+   "oracle_id": "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+   "name": "Llanowar Elves",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {G}.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 54,
+   "legalities": {
+    "commander": "legal"
+   }
   }
  ]
 }
