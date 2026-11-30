@@ -47,6 +47,8 @@ export function scoreCuts({ analysis, deckCards: cards, edhrec, settings, topSty
   for (const e of deck.main){
     const c = cards.get(e.name); if (!c || cmdr.has(norm(c.name))) continue;
     if (c.front.types.includes("land")) continue;
+    // A kindred deck's own creatures are the plan, not cuts (e.g. Eladamri in an Elf deck).
+    if (topStyle && topStyle.kindredType && c.front.subtypeWords.includes(topStyle.kindredType.toLowerCase())) continue;
     const r = roles.byCard[c.name] || [];
     const s = stats.get(norm(c.name));
     const reasons = []; let score = 0;
@@ -94,11 +96,11 @@ export function kindredMismatch(card, typeCounts, matcher){
     if (/^\s*(creatures?\s+)?(you control|spells?|cards?|creature spells?|permanents?)/i.test(after) || /(each|other|another|for each|number of)\s+$/i.test(before))
       found.add(matcher.typeOf(m[1]));
   }
+  // "Elf or Berserker": fine if ANY of the named types is well represented.
+  if ([...found].some(T => (typeCounts.get(T.toLowerCase()) || 0) >= 3)) return null;
   for (const T of found){
     const tl = T.toLowerCase();
-    if (card.front.subtypeWords.includes(tl) && found.size === 1 && (typeCounts.get(tl) || 0) >= 2) return null;
     const own = (typeCounts.get(tl) || 0);
-    if (own >= 3) continue;
     if (new RegExp("create[^.]*\\b" + T + "\\b[^.]*token", "i").test(text)) continue;   // makes its own (e.g. Avenger of Zendikar)
     return "a " + T + " payoff, and the deck has " + own + " " + (own === 1 ? T : pluralType(T));
   }
@@ -173,7 +175,7 @@ export function recommend({ goal, analysis, deckCards, candidates, roleIndex, ed
   // ---- goal-specific selection ----
   let adds = [], cuts = [];
   const L = settings.limits;
-  const allCuts = scoreCuts({ analysis, deckCards, edhrec, matcher, settings, topStyle: chosenStyle ? { signals: styleSignals } : null });
+  const allCuts = scoreCuts({ analysis, deckCards, edhrec, matcher, settings, topStyle: chosenStyle ? { signals: styleSignals, kindredType } : null });
   const byScore = (a, b) => b.score - a.score;
 
   if (goal.id === "improve"){

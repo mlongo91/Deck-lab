@@ -60,3 +60,10 @@ test("EDHREC slug and parser", () => {
   assert.equal(e.themes[0].slug, "elves"); assert.ok(e.cards.length > 200); assert.ok(e.numDecks > 1000);
   assert.ok(e.cards.every(c => c.inclusion == null || (c.inclusion > 0 && c.inclusion <= 1)));
 });
+
+test("EDHREC themes alone never name a style (needs deck evidence)", () => {
+  const f = deckFixture("lathril");
+  const deck = { ...f.deck, main: [{ name: "Forest", qty: 99 }] };
+  const a = analyze({ deck, cards: f.cards, roleIndex: idx, spellbook: null, bracketRules: BRACKETS, styleCatalog: STYLES, edhrec: f.edhrec });
+  assert.deepEqual(a.style.styles, []);
+});

@@ -6,7 +6,7 @@
 | Owner | Repo owner (`mlongo91`) — accountable human owner |
 | Governing framework | AI-Assisted Project Development Framework v1.0 (29 Nov 2026) |
 | Project class | Lightweight / personal → **Team operational at App Store submission** |
-| Current state | **APPROVED** (D-20). **M1–M4 BUILT + TESTED in the cloud** (30 Nov 2026): the whole analysis engine and the pipeline (import → rules → roles → bracket → style → recommendations). 56 offline + 12 live tests pass |
+| Current state | **APPROVED** (D-20). **M1–M5 BUILT + TESTED in the cloud** (30 Nov 2026): the engine, pipeline and UI. 57 offline + 12 live tests; 14-screen iPhone-size UI run with 0 errors. **Awaiting owner review of the M5 screenshots** |
 | Web app baseline | **build 18** on `main` ("Archidekt link import + MTGO/Moxfield commander fix"). Pages deploy **confirmed live** (E-05). **Build 19** (Archidekt diagnostics + export fallback) prepared on branch |
 | Latest iOS release | none |
 | App identity | Deck Lab · `io.github.mlongo91.decklab` · free Personal Team (D-07, D-08) |
@@ -29,13 +29,14 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Open gates
 
-1. M5: the UI (import → overview → tabs → goal picker), with Playwright screenshots for owner review.
+1. **Owner review of the M5 screenshots** (sent 30 Nov 2026); any changes before M6.
 2. Owner to confirm D-21 (REC-05 test correction).
-3. WebKit/Safari compatibility is checked on the device in M6. R-05 (Spellbook E/P/S letters) is open; there's no Spellslinger validation deck yet.
+3. M6 on the Mac: Capacitor iOS shell, signing (free Personal Team), native HTTP, file open, share extension (R-03: App Groups on the free tier).
+4. Open: R-05 (Spellbook E/P/S letters); no Spellslinger validation deck yet.
 
 ## Next action
 
-**AI:** Start M5 (UI). **Owner:** review the M5 screenshots when they're sent. **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
+**Owner:** Review the screenshots and reply with changes or "approved". **AI then:** prepares the M6 step-by-step Mac guide (Capacitor + Xcode 27.2). **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
 
 ## Fresh-session handoff prompt
 

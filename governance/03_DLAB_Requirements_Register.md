@@ -29,6 +29,11 @@ Built and tested: **STY-01** (17 styles + Kindred in `styles.json`; validation 1
 
 Built and tested: **REC-01 to REC-07** (`engine/recommend.js`, `data/recommend.json`), IMP-03 at the engine/adapter level (`sources/archidekt.js`, live), and `app/pipeline.js` (sources → engine, failing gracefully). Evidence: `npm test` 56/56, `npm run test:live` 12/12, including end-to-end runs on the owner's Archidekt link and Moxfield text. REC-06 is proven by applying the suggested swaps and re-grading: both owner decks reach Bracket 2. NF-02 timing in the cloud: 4.8 s cold analysis plus 5.0 s cold recommendations; 0.4 s cached. Device timing is pending (M7).
 
+## Status after M5 (30 Nov 2026, cloud)
+
+Built: the UI under `app/` (`index.html`, `ui/main.js`, `ui/dom.js`, `ui/styles.css`) and the platform layer (`platform/storage.js`: Preferences/localStorage for saved decks, IndexedDB for the cache, deck export/import; `platform/share.js`: the inbound-deck hook for M6). Screens: import (paste, open file, saved decks), commander picker (including partner pairs), and tabs for overview, legality (with CR citations), bracket (reasons, combos, Spellbook second opinion, caveats), style (confidence, evidence, EDHREC themes), improve (goal, target, style, budget → swaps/adds/cuts) and deck (grouped, with roles), plus a card sheet. The footer carries the Fan Content Policy notice and source credits (DAT-06).
+Evidence: `tests/ui/screens.mjs` drives the real app in headless Chromium at 390×844: 14 screens, 0 page errors, no horizontal overflow, dark and light. `npm test` 57/57. Partly met: **NF-01**; **NF-06** (labels, roles and focus states are in place; VoiceOver and Dynamic Type need the device); **RUL-10** (UI copy says "assessment", not fact). Device-only items remain for M6–M7.
+
 ## O1 — Import (iOS)
 
 | ID | P | Requirement | Acceptance test |

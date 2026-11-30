@@ -1,5 +1,5 @@
 {
- "_doc": "Play-style catalog (STY-01) as data. Each signal reads a deck feature (a role count from engine/roles.js, or a derived feature: attach = equipment+aura, spells = instant+sorcery, combos = Spellbook combos in the deck, lowCurve = 1 if average nonland MV <= 3, highCurve = 1 if >= 4). A signal contributes weight x clamp((value - base) / (target - base), 0, 1); 'base' is roughly what an ordinary deck already has, so generic staples don't create a style. 'edhrec' lists EDHREC theme slugs that count as prior evidence for the style. Tribal (kindred) is scored by engine/style.js from creature types. A style may declare 'require': {f, min}; if the deck has less, the style's deck score is multiplied by 0.25 (e.g. Aggro and Go-wide need creatures). Derived feature enchantment-nonaura = enchantment - aura (Auras are counted by Voltron).",
+ "_doc": "Play-style catalog (STY-01) as data. Each signal reads a deck feature (a role count from engine/roles.js, or a derived feature: attach = equipment+aura, spells = instant+sorcery, combos = Spellbook combos in the deck, lowCurve = 1 if average nonland MV <= 3, highCurve = 1 if >= 4). A signal contributes weight x clamp((value - base) / (target - base), 0, 1); 'base' is roughly what an ordinary deck already has, so generic staples don't create a style. 'edhrec' lists EDHREC theme slugs that count as prior evidence for the style. Tribal (kindred) is scored by engine/style.js from creature types. A style may declare 'require': {f, min}; if the deck has less, the style's deck score is multiplied by 0.25 (e.g. Aggro and Go-wide need creatures). Derived feature enchantment-nonaura = enchantment - aura (Auras are counted by Voltron). minDeckScore: a style is only reported if the deck's own cards score at least this much (EDHREC themes alone never name a style).",
  "version": "2026-11-30",
  "blend": {
   "deck": 0.75,
@@ -461,5 +461,6 @@
     "min": 3
    }
   }
- ]
+ ],
+ "minDeckScore": 0.15
 }

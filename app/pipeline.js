@@ -5,6 +5,7 @@
 
 import { detectSource, importText, archidektToDeck, ImportError, MOXFIELD_GUIDE } from "./engine/importers.js";
 import { analyze } from "./engine/analyze.js";
+import { eligibleCommander } from "./engine/rules.js";
 import { roleIndex } from "./engine/roles.js";
 import { candidateNames, recommend } from "./engine/recommend.js";
 import { fetchCards } from "./sources/scryfall.js";
@@ -44,7 +45,7 @@ export async function analyzeInput(input, opts = {}){
   const step = s => opts.onProgress && opts.onProgress(s);
   const data = await loadData(opts.load);
   step("Reading the deck…");
-  const deck = await importDeck(input, opts);
+  const deck = opts.deckOverride || await importDeck(input, opts);
   step("Looking up cards on Scryfall…");
   const names = [...deck.commanders, ...deck.main, ...(deck.companion ? [deck.companion] : [])].map(e => e.name);
   const { cards, notFound } = await fetchCards(names, opts);
@@ -60,7 +61,21 @@ export async function analyzeInput(input, opts = {}){
   if (ed.status === "fulfilled") edhrec = ed.value; else warnings.push("EDHREC was unreachable, so play style and suggestions use the deck’s cards only.");
   if (ed.status === "fulfilled" && !ed.value && deck.commanders.length) warnings.push("EDHREC has no page for this commander yet.");
   const analysis = analyze({ deck, cards, roleIndex: data.roleIndex, spellbook, bracketRules: data.brackets, styleCatalog: data.styles, edhrec });
-  return { analysis, deckCards: cards, edhrec, spellbook, almostCombos: null, warnings, data };
+  return { analysis, deckCards: cards, edhrec, spellbook, almostCombos: null, warnings, data, input };
+}
+
+/** Eligible commander choices when the list didn't mark one (e.g. Moxfield's "Copy for Moxfield"). */
+export function commanderChoices(session){
+  return session.analysis.deck.main.map(e => session.deckCards.get(e.name)).filter(c => c && eligibleCommander(c)).map(c => c.name);
+}
+
+/** Re-run the analysis with the user's chosen commander(s), moved out of the main deck. */
+export async function chooseCommanders(session, names, opts = {}){
+  const pick = new Set(names);
+  const d = session.analysis.deck;
+  const deck = { ...d, commanders: [...d.commanders, ...names.map(name => ({ name, qty: 1 }))], main: d.main.filter(e => !pick.has(e.name)) };
+  const text = [...deck.commanders.map(e => "1 " + e.name + " *CMDR*"), ...deck.main.map(e => e.qty + " " + e.name)].join("\n");
+  return analyzeInput(text, { ...opts, deckOverride: deck });
 }
 
 /** @param goal {id, target?, styleId?}  @param opts {budget?, cache?, fetchImpl?} */
@@ -71,6 +86,7 @@ export async function recommendFor(session, goal, opts = {}){
   }
   const names = candidateNames({ analysis, edhrec: session.edhrec, almostCombos: session.almostCombos });
   const { cards: candidates } = await fetchCards(names, opts);
+  session.candidatesIndex = candidates;     // lets the UI show details for suggested cards
   return recommend({ goal, analysis, deckCards: session.deckCards, candidates, roleIndex: data.roleIndex, edhrec: session.edhrec,
     almostCombos: session.almostCombos, rules: data.brackets, settings: data.recommend, catalog: data.styles, budget: opts.budget ?? null, creatureTypes: data.creatureTypes });
 }

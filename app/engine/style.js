@@ -20,7 +20,9 @@ export function deckFeatures(entries, cards, roles, extras = {}){
   f["enchantment-nonaura"] = Math.max(0, (f.enchantment || 0) - (f.aura || 0));
   const nonland = entries.map(e => cards.get(e.name)).filter(c => c && !c.front.types.includes("land"));
   const avg = nonland.length ? nonland.reduce((s, c) => s + (c.cmc || 0), 0) / nonland.length : 0;
-  f.avgCmc = avg; f.lowCurve = avg <= 3 ? 1 : 0; f.highCurve = avg >= 4 ? 1 : 0;
+  // Curve signals only mean something over a real spread of spells.
+  const curveOk = nonland.length >= 20;
+  f.avgCmc = avg; f.lowCurve = curveOk && avg <= 3 ? 1 : 0; f.highCurve = curveOk && avg >= 4 ? 1 : 0;
   f.combos = extras.combos || 0;
   return f;
 }
@@ -84,17 +86,20 @@ export function assessStyles({ entries, cards, roles, commanders, catalog, edhre
   const tribe = tribalScore(entries, cards, commanders);
   if (tribe){
     const prior = edhrecPrior(themes, [tribe.plural.toLowerCase(), "tribal", "kindred"]);
-    results.push({ id: "kindred", name: "Kindred / Tribal (" + tribe.plural + ")", describe: "Built around one creature type: " + tribe.creatures + " " + tribe.plural + " and " + tribe.payoffs.length + " cards that reward them.",
+    results.push({ id: "kindred", name: "Kindred / Tribal (" + tribe.plural + ")", describe: "Built around one creature type: " + tribe.creatures + " " + tribe.plural + ", and " + tribe.payoffs.length + " cards whose text mentions " + tribe.plural + ".",
       deckScore: tribe.deckScore, edhrecScore: prior, score: blend.deck * tribe.deckScore + blend.edhrec * (prior || 0), evidence: [...new Set(tribe.evidence)].slice(0, 6), type: tribe.type });
   }
 
+  // A style needs evidence in the deck itself; EDHREC alone (how others build the commander) isn't enough.
+  const minDeck = catalog.minDeckScore ?? 0.15;
+  for (const r of results) if (r.deckScore < minDeck) r.score = Math.min(r.score, r.deckScore);
   results.sort((a, b) => b.score - a.score);
   const C = catalog.confidence;
   const top = results.slice(0, 3).map((r, i) => {
     const next = results[i + 1] ? results[i + 1].score : 0;
     const confidence = r.score >= C.high.min && (i > 0 || r.score - next >= C.high.gap) ? "high" : r.score >= C.medium.min ? "medium" : "low";
     return { ...r, score: +r.score.toFixed(3), deckScore: +r.deckScore.toFixed(3), edhrecScore: r.edhrecScore == null ? null : +r.edhrecScore.toFixed(3), confidence };
-  }).filter((r, i) => i === 0 || r.score >= C.medium.min * 0.8);
+  }).filter((r, i) => r.deckScore >= minDeck && (i === 0 || r.score >= C.medium.min * 0.8));
   return { styles: top, features: f, usedEdhrec: !!themes };
 }
 
