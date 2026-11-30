@@ -7,7 +7,7 @@
 | Governing framework | AI-Assisted Project Development Framework v1.0 (29 Nov 2026) |
 | Project class | Lightweight / personal → **Team operational at App Store submission** |
 | Current state | **APPROVED** (entered 30 Nov 2026; D-09, D-10) |
-| Web app baseline | **build 18** on `main` ("Archidekt link import + MTGO/Moxfield commander fix"). Pages deploy: **not yet confirmed** on the live URL |
+| Web app baseline | **build 18** on `main` ("Archidekt link import + MTGO/Moxfield commander fix"). Pages deploy **confirmed live** (E-05). **Build 19** (Archidekt diagnostics + export fallback) prepared on branch |
 | Latest iOS release | none |
 | App identity | Deck Lab · `io.github.mlongo91.decklab` · free Personal Team (D-07, D-08) |
 | Build machine | Owner's Mac, Xcode 27.2 (27B52), owner-reported 30 Nov 2026 |
@@ -26,13 +26,13 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Open gates (blocking APPROVED → DESIGNED)
 
-1. **Verify build 18 live:** confirm the gold stamp reads build 18 at mlongo91.github.io/Deck-lab, then test an Archidekt link in iPhone Safari (T-04 live).
+1. **ISS-02:** Archidekt links don't work on the website (CORS). Build 19 (better error + export fallback) awaits the owner's go-ahead to merge. Direct links are planned for the iOS app.
 2. **R-03** Whether a free Personal Team can use App Groups (needed by the share extension); checked at the first Mac build.
 3. Optional, owner: send the Moxfield API-access request (draft in session chat, 30 Nov 2026).
 
 ## Next action
 
-**Owner:** On iPhone Safari, open the live site, check the stamp says build 18, paste `https://archidekt.com/decks/6182278/golgari_elf_tribal`, tap Analyze, and report the result. Also paste the Moxfield download file's text and check for 100 cards with Wyleth as commander. **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
+**Owner:** Approve merging build 19, and test pasting the Moxfield Wyleth download text on the live site (expect 100 cards, Wyleth as commander). **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
 
 ## Fresh-session handoff prompt
 

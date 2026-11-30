@@ -1,6 +1,6 @@
 # Deck Lab iOS — Project Control Document
 
-**Version:** 0.4 · **Status:** APPROVED (import component: BUILT + harness-TESTED in cloud, build 18) · **Date:** 30 Nov 2026 · **Owner:** repo owner (`mlongo91`)
+**Version:** 0.5 · **Status:** APPROVED (import component: build 18 RELEASED to the web; Archidekt links fail in the browser, ISS-02; build 19 prepared) · **Date:** 30 Nov 2026 · **Owner:** repo owner (`mlongo91`)
 
 This is the framework's combined control document, used because the project is *Lightweight / personal*. Split it into separate artifacts when the project becomes *Team operational* (at App Store submission, see D-04).
 
@@ -38,6 +38,7 @@ Knowledge-state labels used below: **[F]** fact verified in this repo · **[I]**
 - **[F] E-03 (owner's screen recording, 29 Nov 2026, Safari on the Mac, deck "Wyleth"):** Moxfield's *Share → Copy URL* produces `https://moxfield.com/decks/<id>`. *More → Export* opens "Export Options" with **Copy for Moxfield / Copy for Arena / Copy for MTGO / Copy Plain Text**. The "Copy for Moxfield" text puts the commander on the first line as `1 Wyleth, Soul of Steel (CMR) 362 *F*` (`*F*` marks a foil, not the commander). This deck also has a **60-card Sideboard**.
 - **[I] Parser gap found from E-03:** `parseDecklist()` identifies the commander only from `*CMDR*`, a `[Commander]` tag or a `//Commander` header. A Moxfield export uses none of these, so the commander isn't detected from the text alone. Whether the export separates the sideboard is **[U]**. If it doesn't, the 60 sideboard cards would be imported as main-deck cards (160 total). Evidence needed: the exact copied text (next action).
 - **[F] E-04 (30 Nov 2026):** the owner uploaded Moxfield's downloaded deck file (`wyleth-…txt`, saved as `governance/fixtures/moxfield_wyleth_download.txt`). Layout: 99 main-deck cards in alphabetical order, a blank line, `SIDEBOARD:`, 60 cards, a blank line, then **the commander alone as the last line**. Split cards are written with one slash (`Wear/Tear`). Build 17's parser read it as **99 cards with no commander** (ISS-01).
+- **[F] E-05 (owner, iPhone Safari, 30 Nov 2026, screenshot):** the live site shows **build 18** (the Pages deploy is confirmed). Pasting `https://archidekt.com/decks/6182278` gave "Couldn't reach Archidekt (HTTP 401)". **[I]** The direct request was blocked before any response reached the page (it was the first route tried, and Archidekt itself answers 200, per E-01). The 401 most likely came from relay 1 (corsproxy.io), which appears to require a paid key for production sites. Build 18 reported only the last HTTP status, so exactly which route returned what is unproven; build 19 reports every route's result.
 - **[I]** The app's native HTTP would get the same Moxfield 403 as curl did. Getting around Cloudflare (browser impersonation, scraping through a hidden web view) would bypass the site's access control. That's rejected as a matter of principle, not just for technical risk.
 
 ## 3. Working agreement (project-specific)
@@ -136,6 +137,7 @@ Expected result for the fixture: 80 entries, total quantity **100**, commander *
 
 | ID | Observation | Status |
 |---|---|---|
+| ISS-02 | **Observed:** Archidekt link import fails on the live website in iPhone Safari (E-05). **Root cause [I]:** no CORS route works: the direct request is blocked, and the free relays reject or block it. **Correction (build 19, prepared):** the error lists each route's outcome and tells the user to use Archidekt's Export and paste. Direct link import stays a feature of the **iOS app**, where native HTTP isn't subject to CORS (D-05; Archidekt returns 200 to native clients, E-01). **Verified:** stubbed-fetch tests in `governance/tests/fetch_tests.js` (the blocked/401/blocked message, relay success, 404, private). **Prevention:** errors report raw per-route outcomes (CLAUDE.md diagnostics lesson) | build 19 on branch; not released |
 | ISS-01 | **Observed:** Moxfield's downloaded file imports as 99 cards with no commander (E-04). **Root cause:** `parseDecklist()` treats everything after `SIDEBOARD:` as sideboard, including the trailing commander block that MTGO-style exports put last. **Fix (build 18):** `mtgoCommanderBlock()` treats a final block of 1–2 single-copy lines, after a non-empty sideboard and a blank line, as the commander(s); one-slash split names become `A // B`. **Verified:** 25 harness tests in `governance/tests/import_tests.js`, including regressions for `*CMDR*`, `//Commander` headers, set codes and double-faced names. **Prevention:** each new export format gets a real fixture plus a test before parser changes. This was a pre-existing defect on the live website too | fixed in build 18; **released to `main`** via PR #1 (merge `d7910ac`, 30 Nov 2026); live check pending |
 
 ## 8. Risks & open questions
@@ -148,6 +150,7 @@ Expected result for the fixture: 80 entries, total quantity **100**, commander *
 | OQ-03 | **Resolved by D-07** | owner | — |
 | OQ-04 | Moving saved decks from the Safari Home Screen version into the app: storage is separate, so they won't carry over automatically | owner | Users lose saved decks unless an export/import feature is added |
 | R-01 | Apple guideline 4.2 ("minimum functionality") can reject apps that look like a web wrapper | AI | Mitigated by the share extension, file handling and offline data |
+| R-04 | **[I] from E-05:** the EDHREC fallback uses the same corsproxy.io relay. If that relay rejects production sites, EDHREC's route 2 silently fails too, and the committed `edhrec/<slug>.json` cache is what actually serves users. This bears on the CLAUDE.md backlog item "confirm EDHREC live/relay fetch" | AI | Commanders outside the ~300 cached ones may get no synergy data on the website |
 | R-02 | Bundled data goes stale | AI | Mitigated by REQ-APP-04 (live fetch, bundled fallback) |
 
 ## 9. Test & readiness tracker
@@ -157,7 +160,7 @@ Expected result for the fixture: 80 entries, total quantity **100**, commander *
 | T-01 | Paste a 100-card list, both a plain list and a Moxfield export | cloud harness | **passed** (build 18, 25/25, 30 Nov 2026); device: not run |
 | T-02 | Open a `.txt` deck from Files | device | not run |
 | T-03 | Moxfield URL shows the export guide | headless Chromium | **passed** (build 18) |
-| T-04 | Archidekt URL: public, private, deleted | cloud harness | **conversion passed** (fixture plus synthetic partners/maybeboard/deleted/private). Live fetch: **not verified** (cloud network blocked; the failure message was shown correctly in headless Chromium) |
+| T-04 | Archidekt URL: public, private, deleted | cloud harness; **live web: FAILED** (E-05, ISS-02); iOS app: not run | **conversion passed** (fixture plus synthetic partners/maybeboard/deleted/private). Live fetch: **not verified** (cloud network blocked; the failure message was shown correctly in headless Chromium) |
 | T-05 | Share from Safari, the Moxfield app and Notes | device | not run |
 | T-06 | Offline, bad URL, unsupported site, empty file | device | not run |
 | T-07 | Same list analyzed on web and in the app gives identical output | device + web | not run |
