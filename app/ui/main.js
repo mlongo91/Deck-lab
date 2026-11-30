@@ -23,22 +23,22 @@ const set = patch => { Object.assign(S, patch); render(); };
 
 /* ------------------------------ actions ------------------------------ */
 async function analyze(input){
-  set({ screen: "working", input, progress: "Starting…", error: null, guide: null, recs: null, tab: "overview" });
+  set({ screen: "working", input, progress: "Starting…", error: null, recs: null, tab: "overview" });
   try {
     let session = await analyzeInput(input, { cache, onProgress: p => set({ progress: p }) });
     const choices = !session.analysis.deck.commanders.length ? commanderChoices(session) : [];
     if (choices.length === 1){ session = await chooseCommanders(session, choices, { cache, onProgress: p => set({ progress: p }) }); session.warnings.push("No commander was marked, so Deck Lab picked " + choices[0] + ", the only card that can be one."); }
     set({ session, screen: "deck", goal: { id: "improve", target: session.analysis.bracket.floor, styleId: (session.analysis.style.styles[0] || {}).id } });
   } catch (e){
-    set({ screen: "import", error: e.message || String(e), errorKind: e.code === "moxfield" ? "warn" : "err", guide: e.code === "moxfield" ? "moxfield" : null });
+    set({ screen: "import", error: e.message || String(e), errorKind: e.code === "moxfield" ? "warn" : "err" });
   }
 }
 
-/** After Moxfield's Export → "Copy for Moxfield", one tap brings the copied list in (iOS shows its Paste bubble). */
+/** One tap brings a copied list in, e.g. after Moxfield's Export → "Copy for Moxfield" (iOS may ask "Allow Paste?"). */
 async function pasteClipboard(){
   const text = await readClipboard();
   if (text.trim()) return analyze(text);
-  set({ screen: "import", error: "Deck Lab couldn’t read the clipboard. Copy the deck in Moxfield first, or tap the box below and choose Paste.", errorKind: "warn", guide: null });
+  set({ screen: "import", error: "The clipboard has no text. Copy your deck first (in Moxfield: More → Export → Copy for Moxfield), or tap the box below and choose Paste.", errorKind: "warn" });
   const box = document.getElementById("deckInput"); if (box) box.focus();
 }
 
@@ -76,15 +76,15 @@ function importView(){
   return html`
   <header class="spread"><h1>Deck Lab</h1><span class="tiny">v${APP_VERSION}</span></header>
   <p class="sub">Commander deck analysis: legality, bracket, play style, and upgrades.</p>
-  ${S.error ? html`<div class="note ${S.errorKind || "err"}" role="alert">${S.error}${S.guide === "moxfield" ? html`
-    <div class="row" style="margin-top:10px"><button class="primary" data-action="paste-clipboard">Paste from clipboard</button></div>` : ""}</div>` : ""}
+  ${S.error ? html`<div class="note ${S.errorKind || "err"}" role="alert">${S.error}</div>` : ""}
   <section class="panel">
     <h2>Paste a decklist or deck link</h2>
-    <p class="sub">Any export (Moxfield, Archidekt, MTGO, Arena, plain text) or an Archidekt link. Mark your commander with *CMDR* if the list doesn’t say.</p>
+    <p class="sub">Any export (Moxfield’s Copy for Moxfield, Archidekt, MTGO, Arena, plain text) or an Archidekt link. Mark your commander with *CMDR* if the list doesn’t say.</p>
     <label class="tiny" for="deckInput">Decklist or link</label>
     <textarea id="deckInput" placeholder="1 Lathril, Blade of the Elves *CMDR*&#10;1 Llanowar Elves&#10;…">${S.input}</textarea>
     <div class="row" style="margin-top:10px">
       <button class="primary" data-action="analyze">Analyze deck</button>
+      <button data-action="paste-clipboard">Paste from clipboard</button>
       <label class="btn" for="fileInput">Open a file</label>
       <input id="fileInput" type="file" accept=".txt,.dek,.dck,text/plain" hidden>
     </div>
@@ -254,7 +254,7 @@ document.addEventListener("click", async ev => {
   if (a === "analyze"){ const v = document.getElementById("deckInput").value; analyze(v); }
   else if (a === "paste-clipboard") pasteClipboard();
   else if (a === "tab"){ set({ tab: t.dataset.tab }); window.scrollTo(0, 0); }
-  else if (a === "home") set({ screen: "import", session: null, error: null, guide: null, savedMsg: "" });
+  else if (a === "home") set({ screen: "import", session: null, error: null, savedMsg: "" });
   else if (a === "card") showCard(t.dataset.name);
   else if (a === "goal") set({ goal: { ...S.goal, id: t.dataset.goal }, recs: null });
   else if (a === "run-recs") runRecs();

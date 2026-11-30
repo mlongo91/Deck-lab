@@ -5,8 +5,8 @@ import { canonicalSlashes } from "./text.js";
 import { parseDeckText } from "./parse.js";
 
 export const MOXFIELD_GUIDE =
-  "Moxfield doesn’t let other apps read its decks. In Moxfield, open the deck → More → Export → " +
-  "Copy for Moxfield (or Copy Plain Text), then paste it here or share it to Deck Lab.";
+  "Moxfield links can’t be read by other apps, so import the deck’s text instead: in Moxfield, open the deck → " +
+  "More → Export → Copy for Moxfield. Then come back here and tap Paste from clipboard.";
 
 /** Work out what the user gave us: plain text, or a link to a known site. */
 export function detectSource(input){

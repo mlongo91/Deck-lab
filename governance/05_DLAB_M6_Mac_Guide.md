@@ -139,7 +139,7 @@ If Deck Lab isn't in a share sheet: tap **More** at the end of the app row and s
 
 ### Paste from clipboard (Moxfield), 30 Nov 2026
 
-How to import a Moxfield deck: in Moxfield, open the deck → **More → Export → Copy for Moxfield**. Open Deck Lab and tap **Paste from clipboard**, then pick the commander. A Moxfield *link* alone shows the guide with that button; Moxfield blocks direct reads.
+How to import a Moxfield deck: in Moxfield, open the deck → **More → Export → Copy for Moxfield** (this copies the deck's text). Open Deck Lab and tap **Paste from clipboard** on the main screen, then pick the commander. A Moxfield *link* can't be read (Moxfield blocks it); Deck Lab shows a guide pointing to the steps above. Re-checked after moving the button to the main screen (E-15): **worked**.
 
 | # | Check | Result |
 |---|---|---|

@@ -36,7 +36,7 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Next action
 
-**Next (owner to choose):** "Paste from clipboard" is built and passed (E-14, D-26). Options: reword the Moxfield guide as numbered steps and show the paste button on the main import screen too; or treat the first line of a "Copy for Moxfield" list as the commander so the picker is skipped; or the App Store track (paid program, R-09 review risk). **Owner:** re-run Part C every 7 days to renew the free-team signature.
+**Next (owner to choose):** "Paste from clipboard" is on the main screen and passed on device (E-14, E-15, D-26). Options: treat the first line of a "Copy for Moxfield" list as the commander so the picker is skipped; or the App Store track (paid program, R-09 review risk). **Owner:** re-run Part C every 7 days to renew the free-team signature.
 
 ## Fresh-session handoff prompt
 
