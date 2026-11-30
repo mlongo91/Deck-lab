@@ -1,0 +1,10 @@
+{
+  "name": "deck-lab",
+  "private": true,
+  "description": "Deck Lab: Commander deck analyzer (iOS app via Capacitor). No runtime dependencies, no build step.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:live": "NODE_USE_ENV_PROXY=1 node --test tests/live/*.test.js"
+  }
+}

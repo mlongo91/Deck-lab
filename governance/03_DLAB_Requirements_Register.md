@@ -1,6 +1,6 @@
 # Deck Lab — Requirements Register v2
 
-**Version:** 0.1 (draft for owner approval) · **Date:** 30 Nov 2026 · **Supersedes:** §4 of `01_DLAB_Project_Control.md`
+**Version:** 1.0 (approved D-20) · **M1 status recorded 30 Nov 2026** · **Date:** 30 Nov 2026 · **Supersedes:** §4 of `01_DLAB_Project_Control.md`
 **Basis:** objectives O1–O5 (Foundation Review), decisions D-14 to D-19, evidence E-01 to E-07.
 **Status values:** proposed → accepted (owner) → built → verified. **Priority:** M = must for v1, S = should, L = later.
 
@@ -11,6 +11,11 @@
   - **EDHREC** commander JSON includes `taglinks`/`tag_counts` (themes with deck counts; for Lathril: Elves 3,277 · Tokens 1,853 · Aggro 579 …), `bracket_counts`, and card lists with `synergy`, `lift`, `num_decks` and `potential_decks`.
   - **Commander Spellbook** live API: `POST /find-my-combos` returns `included`, `almostIncluded` (and variants that add colors or change commanders), each combo with `produces`, `bracketTag`, `manaValueNeeded` and `popularity`. `POST /estimate-bracket` returns a `bracketTag` plus per-card `gameChanger`, `massLandDenial` and `extraTurn` flags. Both answered a native client (curl). The meaning of the `bracketTag` letters is **[U]**.
   - **WotC Commander Brackets update, 21 Oct 2025** (magic.wizards.com): tutor limits removed (efficient tutors are covered by Game Changers). Brackets are described by expectations plus a minimum game length: B1 ≥ 9 turns, B2 ≥ 8, B3 ≥ 6, B4 ≥ 4, B5 any. "Instead of wondering what 'no early-game combos' means … not ones that tend to happen in the first six turns" (B3). The 9 Feb 2026 update kept the bracket levels unchanged (Biorhythm added to the Game Changers list).
+
+## Status after M1 (30 Nov 2026, cloud)
+
+Built and tested: **IMP-01, IMP-07, IMP-08 (parsing only), IMP-06 (engine errors), RUL-01–RUL-07, RUL-09, DAT-01, DAT-02, DAT-03 (cache layer)**. Evidence: `npm test` 29/29 offline, `npm run test:live` 4/4 live (both owner decks resolve with 0 misses and pass legality), mutation checks on the eligibility, Background, Rulebreaker, singleton and trailing-commander logic each turn a test red, and the modules load in headless Chromium.
+Not yet: RUL-08 (companion requirement is a warning only), RUL-10 (UI copy), device items (IMP-02/03/05), WebKit check (not installed in the cloud container).
 
 ## O1 — Import (iOS)
 

@@ -9,7 +9,7 @@ eval([grab('parseDecklist'),grab('mtgoCommanderBlock'),grab('detectDeckSource'),
 let pass=0;const t=(n,f)=>{f();pass++;console.log('ok',n)};
 const sum=e=>e.reduce((a,x)=>a+x.qty,0), cm=e=>e.filter(x=>x.commander).map(x=>x.name);
 // Moxfield/MTGO download (E-04)
-const w=parseDecklist(fs.readFileSync(path.join(root,'governance/fixtures/moxfield_wyleth_download.txt'),'utf8'));
+const w=parseDecklist(fs.readFileSync(path.join(root,'tests/fixtures/moxfield_wyleth_download.txt'),'utf8'));
 t('wyleth 100 cards',()=>assert.equal(sum(w),100));
 t('wyleth commander',()=>assert.deepEqual(cm(w),['Wyleth, Soul of Steel']));
 t('wyleth sideboard excluded',()=>assert(!w.some(x=>x.name==='Abrade')));
@@ -32,7 +32,7 @@ t('regression // headers',()=>{assert.deepEqual(cm(r2),['Lathril, Blade of the E
 const r3=parseDecklist("1 Darkbore Pathway // Slitherbore Pathway\n");
 t('regression DFC name intact',()=>assert.equal(r3[0].name,'Darkbore Pathway // Slitherbore Pathway'));
 // Archidekt contract C-ARCH-01
-const fx=JSON.parse(fs.readFileSync(path.join(root,'governance/fixtures/archidekt_6182278.min.json'),'utf8'));
+const fx=JSON.parse(fs.readFileSync(path.join(root,'tests/fixtures/archidekt_6182278.min.json'),'utf8'));
 const a=parseDecklist(archidektToText(fx));
 t('archidekt fixture 100',()=>assert.equal(sum(a),100));
 t('archidekt fixture commander',()=>assert.deepEqual(cm(a),['Lathril, Blade of the Elves']));

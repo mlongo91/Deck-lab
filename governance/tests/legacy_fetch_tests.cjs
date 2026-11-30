@@ -2,7 +2,7 @@
 const fs=require('fs'),assert=require('assert');const src=fs.readFileSync(require('path').join(__dirname,'..','..','index.html'),'utf8');
 const grab=n=>src.match(new RegExp('(async )?function '+n+'\\([^)]*\\)\\{[\\s\\S]*?\\n\\}'))[0];
 eval([grab('archidektToText'),grab('fetchArchidekt')].join('\n'));
-const fx=JSON.parse(fs.readFileSync(require('path').join(__dirname,'..','fixtures','archidekt_6182278.min.json'),'utf8'));
+const fx=JSON.parse(fs.readFileSync(require('path').join(__dirname,'..','..','tests','fixtures','archidekt_6182278.min.json'),'utf8'));
 const resp=(st,body)=>({status:st,ok:st>=200&&st<300,json:async()=>{if(body===undefined)throw new Error('x');return body;}});
 (async()=>{
  global.fetch=async u=>{ if(u.startsWith('https://archidekt')) throw new TypeError('Load failed'); if(u.includes('corsproxy')) return resp(401); throw new TypeError('Load failed'); };

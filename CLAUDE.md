@@ -13,11 +13,27 @@ Live at **https://mlongo91.github.io/Deck-lab/**
 The repo name is `Deck-lab` (capital D). GitHub Pages URLs are
 case-sensitive — `deck-lab` 404s.
 
-## iOS app project (governed)
+## iOS app project (governed) — read this first
 
-Work on the iOS app (Capacitor wrapper around `index.html`) follows the
-AI-Assisted Project Development Framework. Start at
-`governance/00_DLAB_Project_Index.md` before changing anything for it.
+Work follows the AI-Assisted Project Development Framework. Start at
+`governance/00_DLAB_Project_Index.md`. Requirements: `governance/03_…`, design: `governance/04_…`.
+
+**Re-foundation (D-14…D-19, 30 Nov 2026):** the app is being rebuilt under `app/` as plain ES
+modules (no build step, no runtime dependencies) and will be wrapped with Capacitor for iOS.
+The single-file rule below no longer applies to `app/` (D-15). The root `index.html` is the
+**frozen legacy web build 18**; don't add features to it (D-16/D-18).
+
+- `app/engine/` pure logic (no network/DOM): parse, importers, card, rules, analyze, …
+- `app/sources/` network adapters (http with native/fetch, cache, scryfall, …)
+- `tests/*.test.js` offline suite: `npm test`
+- `tests/live/*.test.js` live API contracts: `npm run test:live` (sets `NODE_USE_ENV_PROXY=1`,
+  which Node's fetch needs to use the session proxy in cloud containers)
+- `tests/fixtures/` real-deck and real-card fixtures; refresh cards with
+  `NODE_USE_ENV_PROXY=1 node tests/tools_fetch_fixture_cards.mjs`
+- Scryfall `/cards/collection` only matches **front-face** names ("Wear", not "Wear // Tear");
+  `sources/scryfall.js` handles this.
+
+## Legacy web build (root `index.html`) — historical notes below
 
 ## File map
 

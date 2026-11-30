@@ -1,0 +1,54 @@
+// One HTTP layer for every source (DAT-01, DAT-02).
+// In the iOS app, requests go through Capacitor's native HTTP (no browser CORS rules).
+// In a browser or Node tests, they use fetch. Callers get {status, ok, data}.
+
+export const APP_VERSION = "0.2.0";
+export const USER_AGENT = "DeckLab/" + APP_VERSION + " (Commander deck analyzer; iOS)";
+
+const nativeHttp = () => {
+  const cap = globalThis.Capacitor;
+  return cap && cap.isNativePlatform && cap.isNativePlatform() && cap.Plugins && cap.Plugins.CapacitorHttp
+    ? cap.Plugins.CapacitorHttp : null;
+};
+
+export class HttpError extends Error {
+  constructor(status, url, message){ super(message || "HTTP " + status + " from " + new URL(url).host); this.status = status; this.url = url; }
+}
+
+/**
+ * @param {string} url
+ * @param {{method?:string, json?:any, headers?:object, timeoutMs?:number, fetchImpl?:Function}} opts
+ */
+export async function request(url, opts = {}){
+  const method = opts.method || (opts.json !== undefined ? "POST" : "GET");
+  const headers = { "Accept": "application/json", "User-Agent": USER_AGENT, ...(opts.headers || {}) };
+  if (opts.json !== undefined) headers["Content-Type"] = "application/json";
+  const native = !opts.fetchImpl && nativeHttp();
+  if (native){
+    const r = await native.request({ url, method, headers, data: opts.json, connectTimeout: opts.timeoutMs || 20000, readTimeout: opts.timeoutMs || 20000 });
+    return { status: r.status, ok: r.status >= 200 && r.status < 300, data: r.data };
+  }
+  const f = opts.fetchImpl || globalThis.fetch;
+  const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), opts.timeoutMs || 20000);
+  try {
+    const r = await f(url, { method, headers, body: opts.json !== undefined ? JSON.stringify(opts.json) : undefined, signal: ctrl.signal });
+    const text = await r.text();
+    let data = text; try { data = JSON.parse(text); } catch {}
+    return { status: r.status, ok: r.ok, data };
+  } finally { clearTimeout(timer); }
+}
+
+/** Serialize calls to one host with a minimum gap (Scryfall asks for ~50–100 ms between requests). */
+export function throttle(minGapMs){
+  let last = 0, chain = Promise.resolve();
+  return fn => {
+    const run = chain.then(async () => {
+      const wait = last + minGapMs - Date.now();
+      if (wait > 0) await new Promise(r => setTimeout(r, wait));
+      last = Date.now();
+      return fn();
+    });
+    chain = run.catch(() => {});
+    return run;
+  };
+}
