@@ -29,7 +29,6 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 1. Rewrite the requirements register against O1–O5 and produce the re-foundation design (module map plus contracts), for owner approval.
 2. Confirm the current WotC bracket rules on WotC's own page (tutor rule, Bracket 3 combo rule).
-3. Cloud network access to the card-data hosts, so the engine can be tested against live data (environment request).
 
 ## Next action
 
