@@ -17,6 +17,10 @@
 Built and tested: **IMP-01, IMP-07, IMP-08 (parsing only), IMP-06 (engine errors), RUL-01–RUL-07, RUL-09, DAT-01, DAT-02, DAT-03 (cache layer)**. Evidence: `npm test` 29/29 offline, `npm run test:live` 4/4 live (both owner decks resolve with 0 misses and pass legality), mutation checks on the eligibility, Background, Rulebreaker, singleton and trailing-commander logic each turn a test red, and the modules load in headless Chromium.
 Not yet: RUL-08 (companion requirement is a warning only), RUL-10 (UI copy), device items (IMP-02/03/05), WebKit check (not installed in the cloud container).
 
+## Status after M2 (30 Nov 2026, cloud)
+
+Built and tested: **BRK-01 to BRK-06, DAT-04** (roles.json plus weekly workflow), the Spellbook adapter, and **BRK-07 data** (Spellbook's estimate is carried through; the UI explanation comes in M5). Evidence: `npm test` 42/42, `npm run test:live` 7/7. Reference results: Wyleth → Bracket 3 (1 Game Changer, 1 late arguable two-card combo); Lathril → Bracket 3 (3 Game Changers).
+
 ## O1 — Import (iOS)
 
 | ID | P | Requirement | Acceptance test |

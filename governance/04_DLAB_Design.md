@@ -117,8 +117,8 @@ Reference decks: the owner's Wyleth (Voltron, Moxfield), Lathril (Elves, Archide
 | ID | Item | Plan |
 |---|---|---|
 | R-03 | App Groups on a free Personal Team | Fallback via a `decklab://` link (§5) |
-| R-05 | Spellbook `bracketTag` letters undocumented [U] | Show our result first; map the letters only once confirmed |
-| R-06 | Scryfall oracle-tag coverage and vocabulary [U] | M2 spike: list the tags for our role vocabulary; a regex fallback per role |
+| R-05 | Spellbook `bracketTag` letters undocumented; R ≈ Bracket 4 inferred (E-10), E/P/S unmapped | Show our result first, with Spellbook's letter as a second opinion |
+| R-06 | **Closed (E-09):** 26 roles mapped to verified tags; text fallback for token makers and new cards | — |
 | R-07 | API terms (EDHREC and Spellbook have no published public API terms [U]) | Credit sources, cache politely, low request volume; ask both if the App Store release goes ahead |
-| R-08 | WotC hard-line bracket table text not yet captured verbatim | Capture into `brackets.json` in M2 |
+| R-08 | **Closed:** captured into `brackets.json` with sources and dates | — |
 | R-09 | Build 18 defects (Background, tutors…) stay on the frozen legacy web build | Accepted under D-16/D-18; the legacy build is retired at v1 |

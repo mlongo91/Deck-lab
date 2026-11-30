@@ -1,0 +1,32 @@
+{
+  "_doc": "Role vocabulary (C-ROLE-01). Each role lists the Scryfall oracle tags (otag:) that grant it. Tag names were verified against live Scryfall on 30 Nov 2026 (evidence E-09). Roles derived from type lines (equipment, aura, creature…) are computed in engine/roles.js, not listed here.",
+  "version": "2026-11-30",
+  "roles": {
+    "ramp":            ["ramp", "mana-rock", "mana-dork", "land-ramp", "mana-doubler", "ritual", "extra-land", "cost-reducer"],
+    "draw":            ["draw", "draw-engine", "wheel", "cantrip"],
+    "tutor":           ["tutor"],
+    "removal":         ["removal", "removal-artifact", "removal-enchantment"],
+    "board-wipe":      ["board-wipe"],
+    "counterspell":    ["counterspell"],
+    "protection":      ["protection", "gives-hexproof", "gives-indestructible", "cheat-death"],
+    "recursion":       ["recursion"],
+    "reanimate":       ["reanimate"],
+    "sac-outlet":      ["sacrifice-outlet"],
+    "token-maker":     ["repeatable-token-generator"],
+    "anthem":          ["anthem"],
+    "evasion":         ["gives-evasion"],
+    "extra-combat":    ["extra-combat"],
+    "lifegain":        ["lifegain"],
+    "mill":            ["mill"],
+    "self-mill":       ["self-mill"],
+    "tax":             ["tax", "rule-of-law"],
+    "group-hug":       ["group-hug"],
+    "graveyard-hate":  ["graveyard-hate"],
+    "untapper":        ["untapper"],
+    "discard":         ["discard"],
+    "burn":            ["burn"],
+    "extra-turn":      ["extra-turn"],
+    "mass-land-denial":["mass-land-denial"],
+    "win-condition":   ["win-condition"]
+  }
+}

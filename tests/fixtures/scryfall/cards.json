@@ -1249,6 +1249,340 @@
    "legalities": {
     "commander": "legal"
    }
+  },
+  {
+   "object": "card",
+   "id": "77f1f6ac-983f-4f3e-8906-47f774e8367b",
+   "oracle_id": "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+   "name": "Armageddon",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Destroy all lands.",
+   "mana_cost": "{3}{W}",
+   "cmc": 4,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 4094,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7c46dd99-8af8-4cf2-9f98-734f73d9c456",
+   "oracle_id": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+   "name": "Time Warp",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Target player takes an extra turn after this one.",
+   "mana_cost": "{3}{U}{U}",
+   "cmc": 5,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2008,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6270b93e-8cd2-4668-982a-f4c4628da9d9",
+   "oracle_id": "6b6ac99a-7548-4cad-9fe5-ea611618ab9e",
+   "name": "Temporal Manipulation",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Take an extra turn after this one.",
+   "mana_cost": "{3}{U}{U}",
+   "cmc": 5,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3164,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f87d0298-f76b-4ea8-82c4-5861c4539d8b",
+   "oracle_id": "89aa65d9-2502-40b0-90b6-b25a8e9f6155",
+   "name": "Capture of Jingzhou",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Take an extra turn after this one.",
+   "mana_cost": "{3}{U}{U}",
+   "cmc": 5,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5264,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "726e8b29-13e9-4138-b6a9-d2a0d8188d1c",
+   "oracle_id": "1de1b591-a73f-4974-b507-8c63e07a0868",
+   "name": "Thassa's Oracle",
+   "layout": "normal",
+   "type_line": "Creature — Merfolk Wizard",
+   "oracle_text": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+   "mana_cost": "{U}{U}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "3",
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 464,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1d779f19-3068-4976-b96b-8f93d156900b",
+   "oracle_id": "9a1412db-45ad-46ea-8f12-a85d203113d8",
+   "name": "Demonic Consultation",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.",
+   "mana_cost": "{B}",
+   "cmc": 1,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 933,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
+   "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+   "name": "Rhystic Study",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+   "mana_cost": "{2}{U}",
+   "cmc": 3,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 46,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
+   "oracle_id": "153376c9-dffd-458c-8ce3-a4c8269bc4e9",
+   "name": "Smothering Tithe",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+   "mana_cost": "{3}{W}",
+   "cmc": 4,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Treasure"
+   ],
+   "game_changer": true,
+   "edhrec_rank": 68,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
+   "oracle_id": "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
+   "name": "Cyclonic Rift",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+   "mana_cost": "{1}{U}",
+   "cmc": 2,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Overload"
+   ],
+   "game_changer": true,
+   "edhrec_rank": 58,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "0e8ccfa7-4178-476a-a155-0ca1c98556c9",
+   "oracle_id": "8f933fae-6c0c-42d7-a817-14760d8285cd",
+   "name": "Exquisite Blood",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent loses life, you gain that much life.",
+   "mana_cost": "{4}{B}",
+   "cmc": 5,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 526,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ad4de9f1-7a39-45af-828e-c59234d9e9b9",
+   "oracle_id": "73089a39-a2f6-4aa2-a058-e6551475153d",
+   "name": "Sanguine Bond",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever you gain life, target opponent loses that much life.",
+   "mana_cost": "{3}{B}{B}",
+   "cmc": 5,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 508,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a2ff0ee3-9600-4c7d-acec-6ec90595384e",
+   "oracle_id": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+   "name": "Kiki-Jiki, Mirror Breaker",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Goblin Shaman",
+   "oracle_text": "Haste\n{T}: Create a token that's a copy of target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",
+   "mana_cost": "{2}{R}{R}{R}",
+   "cmc": 5,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Haste"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1321,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "b5ca6c08-bfe0-4021-b6ad-e235c8905661",
+   "oracle_id": "1dae6f39-2cbd-485c-b190-017a26401fd4",
+   "name": "Zealous Conscripts",
+   "layout": "normal",
+   "type_line": "Creature — Human Warrior",
+   "oracle_text": "Haste\nWhen this creature enters, gain control of target permanent until end of turn. Untap that permanent. It gains haste until end of turn.",
+   "mana_cost": "{4}{R}",
+   "cmc": 5,
+   "power": "3",
+   "toughness": "3",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Haste"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2470,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba",
+   "oracle_id": "8b755881-a72d-4e21-a369-d2924eb4585a",
+   "name": "Cultivate",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield tapped and the other into your hand, then shuffle.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 20,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0",
+   "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+   "name": "Swords to Plowshares",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 11,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "d072e9ca-aae7-45dc-8025-3ce590bae63f",
+   "oracle_id": "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+   "name": "Blood Moon",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Nonbasic lands are Mountains.",
+   "mana_cost": "{2}{R}",
+   "cmc": 3,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1600,
+   "legalities": {
+    "commander": "legal"
+   }
   }
  ]
 }

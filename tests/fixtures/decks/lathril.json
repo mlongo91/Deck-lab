@@ -1,0 +1,3209 @@
+{
+ "_source": "Scryfall + Commander Spellbook live, 2026-11-30",
+ "deck": {
+  "commanders": [
+   {
+    "name": "Lathril, Blade of the Elves",
+    "qty": 1
+   }
+  ],
+  "companion": null,
+  "main": [
+   {
+    "name": "Joraga Warcaller",
+    "qty": 1
+   },
+   {
+    "name": "Priest of Titania",
+    "qty": 1
+   },
+   {
+    "name": "Elvish Harbinger",
+    "qty": 1
+   },
+   {
+    "name": "Gnarlroot Trapper",
+    "qty": 1
+   },
+   {
+    "name": "Elvish Mystic",
+    "qty": 1
+   },
+   {
+    "name": "Prowess of the Fair",
+    "qty": 1
+   },
+   {
+    "name": "Imperious Perfect",
+    "qty": 1
+   },
+   {
+    "name": "Seedborn Muse",
+    "qty": 1
+   },
+   {
+    "name": "Tyvar Kell",
+    "qty": 1
+   },
+   {
+    "name": "Eladamri, Lord of Leaves",
+    "qty": 1
+   },
+   {
+    "name": "Bojuka Bog",
+    "qty": 1
+   },
+   {
+    "name": "Wolverine Riders",
+    "qty": 1
+   },
+   {
+    "name": "Yavimaya, Cradle of Growth",
+    "qty": 1
+   },
+   {
+    "name": "Heritage Druid",
+    "qty": 1
+   },
+   {
+    "name": "Ezuri, Renegade Leader",
+    "qty": 1
+   },
+   {
+    "name": "Leaf-Crowned Visionary",
+    "qty": 1
+   },
+   {
+    "name": "Elvish Champion",
+    "qty": 1
+   },
+   {
+    "name": "Skullclamp",
+    "qty": 1
+   },
+   {
+    "name": "Wirewood Channeler",
+    "qty": 1
+   },
+   {
+    "name": "Shaman of the Pack",
+    "qty": 1
+   },
+   {
+    "name": "Torment of Hailfire",
+    "qty": 1
+   },
+   {
+    "name": "Fallen Ideal",
+    "qty": 1
+   },
+   {
+    "name": "Wirewood Lodge",
+    "qty": 1
+   },
+   {
+    "name": "Gilt-Leaf Palace",
+    "qty": 1
+   },
+   {
+    "name": "Darkbore Pathway // Slitherbore Pathway",
+    "qty": 1
+   },
+   {
+    "name": "Deathcap Glade",
+    "qty": 1
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1
+   },
+   {
+    "name": "Fyndhorn Elves",
+    "qty": 1
+   },
+   {
+    "name": "Miara, Thorn of the Glade",
+    "qty": 1
+   },
+   {
+    "name": "Skemfar Avenger",
+    "qty": 1
+   },
+   {
+    "name": "Elvish Dreadlord",
+    "qty": 1
+   },
+   {
+    "name": "Elves of Deep Shadow",
+    "qty": 1
+   },
+   {
+    "name": "Elvish Archdruid",
+    "qty": 1
+   },
+   {
+    "name": "Marwyn, the Nurturer",
+    "qty": 1
+   },
+   {
+    "name": "Village Rites",
+    "qty": 1
+   },
+   {
+    "name": "Pact of the Serpent",
+    "qty": 1
+   },
+   {
+    "name": "Elderfang Venom",
+    "qty": 1
+   },
+   {
+    "name": "Skemfar Shadowsage",
+    "qty": 1
+   },
+   {
+    "name": "Deadly Rollick",
+    "qty": 1
+   },
+   {
+    "name": "Reclamation Sage",
+    "qty": 1
+   },
+   {
+    "name": "Canopy Tactician",
+    "qty": 1
+   },
+   {
+    "name": "Elven Ambush",
+    "qty": 1
+   },
+   {
+    "name": "Elvish Promenade",
+    "qty": 1
+   },
+   {
+    "name": "Lys Alana Huntmaster",
+    "qty": 1
+   },
+   {
+    "name": "Elvish Warmaster",
+    "qty": 1
+   },
+   {
+    "name": "Allosaurus Shepherd",
+    "qty": 1
+   },
+   {
+    "name": "Timberwatch Elf",
+    "qty": 1
+   },
+   {
+    "name": "Poison-Tip Archer",
+    "qty": 1
+   },
+   {
+    "name": "Harald, King of Skemfar",
+    "qty": 1
+   },
+   {
+    "name": "Attrition",
+    "qty": 1
+   },
+   {
+    "name": "Tyvar the Bellicose",
+    "qty": 1
+   },
+   {
+    "name": "Kindred Dominance",
+    "qty": 1
+   },
+   {
+    "name": "Heroic Intervention",
+    "qty": 1
+   },
+   {
+    "name": "Three Tree City",
+    "qty": 1
+   },
+   {
+    "name": "Maralen of the Mornsong",
+    "qty": 1
+   },
+   {
+    "name": "Demonic Tutor",
+    "qty": 1
+   },
+   {
+    "name": "Diabolic Intent",
+    "qty": 1
+   },
+   {
+    "name": "Llanowar Elves",
+    "qty": 1
+   },
+   {
+    "name": "Cover of Darkness",
+    "qty": 1
+   },
+   {
+    "name": "The Meathook Massacre",
+    "qty": 1
+   },
+   {
+    "name": "Joraga Treespeaker",
+    "qty": 1
+   },
+   {
+    "name": "Profane Command",
+    "qty": 1
+   },
+   {
+    "name": "Path of Ancestry",
+    "qty": 1
+   },
+   {
+    "name": "Morcant's Loyalist",
+    "qty": 1
+   },
+   {
+    "name": "Forest",
+    "qty": 11
+   },
+   {
+    "name": "Swamp",
+    "qty": 11
+   },
+   {
+    "name": "Tyvar, Jubilant Brawler",
+    "qty": 1
+   },
+   {
+    "name": "Harald Unites the Elves",
+    "qty": 1
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1
+   },
+   {
+    "name": "High Perfect Morcant",
+    "qty": 1
+   },
+   {
+    "name": "Trystan's Command",
+    "qty": 1
+   },
+   {
+    "name": "Concordant Crossroads",
+    "qty": 1
+   },
+   {
+    "name": "Beast Whisperer",
+    "qty": 1
+   },
+   {
+    "name": "Dwynen, Gilt-Leaf Daen",
+    "qty": 1
+   },
+   {
+    "name": "Yeva, Nature's Herald",
+    "qty": 1
+   },
+   {
+    "name": "Gala Greeters",
+    "qty": 1
+   },
+   {
+    "name": "Kaysa",
+    "qty": 1
+   },
+   {
+    "name": "Llanowar Wastes",
+    "qty": 1
+   },
+   {
+    "name": "Bolas's Citadel",
+    "qty": 1
+   }
+  ],
+  "excluded": [],
+  "unparsed": [],
+  "source": {
+   "kind": "archidekt",
+   "ref": "6182278"
+  }
+ },
+ "cards": [
+  {
+   "object": "card",
+   "id": "8d4e5480-a287-4a25-b855-a26dae555b1c",
+   "oracle_id": "9b568c34-ba0a-44a7-a0ee-bee3a37b3396",
+   "name": "Lathril, Blade of the Elves",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Noble",
+   "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever Lathril deals combat damage to a player, create that many 1/1 green Elf Warrior creature tokens.\n{T}, Tap ten untapped Elves you control: Each opponent loses 10 life and you gain 10 life.",
+   "mana_cost": "{2}{B}{G}",
+   "cmc": 4,
+   "power": "2",
+   "toughness": "3",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Menace"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1978,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.06"
+   }
+  },
+  {
+   "object": "card",
+   "id": "fa125071-ced8-4ccc-bbff-a2cbff13b9d2",
+   "oracle_id": "8959a147-75b1-4f4a-a699-cb354ff55e59",
+   "name": "Joraga Warcaller",
+   "layout": "normal",
+   "type_line": "Creature — Elf Warrior",
+   "oracle_text": "Multikicker {1}{G} (You may pay an additional {1}{G} any number of times as you cast this spell.)\nThis creature enters with a +1/+1 counter on it for each time it was kicked.\nOther Elf creatures you control get +1/+1 for each +1/+1 counter on this creature.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Multikicker"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 4551,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "12.08"
+   }
+  },
+  {
+   "object": "card",
+   "id": "eb11921b-1b28-483f-a707-4de21a6daa31",
+   "oracle_id": "3a198a16-17b9-481e-b516-5bc945c7e247",
+   "name": "Priest of Titania",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {G} for each Elf on the battlefield.",
+   "mana_cost": "{1}{G}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 787,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.93"
+   }
+  },
+  {
+   "object": "card",
+   "id": "78db70ff-f68c-474a-9785-12a71be4f699",
+   "oracle_id": "28ddc23c-5b0b-4747-9a33-6845acf27bec",
+   "name": "Elvish Harbinger",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "When this creature enters, you may search your library for an Elf card, reveal it, then shuffle and put that card on top.\n{T}: Add one mana of any color.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "power": "1",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2934,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "6.14"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e05572ba-3a26-41f5-96c1-960ec9367178",
+   "oracle_id": "d3cc22ea-2ccf-409b-b471-51adb63c7fda",
+   "name": "Gnarlroot Trapper",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}, Pay 1 life: Add {G}. Spend this mana only to cast an Elf creature spell.\n{T}: Target attacking Elf you control gains deathtouch until end of turn. (Any amount of damage it deals to a creature is enough to destroy it.)",
+   "mana_cost": "{B}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 14250,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.32"
+   }
+  },
+  {
+   "object": "card",
+   "id": "08b9a296-3b76-4f8f-9d71-7c9af92bb3b4",
+   "oracle_id": "3f3b2c10-21f8-4e13-be83-4ef3fa36e123",
+   "name": "Elvish Mystic",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {G}.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 104,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "5.04"
+   }
+  },
+  {
+   "object": "card",
+   "id": "b870c742-e799-4276-bb3d-f2c288ce0db8",
+   "oracle_id": "31324235-8a2b-4ce4-b0d4-6d947489b930",
+   "name": "Prowess of the Fair",
+   "layout": "normal",
+   "type_line": "Kindred Enchantment — Elf",
+   "oracle_text": "Whenever another nontoken Elf is put into your graveyard from the battlefield, you may create a 1/1 green Elf Warrior creature token.",
+   "mana_cost": "{1}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5827,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.26"
+   }
+  },
+  {
+   "object": "card",
+   "id": "83b4a09f-ea53-42b4-a41a-4299192a6fd3",
+   "oracle_id": "3fa71348-fa4d-4f39-a451-cf1570591991",
+   "name": "Imperious Perfect",
+   "layout": "normal",
+   "type_line": "Creature — Elf Warrior",
+   "oracle_text": "Other Elves you control get +1/+1.\n{G}, {T}: Create a 1/1 green Elf Warrior creature token.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1436,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "76f58441-5674-4f1e-af9b-94e14ab7e619",
+   "oracle_id": "463865bc-087e-477b-9e86-84e77f1ad931",
+   "name": "Seedborn Muse",
+   "layout": "normal",
+   "type_line": "Creature — Spirit",
+   "oracle_text": "Untap all permanents you control during each other player's untap step.",
+   "mana_cost": "{3}{G}{G}",
+   "cmc": 5,
+   "power": "2",
+   "toughness": "4",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 290,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "18.19"
+   }
+  },
+  {
+   "object": "card",
+   "id": "3c772bcf-2468-42d0-a671-f57814ba8cbb",
+   "oracle_id": "14c8a590-88ec-4982-ad7b-36a219ff6de7",
+   "name": "Tyvar Kell",
+   "layout": "normal",
+   "type_line": "Legendary Planeswalker — Tyvar",
+   "oracle_text": "Elves you control have \"{T}: Add {B}.\"\n+1: Put a +1/+1 counter on up to one target Elf. Untap it. It gains deathtouch until end of turn.\n0: Create a 1/1 green Elf Warrior creature token.\n−6: You get an emblem with \"Whenever you cast an Elf spell, it gains haste until end of turn and you draw two cards.\"",
+   "mana_cost": "{2}{G}{G}",
+   "cmc": 4,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 4337,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.80"
+   }
+  },
+  {
+   "object": "card",
+   "id": "0b1689f3-9dfa-4525-90b3-7af15f7eb720",
+   "oracle_id": "dcbb6b0e-2219-4ba4-9720-3e58b59b4328",
+   "name": "Eladamri, Lord of Leaves",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Warrior",
+   "oracle_text": "Other Elf creatures have forestwalk. (They can't be blocked as long as defending player controls a Forest.)\nOther Elves have shroud. (They can't be the targets of spells or abilities.)",
+   "mana_cost": "{G}{G}",
+   "cmc": 2,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 8952,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "76.66"
+   }
+  },
+  {
+   "object": "card",
+   "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a",
+   "oracle_id": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+   "name": "Bojuka Bog",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 24,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.21"
+   }
+  },
+  {
+   "object": "card",
+   "id": "70fd0439-294b-454c-b2af-e814b85f4590",
+   "oracle_id": "09070db6-01f6-4a8a-b167-a7825e6959f4",
+   "name": "Wolverine Riders",
+   "layout": "normal",
+   "type_line": "Creature — Elf Warrior",
+   "oracle_text": "At the beginning of each upkeep, create a 1/1 green Elf Warrior creature token.\nWhenever another Elf you control enters, you gain life equal to its toughness.",
+   "mana_cost": "{4}{G}{G}",
+   "cmc": 6,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3011,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "9.47"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4e4b6e22-93b2-4896-bba5-0ceaa5d8ea3c",
+   "oracle_id": "8dd5f5af-d2d8-4356-8617-8381081b930c",
+   "name": "Yavimaya, Cradle of Growth",
+   "layout": "normal",
+   "type_line": "Legendary Land",
+   "oracle_text": "Each land is a Forest in addition to its other land types.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 81,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "14.19"
+   }
+  },
+  {
+   "object": "card",
+   "id": "57948c65-4324-42bc-97ae-7cc700eb3817",
+   "oracle_id": "0b7f9c71-6f3c-4056-9bed-04b9f2296f3b",
+   "name": "Heritage Druid",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Tap three untapped Elves you control: Add {G}{G}{G}.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 6045,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.50"
+   }
+  },
+  {
+   "object": "card",
+   "id": "8a448dbf-08a1-4145-a4b2-0265cc9f2e53",
+   "oracle_id": "6734497c-16f0-4c4b-ba24-337333511fc6",
+   "name": "Ezuri, Renegade Leader",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Warrior",
+   "oracle_text": "{G}: Regenerate another target Elf.\n{2}{G}{G}{G}: Elf creatures you control get +3/+3 and gain trample until end of turn.",
+   "mana_cost": "{1}{G}{G}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Regenerate"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2353,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "236bd163-baee-4971-8678-49db750ed294",
+   "oracle_id": "ef693b9f-11e3-49bf-8387-b8f480b9007a",
+   "name": "Leaf-Crowned Visionary",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Other Elves you control get +1/+1.\nWhenever you cast an Elf spell, you may pay {G}. If you do, draw a card.",
+   "mana_cost": "{G}{G}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1943,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "5.62"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ad42a3fd-21ae-49cf-b11d-3700835f2f96",
+   "oracle_id": "7e40f37c-9a0c-40e0-b195-7ea94b12f798",
+   "name": "Elvish Champion",
+   "layout": "normal",
+   "type_line": "Creature — Elf",
+   "oracle_text": "Other Elf creatures get +1/+1 and have forestwalk. (They can't be blocked as long as defending player controls a Forest.)",
+   "mana_cost": "{1}{G}{G}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3218,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "20.32"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+   "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+   "name": "Skullclamp",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+   "mana_cost": "{1}",
+   "cmc": 1,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 39,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.41"
+   }
+  },
+  {
+   "object": "card",
+   "id": "5670ae47-befb-4aaf-a77a-d7dbd4d8dc08",
+   "oracle_id": "8badfd34-9b63-4ada-8012-b8cddaf5b492",
+   "name": "Wirewood Channeler",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add X mana of any one color, where X is the number of Elves on the battlefield.",
+   "mana_cost": "{3}{G}",
+   "cmc": 4,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3595,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.70"
+   }
+  },
+  {
+   "object": "card",
+   "id": "da9705e2-40e5-4ec9-8aef-2eab28d5a66f",
+   "oracle_id": "39c7d2cc-4fd1-4f1a-be1a-a6ae56d2356d",
+   "name": "Shaman of the Pack",
+   "layout": "normal",
+   "type_line": "Creature — Elf Shaman",
+   "oracle_text": "When this creature enters, target opponent loses life equal to the number of Elves you control.",
+   "mana_cost": "{1}{B}{G}",
+   "cmc": 3,
+   "power": "3",
+   "toughness": "2",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 4611,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.84"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f69d77d1-5980-436c-bf48-790939b069aa",
+   "oracle_id": "30a0a6c2-1fbb-4784-ab96-22611d57e62c",
+   "name": "Torment of Hailfire",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Repeat the following process X times. Each opponent loses 3 life unless that player sacrifices a nonland permanent of their choice or discards a card.",
+   "mana_cost": "{X}{B}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 631,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "32.25"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f54acc9f-d128-49d4-b1a9-47a7ece13833",
+   "oracle_id": "4b8183e6-4ff2-4254-9ee0-0ebbf8cef4a3",
+   "name": "Fallen Ideal",
+   "layout": "normal",
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Enchant creature\nEnchanted creature has flying and \"Sacrifice a creature: This creature gets +2/+1 until end of turn.\"\nWhen this Aura is put into a graveyard from the battlefield, return it to its owner's hand.",
+   "mana_cost": "{2}{B}",
+   "cmc": 3,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 8358,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.25"
+   }
+  },
+  {
+   "object": "card",
+   "id": "15a92571-1409-40c3-84c3-da01d6f1b104",
+   "oracle_id": "1275653f-de4e-4fe9-aad8-88555fa11680",
+   "name": "Wirewood Lodge",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{G}, {T}: Untap target Elf.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2439,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "12.69"
+   }
+  },
+  {
+   "object": "card",
+   "id": "cc4bbbb5-4218-4b2a-9ca2-de4d5f5dda19",
+   "oracle_id": "85573a3d-2993-491a-8f8d-bbdb844fa84e",
+   "name": "Gilt-Leaf Palace",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "As this land enters, you may reveal an Elf card from your hand. If you don't, this land enters tapped.\n{T}: Add {B} or {G}.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5043,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "8.13"
+   }
+  },
+  {
+   "object": "card",
+   "id": "87a4e5fe-161f-42da-9ca2-67c8e8970e94",
+   "oracle_id": "868e6e68-4367-4073-a864-235d5961ae56",
+   "name": "Darkbore Pathway // Slitherbore Pathway",
+   "layout": "modal_dfc",
+   "type_line": "Land // Land",
+   "cmc": 0,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1219,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "5.48"
+   },
+   "card_faces": [
+    {
+     "name": "Darkbore Pathway",
+     "type_line": "Land",
+     "oracle_text": "{T}: Add {B}.",
+     "mana_cost": ""
+    },
+    {
+     "name": "Slitherbore Pathway",
+     "type_line": "Land",
+     "oracle_text": "{T}: Add {G}.",
+     "mana_cost": ""
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "78897104-80e1-4d8a-9958-145b40f679e8",
+   "oracle_id": "f6d24565-5b32-4eff-b2e0-6e2c25516ff0",
+   "name": "Deathcap Glade",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {B} or {G}.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 334,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.93"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a73297d2-580c-4174-a427-265f6916d09f",
+   "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+   "name": "Command Tower",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.29"
+   }
+  },
+  {
+   "object": "card",
+   "id": "450744cf-7eba-491b-97b0-ca80c6368bbb",
+   "oracle_id": "df317532-7d36-40fd-938f-e972749c8792",
+   "name": "Fyndhorn Elves",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {G}.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 215,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.72"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7bdb9bfe-5e56-429d-af23-7548532e2406",
+   "oracle_id": "6895d7a2-264b-4731-9294-c02e1e220384",
+   "name": "Miara, Thorn of the Glade",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Scout",
+   "oracle_text": "Whenever Miara or another Elf you control dies, you may pay {1} and 1 life. If you do, draw a card.\nPartner (You can have two commanders if both have partner.)",
+   "mana_cost": "{1}{B}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "2",
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 8111,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.32"
+   }
+  },
+  {
+   "object": "card",
+   "id": "fad2c6d4-03dd-4dab-861c-77c55bda0db7",
+   "oracle_id": "47c67df1-52f5-459f-b83e-6b971be9b294",
+   "name": "Skemfar Avenger",
+   "layout": "normal",
+   "type_line": "Creature — Elf Berserker",
+   "oracle_text": "Whenever another nontoken Elf or Berserker you control dies, you draw a card and you lose 1 life.",
+   "mana_cost": "{1}{B}",
+   "cmc": 2,
+   "power": "3",
+   "toughness": "1",
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 8248,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.37"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1f452927-4d04-4c1d-9d88-19901fd06937",
+   "oracle_id": "51b9d8ea-b0df-4a57-804e-6d395e301242",
+   "name": "Elvish Dreadlord",
+   "layout": "normal",
+   "type_line": "Creature — Zombie Elf",
+   "oracle_text": "Deathtouch\nWhen this creature dies, non-Elf creatures get -3/-3 until end of turn.\nEncore {5}{B}{B} ({5}{B}{B}, Exile this card from your graveyard: For each opponent, create a token copy that attacks that opponent this turn if able. They gain haste. Sacrifice them at the beginning of the next end step. Activate only as a sorcery.)",
+   "mana_cost": "{3}{B}{B}",
+   "cmc": 5,
+   "power": "3",
+   "toughness": "3",
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [
+    "Encore",
+    "Deathtouch"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 13093,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6040ba5e-7042-4095-9000-89bcb8ce1ea6",
+   "oracle_id": "20347559-95a9-4689-bb79-c5bb3809b719",
+   "name": "Elves of Deep Shadow",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {B}. This creature deals 1 damage to you.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 745,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.11"
+   }
+  },
+  {
+   "object": "card",
+   "id": "006ff5a3-355b-4a7d-b402-bb3c8d32a585",
+   "oracle_id": "6e2c2423-d854-4478-99e6-64f29851f026",
+   "name": "Elvish Archdruid",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Other Elf creatures you control get +1/+1.\n{T}: Add {G} for each Elf you control.",
+   "mana_cost": "{1}{G}{G}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 897,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "9.33"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4c92e444-2a33-4e67-a8be-8cf5d564e589",
+   "oracle_id": "ee35de1c-aef1-4bd4-85fd-fe77bc927790",
+   "name": "Marwyn, the Nurturer",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Druid",
+   "oracle_text": "Whenever another Elf you control enters, put a +1/+1 counter on Marwyn.\n{T}: Add an amount of {G} equal to Marwyn's power.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1225,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "7.02"
+   }
+  },
+  {
+   "object": "card",
+   "id": "42ed35e9-51cd-468a-86a9-9412553cf50d",
+   "oracle_id": "365548fb-5acc-4a8a-b20b-26d28b7d029f",
+   "name": "Village Rites",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nDraw two cards.",
+   "mana_cost": "{B}",
+   "cmc": 1,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 201,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.82"
+   }
+  },
+  {
+   "object": "card",
+   "id": "481d268a-848c-4ccd-95ff-eed77dc20776",
+   "oracle_id": "f275039e-3dba-49b0-92aa-92721b1c7f95",
+   "name": "Pact of the Serpent",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Choose a creature type. Target player draws X cards and loses X life, where X is the number of creatures they control of the chosen type.",
+   "mana_cost": "{1}{B}{B}",
+   "cmc": 3,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2296,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7d5bbb02-a04e-4add-ae9a-67819cffdb3a",
+   "oracle_id": "4741d842-12e6-4a8c-96b1-9e68c7074874",
+   "name": "Elderfang Venom",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Attacking Elves you control have deathtouch.\nWhenever an Elf you control dies, each opponent loses 1 life and you gain 1 life.",
+   "mana_cost": "{2}{B}{G}",
+   "cmc": 4,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5718,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.98"
+   }
+  },
+  {
+   "object": "card",
+   "id": "306e67b5-7d00-412a-894d-c9412cb9e4f2",
+   "oracle_id": "496ecb73-f508-4ac7-b101-23e03404580f",
+   "name": "Skemfar Shadowsage",
+   "layout": "normal",
+   "type_line": "Creature — Elf Cleric",
+   "oracle_text": "When this creature enters, choose one —\n• Each opponent loses X life, where X is the greatest number of creatures you control that have a creature type in common.\n• You gain X life, where X is the greatest number of creatures you control that have a creature type in common.",
+   "mana_cost": "{3}{B}",
+   "cmc": 4,
+   "power": "2",
+   "toughness": "5",
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 4650,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "0e13f735-54fa-42b6-aea4-ced33811d7d4",
+   "oracle_id": "0456ec64-2c81-4763-a352-8ff64a4c3d6b",
+   "name": "Deadly Rollick",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nExile target creature.",
+   "mana_cost": "{3}{B}",
+   "cmc": 4,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 105,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "27.22"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1918ea65-ab7f-4d40-97fd-a656c892a2a1",
+   "oracle_id": "032ec6e2-6cc3-4a97-9cc7-3233f5e11904",
+   "name": "Reclamation Sage",
+   "layout": "normal",
+   "type_line": "Creature — Elf Shaman",
+   "oracle_text": "When this creature enters, you may destroy target artifact or enchantment.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 339,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "3eaf48c9-09bc-4d81-a3a5-432219a71754",
+   "oracle_id": "8b20d6f4-6322-4435-92d5-acaae74774f4",
+   "name": "Canopy Tactician",
+   "layout": "normal",
+   "type_line": "Creature — Elf Warrior",
+   "oracle_text": "Other Elves you control get +1/+1.\n{T}: Add {G}{G}{G}.",
+   "mana_cost": "{3}{G}",
+   "cmc": 4,
+   "power": "3",
+   "toughness": "3",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3369,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.10"
+   }
+  },
+  {
+   "object": "card",
+   "id": "70479c44-da7c-48c7-8c6a-47210dc03277",
+   "oracle_id": "a2373025-20c1-4416-91f7-e51f68dbd146",
+   "name": "Elven Ambush",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Create a 1/1 green Elf Warrior creature token for each Elf you control.",
+   "mana_cost": "{3}{G}",
+   "cmc": 4,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2926,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.12"
+   }
+  },
+  {
+   "object": "card",
+   "id": "20602cb8-f925-4de0-ad4b-86d0f5514384",
+   "oracle_id": "7df3e379-c217-416e-a1c8-46338608c49e",
+   "name": "Elvish Promenade",
+   "layout": "normal",
+   "type_line": "Kindred Sorcery — Elf",
+   "oracle_text": "Create a 1/1 green Elf Warrior creature token for each Elf you control.",
+   "mana_cost": "{3}{G}",
+   "cmc": 4,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3170,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "7.12"
+   }
+  },
+  {
+   "object": "card",
+   "id": "0849f67b-da5d-49f7-840f-f87f48518156",
+   "oracle_id": "3f3439e1-75ce-482d-881f-836492dca6e9",
+   "name": "Lys Alana Huntmaster",
+   "layout": "normal",
+   "type_line": "Creature — Elf Warrior",
+   "oracle_text": "Whenever you cast an Elf spell, you may create a 1/1 green Elf Warrior creature token.",
+   "mana_cost": "{2}{G}{G}",
+   "cmc": 4,
+   "power": "3",
+   "toughness": "3",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2352,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.07"
+   }
+  },
+  {
+   "object": "card",
+   "id": "58da074a-a776-4e3f-be04-9e7f18320ae1",
+   "oracle_id": "bda83ef4-e345-495d-878c-4da171f997ba",
+   "name": "Elvish Warmaster",
+   "layout": "normal",
+   "type_line": "Creature — Elf Warrior",
+   "oracle_text": "Whenever one or more other Elves you control enter, create a 1/1 green Elf Warrior creature token. This ability triggers only once each turn.\n{5}{G}{G}: Elves you control get +2/+2 and gain deathtouch until end of turn.",
+   "mana_cost": "{1}{G}",
+   "cmc": 2,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1637,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.47"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7afa0ee5-a0b8-472e-9991-09402ddb5de3",
+   "oracle_id": "98295bdc-db58-4e1f-ad4c-63092aea207e",
+   "name": "Allosaurus Shepherd",
+   "layout": "normal",
+   "type_line": "Creature — Elf Shaman",
+   "oracle_text": "This spell can't be countered.\nGreen spells you control can't be countered.\n{4}{G}{G}: Until end of turn, each Elf creature you control has base power and toughness 5/5 and becomes a Dinosaur in addition to its other creature types.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1701,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "46.77"
+   }
+  },
+  {
+   "object": "card",
+   "id": "38807f17-1cf2-4736-ad10-df6c8b1a9f55",
+   "oracle_id": "50cee3ac-cba0-4abb-babf-de1928b1590e",
+   "name": "Timberwatch Elf",
+   "layout": "normal",
+   "type_line": "Creature — Elf",
+   "oracle_text": "{T}: Target creature gets +X/+X until end of turn, where X is the number of Elves on the battlefield.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "power": "1",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 4421,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.83"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1677d49e-3d63-45bd-9849-01b1bdd95ad8",
+   "oracle_id": "d0e810bb-5f38-4045-a718-30d423c05659",
+   "name": "Poison-Tip Archer",
+   "layout": "normal",
+   "type_line": "Creature — Elf Archer",
+   "oracle_text": "Reach (This creature can block creatures with flying.)\nDeathtouch (Any amount of damage this deals to a creature is enough to destroy it.)\nWhenever another creature dies, each opponent loses 1 life.",
+   "mana_cost": "{2}{B}{G}",
+   "cmc": 4,
+   "power": "2",
+   "toughness": "3",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Reach",
+    "Deathtouch"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1719,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.53"
+   }
+  },
+  {
+   "object": "card",
+   "id": "9eac78a2-599f-4dba-aec7-982c5ae3f75a",
+   "oracle_id": "0089b07c-7f47-4a9a-9fb7-cc38ec9d7bcd",
+   "name": "Harald, King of Skemfar",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Warrior",
+   "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen Harald enters, look at the top five cards of your library. You may reveal an Elf, Warrior, or Tyvar card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+   "mana_cost": "{1}{B}{G}",
+   "cmc": 3,
+   "power": "3",
+   "toughness": "2",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Menace"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 8739,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.25"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f8f29b57-172e-407b-b55e-32fe96198f92",
+   "oracle_id": "a85ee0cf-39ce-49f2-874a-f6f54ca1775f",
+   "name": "Attrition",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "{B}, Sacrifice a creature: Destroy target nonblack creature.",
+   "mana_cost": "{1}{B}{B}",
+   "cmc": 3,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 4915,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "18.80"
+   }
+  },
+  {
+   "object": "card",
+   "id": "01a543f0-72fe-4a30-a4a0-356971c1c68a",
+   "oracle_id": "a21d321b-2172-4577-a05b-399a019e3448",
+   "name": "Tyvar the Bellicose",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Warrior",
+   "oracle_text": "Whenever one or more Elves you control attack, they gain deathtouch until end of turn.\nEach creature you control has \"Whenever a mana ability of this creature resolves, put a number of +1/+1 counters on it equal to the amount of mana this creature produced. This ability triggers only once each turn.\"",
+   "mana_cost": "{2}{B}{G}",
+   "cmc": 4,
+   "power": "5",
+   "toughness": "4",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 6239,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "11.54"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f6cd7c08-f5d4-4bdc-a254-809d900b0fc3",
+   "oracle_id": "ccaa44f2-96be-44e2-884f-c31baa3908d5",
+   "name": "Kindred Dominance",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Choose a creature type. Destroy all creatures that aren't of the chosen type.",
+   "mana_cost": "{5}{B}{B}",
+   "cmc": 7,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 690,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.22"
+   }
+  },
+  {
+   "object": "card",
+   "id": "2ed6abbe-3ec0-48a9-94ad-e62660a63de0",
+   "oracle_id": "24882fa2-3fe9-4c1b-aa3d-0e6488b9db27",
+   "name": "Heroic Intervention",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Permanents you control gain hexproof and indestructible until end of turn.",
+   "mana_cost": "{1}{G}",
+   "cmc": 2,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 27,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "8.60"
+   }
+  },
+  {
+   "object": "card",
+   "id": "56f88a48-cced-4a9d-8c19-e4f105f0d8a2",
+   "oracle_id": "da3b17a2-e1e1-44e9-b9b1-ae54a92037db",
+   "name": "Three Tree City",
+   "layout": "normal",
+   "type_line": "Legendary Land",
+   "oracle_text": "As Three Tree City enters, choose a creature type.\n{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to the number of creatures you control of the chosen type.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 180,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "30.32"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ba98d363-194b-4bc0-b9fe-987c498ab6fa",
+   "oracle_id": "0b40032b-711d-499f-8bb9-87855f1fce9e",
+   "name": "Maralen of the Mornsong",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Wizard",
+   "oracle_text": "Players can't draw cards.\nAt the beginning of each player's draw step, that player loses 3 life, searches their library for a card, puts it into their hand, then shuffles.",
+   "mana_cost": "{1}{B}{B}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "3",
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 10473,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "30.30"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a24b4cb6-cebb-428b-8654-74347a6a8d63",
+   "oracle_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+   "name": "Demonic Tutor",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Search your library for a card, put that card into your hand, then shuffle.",
+   "mana_cost": "{1}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 66,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "63.97"
+   }
+  },
+  {
+   "object": "card",
+   "id": "d72ab698-de67-4ca8-8e42-b05346bf52fa",
+   "oracle_id": "038519b9-bca8-4b27-b5ac-2409595469d0",
+   "name": "Diabolic Intent",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a card, put that card into your hand, then shuffle.",
+   "mana_cost": "{1}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 276,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "15.70"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd",
+   "oracle_id": "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+   "name": "Llanowar Elves",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {G}.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 54,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.26"
+   }
+  },
+  {
+   "object": "card",
+   "id": "0d6d7d88-d82b-40f4-bf57-ec5d7c480689",
+   "oracle_id": "d78654fc-7d90-40ce-9c36-a211424d1a88",
+   "name": "Cover of Darkness",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "As this enchantment enters, choose a creature type.\nCreatures of the chosen type have fear. (They can't be blocked except by artifact creatures and/or black creatures.)",
+   "mana_cost": "{1}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1495,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "19.79"
+   }
+  },
+  {
+   "object": "card",
+   "id": "70d0540f-93c6-4af5-ab2d-65e6c03001c7",
+   "oracle_id": "127de52b-df75-4342-95a0-20d84c5bf916",
+   "name": "The Meathook Massacre",
+   "layout": "normal",
+   "type_line": "Legendary Enchantment",
+   "oracle_text": "When The Meathook Massacre enters, each creature gets -X/-X until end of turn.\nWhenever a creature you control dies, each opponent loses 1 life.\nWhenever a creature an opponent controls dies, you gain 1 life.",
+   "mana_cost": "{X}{B}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 520,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "25.63"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1132218d-56cd-441e-9006-df3c50344491",
+   "oracle_id": "a011aefe-5853-4435-b686-179e931ba897",
+   "name": "Joraga Treespeaker",
+   "layout": "leveler",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Level up {1}{G} ({1}{G}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 1-4\n1/2\n{T}: Add {G}{G}.\nLEVEL 5+\n1/4\nElves you control have \"{T}: Add {G}{G}.\"",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Level Up"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 4270,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.11"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7005bb21-0cec-4c19-a95b-99a1bac25aa4",
+   "oracle_id": "6f9ecfc4-85bd-4171-9031-dbe0e39e0135",
+   "name": "Profane Command",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Choose two —\n• Target player loses X life.\n• Return target creature card with mana value X or less from your graveyard to the battlefield.\n• Target creature gets -X/-X until end of turn.\n• Up to X target creatures gain fear until end of turn. (They can't be blocked except by artifact creatures and/or black creatures.)",
+   "mana_cost": "{X}{B}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5072,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.35"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4ac05a29-0722-4d8b-80e9-a46c38491c14",
+   "oracle_id": "b473e293-59e3-4e04-acf2-622604aeb25f",
+   "name": "Path of Ancestry",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\n{T}: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [
+    "Scry"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 15,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.24"
+   }
+  },
+  {
+   "object": "card",
+   "id": "175c6b1c-8790-41a2-ae15-5031206c410f",
+   "oracle_id": "b2c30683-cc7f-4341-add1-b08cb9b93eeb",
+   "name": "Morcant's Loyalist",
+   "layout": "normal",
+   "type_line": "Creature — Elf Warrior",
+   "oracle_text": "Other Elves you control get +1/+1.\nWhen this creature dies, return another target Elf card from your graveyard to your hand.",
+   "mana_cost": "{1}{B}{G}",
+   "cmc": 3,
+   "power": "3",
+   "toughness": "2",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5213,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.26"
+   }
+  },
+  {
+   "object": "card",
+   "id": "2e781bfd-f8cb-4d20-b977-4359f3a21311",
+   "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+   "name": "Forest",
+   "layout": "normal",
+   "type_line": "Basic Land — Forest",
+   "oracle_text": "({T}: Add {G}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "b233b117-9369-45c1-80c5-cc857386b6be",
+   "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+   "name": "Swamp",
+   "layout": "normal",
+   "type_line": "Basic Land — Swamp",
+   "oracle_text": "({T}: Add {B}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "66605fe1-9a20-4c95-b53e-1249cedb978b",
+   "oracle_id": "848c2b8f-8086-4047-8ad0-24b701dc4d0d",
+   "name": "Tyvar, Jubilant Brawler",
+   "layout": "normal",
+   "type_line": "Legendary Planeswalker — Tyvar",
+   "oracle_text": "You may activate abilities of creatures you control as though those creatures had haste.\n+1: Untap up to one target creature.\n−2: Mill three cards, then you may return a creature card with mana value 2 or less from your graveyard to the battlefield.",
+   "mana_cost": "{1}{B}{G}",
+   "cmc": 3,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Mill"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2239,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.72"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e7c5f681-0145-45e9-b943-ca9784cfdea0",
+   "oracle_id": "d0cc7e79-69dc-4f9d-9eed-1848f8ddb1be",
+   "name": "Harald Unites the Elves",
+   "layout": "saga",
+   "type_line": "Enchantment — Saga",
+   "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Mill three cards. You may put an Elf or Tyvar card from your graveyard onto the battlefield.\nII — Put a +1/+1 counter on each Elf you control.\nIII — Whenever an Elf you control attacks this turn, target creature an opponent controls gets -1/-1 until end of turn.",
+   "mana_cost": "{2}{B}{G}",
+   "cmc": 4,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Mill"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 12502,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.37"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+   "oracle_id": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+   "name": "Rogue's Passage",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{4}, {T}: Target creature can't be blocked this turn.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 18,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.41"
+   }
+  },
+  {
+   "object": "card",
+   "id": "dfe7b8bf-c150-4be0-aef4-e8bb6f09787a",
+   "oracle_id": "dd27c5fa-4355-4e5c-8219-b74cfe209da0",
+   "name": "High Perfect Morcant",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Noble",
+   "oracle_text": "Whenever High Perfect Morcant or another Elf you control enters, each opponent blights 1. (They each put a -1/-1 counter on a creature they control.)\nTap three untapped Elves you control: Proliferate. Activate only as a sorcery. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+   "mana_cost": "{2}{B}{G}",
+   "cmc": 4,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Blight",
+    "Proliferate"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3453,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.96"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ba1d99ca-740a-481a-be89-615e40d56d06",
+   "oracle_id": "ecc4e230-a546-4cb4-987c-87300060bbe2",
+   "name": "Trystan's Command",
+   "layout": "normal",
+   "type_line": "Kindred Sorcery — Elf",
+   "oracle_text": "Choose two —\n• Create a token that's a copy of target Elf you control.\n• Return one or two target permanent cards from your graveyard to your hand.\n• Destroy target creature or enchantment.\n• Creatures target player controls get +3/+3 until end of turn. Untap them.",
+   "mana_cost": "{4}{B}{G}",
+   "cmc": 6,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 7272,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.30"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c9a26f51-5bff-4f06-abaa-6fbb56a8b5b6",
+   "oracle_id": "ff01b408-6d17-40a3-9efd-a1b341ec1307",
+   "name": "Concordant Crossroads",
+   "layout": "normal",
+   "type_line": "World Enchantment",
+   "oracle_text": "All creatures have haste.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1474,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "40.95"
+   }
+  },
+  {
+   "object": "card",
+   "id": "daf4bcd2-3ae4-4803-9ea1-3bcc3de5ca59",
+   "oracle_id": "5da7eea8-bb9e-47ce-a554-8a1ee058bd7a",
+   "name": "Beast Whisperer",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Whenever you cast a creature spell, draw a card.",
+   "mana_cost": "{2}{G}{G}",
+   "cmc": 4,
+   "power": "2",
+   "toughness": "3",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 216,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "9.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "01c00d7b-7fac-4f8c-a1ea-de2cf4d06627",
+   "oracle_id": "30d0d75f-e94c-460b-b957-9f1d655c0f65",
+   "name": "Dwynen, Gilt-Leaf Daen",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Warrior",
+   "oracle_text": "Reach (This creature can block creatures with flying.)\nOther Elf creatures you control get +1/+1.\nWhenever Dwynen attacks, you gain 1 life for each attacking Elf you control.",
+   "mana_cost": "{2}{G}{G}",
+   "cmc": 4,
+   "power": "3",
+   "toughness": "4",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Reach"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2690,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "67ff9ba3-cd2b-4970-b4da-22104b10a4a4",
+   "oracle_id": "2d513c3e-bd27-479e-af32-7f66d96d0de0",
+   "name": "Yeva, Nature's Herald",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Shaman",
+   "oracle_text": "Flash (You may cast this spell any time you could cast an instant.)\nYou may cast green creature spells as though they had flash.",
+   "mana_cost": "{2}{G}{G}",
+   "cmc": 4,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Flash"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3279,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.90"
+   }
+  },
+  {
+   "object": "card",
+   "id": "3c1baaa2-bd0b-4627-b93a-0753e0acd0f2",
+   "oracle_id": "cce081eb-8820-415a-a7b2-3c5b9d4a2601",
+   "name": "Gala Greeters",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Alliance — Whenever another creature you control enters, choose one that hasn't been chosen this turn —\n• Put a +1/+1 counter on this creature.\n• Create a tapped Treasure token.\n• You gain 2 life.",
+   "mana_cost": "{1}{G}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Alliance",
+    "Treasure"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1770,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.48"
+   }
+  },
+  {
+   "object": "card",
+   "id": "8e04a31e-24b6-4d54-90c3-3f37d457131b",
+   "oracle_id": "0fd18a9b-c112-4e48-8fd7-e53fe4500943",
+   "name": "Kaysa",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Druid",
+   "oracle_text": "Green creatures you control get +1/+1.",
+   "mana_cost": "{3}{G}{G}",
+   "cmc": 5,
+   "power": "2",
+   "toughness": "3",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 20904,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "266316d3-3bbc-4283-aab8-69629855909f",
+   "oracle_id": "32116127-cf96-4a1b-8896-a1ebc087b597",
+   "name": "Llanowar Wastes",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{T}: Add {B} or {G}. This land deals 1 damage to you.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 141,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.94"
+   }
+  },
+  {
+   "object": "card",
+   "id": "d2124603-d20e-40eb-97f0-a66323397ac2",
+   "oracle_id": "2bd111bb-ce02-414c-b5b7-e0e037d8d96b",
+   "name": "Bolas's Citadel",
+   "layout": "normal",
+   "type_line": "Legendary Artifact",
+   "oracle_text": "You may look at the top card of your library any time.\nYou may play lands and cast spells from the top of your library. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.\n{T}, Sacrifice ten nonland permanents: Each opponent loses 10 life.",
+   "mana_cost": "{3}{B}{B}{B}",
+   "cmc": 6,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 280,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "15.26"
+   }
+  }
+ ],
+ "spellbook": {
+  "estimate": {
+   "tag": "P",
+   "flags": {
+    "joraga warcaller": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "priest of titania": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elvish harbinger": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "gnarlroot trapper": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elvish mystic": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "prowess of the fair": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "imperious perfect": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "seedborn muse": {
+     "gameChanger": true,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "tyvar kell": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "eladamri, lord of leaves": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "bojuka bog": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "wolverine riders": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "yavimaya, cradle of growth": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "heritage druid": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "ezuri, renegade leader": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "leaf-crowned visionary": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elvish champion": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "skullclamp": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "wirewood channeler": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "shaman of the pack": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "torment of hailfire": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "fallen ideal": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "wirewood lodge": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "gilt-leaf palace": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "darkbore pathway // slitherbore pathway": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "deathcap glade": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "command tower": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "fyndhorn elves": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "miara, thorn of the glade": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "skemfar avenger": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elvish dreadlord": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elves of deep shadow": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elvish archdruid": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "marwyn, the nurturer": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "village rites": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "pact of the serpent": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elderfang venom": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "skemfar shadowsage": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "deadly rollick": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "reclamation sage": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "canopy tactician": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elven ambush": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elvish promenade": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "lys alana huntmaster": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "elvish warmaster": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "allosaurus shepherd": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "timberwatch elf": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "poison-tip archer": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "harald, king of skemfar": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "attrition": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "tyvar the bellicose": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "kindred dominance": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "heroic intervention": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "three tree city": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "maralen of the mornsong": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "demonic tutor": {
+     "gameChanger": true,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "diabolic intent": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "llanowar elves": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "cover of darkness": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "the meathook massacre": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "joraga treespeaker": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "profane command": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "path of ancestry": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "morcant's loyalist": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "forest": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "swamp": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "tyvar, jubilant brawler": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "harald unites the elves": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "rogue's passage": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "high perfect morcant": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "trystan's command": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "concordant crossroads": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "beast whisperer": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "dwynen, gilt-leaf daen": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "yeva, nature's herald": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "gala greeters": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "kaysa": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "llanowar wastes": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "bolas's citadel": {
+     "gameChanger": true,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "lathril, blade of the elves": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    }
+   },
+   "combos": []
+  },
+  "combos": {
+   "included": [],
+   "almost": [
+    {
+     "id": "1376-2645",
+     "cards": [
+      "Staff of Domination",
+      "Priest of Titania"
+     ],
+     "produces": [
+      "Tap all creatures opponents control",
+      "Infinite card draw",
+      "Infinite draw triggers",
+      "Infinite lifegain",
+      "Infinite lifegain triggers",
+      "Infinite untap of creatures you control",
+      "Infinite mana creatures you control can produce",
+      "Infinite green mana"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 38347,
+     "description": "Activate Priest of Titania by tapping it, adding at least {G}{G}{G}{G}{G}.\nActivate Staff of Domination's third ability by paying {3} and tapping it, untapping Priest of Titania.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat.",
+     "missing": [
+      "Staff of Domination"
+     ]
+    },
+    {
+     "id": "2645-3151",
+     "cards": [
+      "Staff of Domination",
+      "Elvish Archdruid"
+     ],
+     "produces": [
+      "Tap all creatures opponents control",
+      "Infinite card draw",
+      "Infinite draw triggers",
+      "Infinite lifegain",
+      "Infinite lifegain triggers",
+      "Infinite untap of creatures you control",
+      "Infinite mana creatures you control can produce",
+      "Infinite green mana"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 34743,
+     "description": "Activate Elvish Archdruid by tapping it, adding at least {G}{G}{G}{G}{G}.\nActivate Staff of Domination's third ability by paying {3} and tapping it, untapping Elvish Archdruid.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat.",
+     "missing": [
+      "Staff of Domination"
+     ]
+    },
+    {
+     "id": "2436-2645",
+     "cards": [
+      "Staff of Domination",
+      "Marwyn, the Nurturer"
+     ],
+     "produces": [
+      "Tap all creatures opponents control",
+      "Infinite card draw",
+      "Infinite draw triggers",
+      "Infinite lifegain",
+      "Infinite lifegain triggers",
+      "Infinite mana creatures you control can produce",
+      "Infinite untap of creatures you control",
+      "Infinite green mana"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 33295,
+     "description": "Activate Marwyn by tapping it, adding at least {G}{G}{G}{G}{G}.\nActivate Staff of Domination's third ability by paying {3} and tapping it, untapping Marwyn.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat.",
+     "missing": [
+      "Staff of Domination"
+     ]
+    },
+    {
+     "id": "1376-2816",
+     "cards": [
+      "Umbral Mantle",
+      "Priest of Titania"
+     ],
+     "produces": [
+      "Infinite green mana",
+      "Infinitely large creature until end of turn",
+      "Infinite untap of creatures you control",
+      "Infinite mana creatures you control can produce"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 22862,
+     "description": "Activate Priest of Titania by tapping it, adding at least {G}{G}{G}.\nActivate Priest of Titania by paying {3} and untapping it, giving it +2/+2 until end of turn.\nRepeat.",
+     "missing": [
+      "Umbral Mantle"
+     ]
+    },
+    {
+     "id": "1084-7151",
+     "cards": [
+      "High Perfect Morcant",
+      "Flourishing Defenses"
+     ],
+     "produces": [
+      "Near-infinite creature ETB",
+      "Near-infinite creature tokens",
+      "Near-infinite proliferate",
+      "Reduce any number of opposing creatures' toughness to 0 whenever an Elf enters under your control",
+      "Reduce the toughness of creatures opponents control to 0"
+     ],
+     "bracketTag": "R",
+     "mvNeeded": 4,
+     "popularity": 21427,
+     "description": "Cast High Perfect Morcant either from your hand or the command zone by paying {2}{B}{G} plus commander tax if applicable.\nWhen High Perfect Morcant enters, its first ability triggers, causing each opponent to put a -1/-1 counter on a creature they control.\nFlourishing Defenses triggers for each counter placed this way. Resolve the first trigger, creating a 1/1 Elf Warrior creature token.\nWhen the Elf Warrior enters, High Perfect Morcant's first ability triggers, causing each opponent to put a -1/-1 counter on a creature they control.\nRepeat from step 3.",
+     "missing": [
+      "Flourishing Defenses"
+     ]
+    },
+    {
+     "id": "2816-3151",
+     "cards": [
+      "Umbral Mantle",
+      "Elvish Archdruid"
+     ],
+     "produces": [
+      "Infinite green mana",
+      "Infinitely large creature until end of turn",
+      "Infinite untap of creatures you control",
+      "Infinite mana creatures you control can produce"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 19900,
+     "description": "Activate Elvish Archdruid by tapping it, adding at least {G}{G}{G}.\nActivate Elvish Archdruid by paying {3} and untapping it, giving it +2/+2 until end of turn.\nRepeat.",
+     "missing": [
+      "Umbral Mantle"
+     ]
+    },
+    {
+     "id": "2436-2816",
+     "cards": [
+      "Umbral Mantle",
+      "Marwyn, the Nurturer"
+     ],
+     "produces": [
+      "Infinite green mana",
+      "Infinitely large creature until end of turn",
+      "Infinite untap of creatures you control",
+      "Infinite mana creatures you control can produce"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 2,
+     "popularity": 19652,
+     "description": "Activate Marwyn by tapping it, adding an amount of {G} equal to its power.\nActivate Marwyn by paying {3} and untapping it, giving it +2/+2 until end of turn.\nRepeat.",
+     "missing": [
+      "Umbral Mantle"
+     ]
+    },
+    {
+     "id": "1902-2645",
+     "cards": [
+      "Staff of Domination",
+      "Wirewood Channeler"
+     ],
+     "produces": [
+      "Tap all creatures opponents control",
+      "Infinite card draw",
+      "Infinite colored mana",
+      "Infinite draw triggers",
+      "Infinite lifegain",
+      "Infinite lifegain triggers",
+      "Infinite mana creatures you control can produce",
+      "Infinite untap of creatures you control"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 15201,
+     "description": "Activate Wirewood Channeler by tapping it, adding at least {G}{G}{G}{G}{G}.\nActivate Staff of Domination's third ability by paying {3} and tapping it, untapping Wirewood Channeler.\nActivate Staff of Domination's first ability by paying {1}, untapping it.\nRepeat.",
+     "missing": [
+      "Staff of Domination"
+     ]
+    },
+    {
+     "id": "1902-2816",
+     "cards": [
+      "Umbral Mantle",
+      "Wirewood Channeler"
+     ],
+     "produces": [
+      "Infinite colored mana",
+      "Infinitely large creature until end of turn",
+      "Infinite untap of creatures you control",
+      "Infinite mana creatures you control can produce"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 9305,
+     "description": "Activate Wirewood Channeler by tapping it, adding at least three mana of any color.\nActivate Wirewood Channeler by paying {3} and untapping it, giving it +2/+2 until end of turn.\nRepeat.",
+     "missing": [
+      "Umbral Mantle"
+     ]
+    },
+    {
+     "id": "1211-4603",
+     "cards": [
+      "Maralen of the Mornsong",
+      "Opposition Agent"
+     ],
+     "produces": [
+      "Lock",
+      "Players can't draw cards",
+      "Exile a card of your choice from an opponent's library on each opponent's turn and you may cast that card"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 8234,
+     "description": "At the beginning of your draw step, Maralen triggers, causing you to lose three life, then search your library for a card and put it into your hand.\nDuring each opponent's draw step, Maralen triggers, causing them to lose three life, then causing you to search their library for a card and exile it.\nYou may play cards exiled this way due to Opposition Agent.",
+     "missing": [
+      "Opposition Agent"
+     ]
+    },
+    {
+     "id": "1376-5200",
+     "cards": [
+      "Sword of the Paruns",
+      "Priest of Titania"
+     ],
+     "produces": [
+      "Infinite mana creatures you control can produce",
+      "Infinite untap of creatures you control",
+      "Infinite green mana"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 5657,
+     "description": "Activate Priest of Titania by tapping it, adding at least {G}{G}{G}{G}.\nActivate Sword of the Paruns by paying {3}, untapping Priest of Titania\nRepeat.",
+     "missing": [
+      "Sword of the Paruns"
+     ]
+    },
+    {
+     "id": "3151-5200",
+     "cards": [
+      "Sword of the Paruns",
+      "Elvish Archdruid"
+     ],
+     "produces": [
+      "Infinite mana creatures you control can produce",
+      "Infinite untap of creatures you control",
+      "Infinite green mana"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 5254,
+     "description": "Activate Elvish Archdruid by tapping it, adding at least {G}{G}{G}{G}.\nActivate Sword of the Paruns by paying {3}, untapping Elvish Archdruid\nRepeat.",
+     "missing": [
+      "Sword of the Paruns"
+     ]
+    },
+    {
+     "id": "2436-5200",
+     "cards": [
+      "Sword of the Paruns",
+      "Marwyn, the Nurturer"
+     ],
+     "produces": [
+      "Infinite mana creatures you control can produce",
+      "Infinite untap of creatures you control",
+      "Infinite green mana"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 4801,
+     "description": "Activate Marwyn by tapping it, adding at least {G}{G}{G}{G}.\nActivate Sword of the Paruns by paying {3}, untapping Marwyn\nRepeat.",
+     "missing": [
+      "Sword of the Paruns"
+     ]
+    },
+    {
+     "id": "215-1322-1376",
+     "cards": [
+      "Temur Sabertooth",
+      "Concordant Crossroads",
+      "Priest of Titania"
+     ],
+     "produces": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite blinking of some creatures",
+      "Infinite green mana",
+      "Infinite storm count"
+     ],
+     "bracketTag": "E",
+     "mvNeeded": 0,
+     "popularity": 4574,
+     "description": "Activate Priest of Titania by tapping it, adding an amount of {G}.\nActivate Temur Sabertooth by paying {1}{G}, returning Priest of Titania from the battlefield to your hand.\nCast Priest of Titania by paying its mana cost.\nRepeat.",
+     "missing": [
+      "Temur Sabertooth"
+     ]
+    },
+    {
+     "id": "1902-5200",
+     "cards": [
+      "Sword of the Paruns",
+      "Wirewood Channeler"
+     ],
+     "produces": [
+      "Infinite colored mana",
+      "Infinite mana creatures you control can produce",
+      "Infinite untap of creatures you control"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 2928,
+     "description": "Activate Wirewood Channeler by tapping it, adding at least four mana of any color.\nActivate Sword of the Paruns by paying {3}, untapping Wirewood Channeler\nRepeat.",
+     "missing": [
+      "Sword of the Paruns"
+     ]
+    },
+    {
+     "id": "215-1322-3151",
+     "cards": [
+      "Temur Sabertooth",
+      "Concordant Crossroads",
+      "Elvish Archdruid"
+     ],
+     "produces": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite blinking of some creatures",
+      "Infinite green mana",
+      "Infinite storm count"
+     ],
+     "bracketTag": "E",
+     "mvNeeded": 0,
+     "popularity": 2858,
+     "description": "Activate Elvish Archdruid by tapping it, adding an amount of {G}.\nActivate Temur Sabertooth by paying {1}{G}, returning Elvish Archdruid from the battlefield to your hand.\nCast Elvish Archdruid by paying its mana cost.\nRepeat.",
+     "missing": [
+      "Temur Sabertooth"
+     ]
+    },
+    {
+     "id": "215-1322-1902",
+     "cards": [
+      "Temur Sabertooth",
+      "Concordant Crossroads",
+      "Wirewood Channeler"
+     ],
+     "produces": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite blinking",
+      "Infinite colored mana",
+      "Infinite storm count"
+     ],
+     "bracketTag": "E",
+     "mvNeeded": 0,
+     "popularity": 1090,
+     "description": "Activate Wirewood Channeler by tapping it, adding an amount of {G}.\nActivate Temur Sabertooth by paying {1}{G}, returning Wirewood Channeler from the battlefield to your hand.\nCast Wirewood Channeler by paying its mana cost.\nRepeat.",
+     "missing": [
+      "Temur Sabertooth"
+     ]
+    },
+    {
+     "id": "215-1376-4927",
+     "cards": [
+      "Temur Sabertooth",
+      "Priest of Titania",
+      "Tyvar, Jubilant Brawler"
+     ],
+     "produces": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite blinking of some creatures",
+      "Infinite green mana",
+      "Infinite storm count"
+     ],
+     "bracketTag": "E",
+     "mvNeeded": 0,
+     "popularity": 625,
+     "description": "Activate Priest of Titania by tapping it, adding an amount of {G}.\nActivate Temur Sabertooth by paying {1}{G}, returning Priest of Titania from the battlefield to your hand.\nCast Priest of Titania by paying its mana cost.\nRepeat.",
+     "missing": [
+      "Temur Sabertooth"
+     ]
+    },
+    {
+     "id": "215-3151-4927",
+     "cards": [
+      "Temur Sabertooth",
+      "Elvish Archdruid",
+      "Tyvar, Jubilant Brawler"
+     ],
+     "produces": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite blinking of some creatures",
+      "Infinite green mana",
+      "Infinite storm count"
+     ],
+     "bracketTag": "E",
+     "mvNeeded": 0,
+     "popularity": 613,
+     "description": "Activate Elvish Archdruid by tapping it, adding an amount of {G}.\nActivate Temur Sabertooth by paying {1}{G}, returning Elvish Archdruid from the battlefield to your hand.\nCast Elvish Archdruid by paying its mana cost.\nRepeat.",
+     "missing": [
+      "Temur Sabertooth"
+     ]
+    },
+    {
+     "id": "6215-6216",
+     "cards": [
+      "Tombstone Stairwell",
+      "Poison-Tip Archer"
+     ],
+     "produces": [
+      "Near-infinite creature ETB",
+      "Near-infinite creature LTB",
+      "Near-infinite lifeloss",
+      "Near-infinite death triggers"
+     ],
+     "bracketTag": "R",
+     "mvNeeded": 0,
+     "popularity": 492,
+     "description": "At the beginning of each upkeep, Tombostone Stairwell's first ability triggers, causing each player to create a 2/2 Zombie creature token for each creature card in their graveyard.\nAt the beginning of each end step, Tombstone Stairwell's second ability triggers, destroying all tokens created by it.\nWhen the token(s) die, Poison-Tip Archer triggers that many times, causing each opponent to lose that much life.\nRepeat during each turn.",
+     "missing": [
+      "Tombstone Stairwell"
+     ]
+    },
+    {
+     "id": "7439-7442",
+     "cards": [
+      "Yavimaya Bloomsage // Channel",
+      "Torment of Hailfire"
+     ],
+     "produces": [
+      "Near-infinite lifeloss"
+     ],
+     "bracketTag": "R",
+     "mvNeeded": 4,
+     "popularity": 438,
+     "description": "Cast a copy of Channel by paying {G}{G}.\nActivate the ability granted by Channel by paying 1 life, adding {C}.\nRepeat step 2 as desired.\nCast Torment of Hailfire by paying {B}{B} and all remaining available mana. Each opponent will lose 3 life unless they sacrifice a nonland permanent or discard a card for each mana paid beyond the {B}{B}.",
+     "missing": [
+      "Yavimaya Bloomsage // Channel"
+     ]
+    },
+    {
+     "id": "215-1902-4927",
+     "cards": [
+      "Temur Sabertooth",
+      "Wirewood Channeler",
+      "Tyvar, Jubilant Brawler"
+     ],
+     "produces": [
+      "Infinite creature ETB",
+      "Infinite creature LTB",
+      "Infinite blinking",
+      "Infinite colored mana",
+      "Infinite storm count"
+     ],
+     "bracketTag": "E",
+     "mvNeeded": 0,
+     "popularity": 326,
+     "description": "Activate Wirewood Channeler by tapping it, adding an amount of {G}.\nActivate Temur Sabertooth by paying {1}{G}, returning Wirewood Channeler from the battlefield to your hand.\nCast Wirewood Channeler by paying its mana cost.\nRepeat.",
+     "missing": [
+      "Temur Sabertooth"
+     ]
+    },
+    {
+     "id": "1172-7442",
+     "cards": [
+      "Channel",
+      "Torment of Hailfire"
+     ],
+     "produces": [
+      "Near-infinite lifeloss"
+     ],
+     "bracketTag": "B",
+     "mvNeeded": 4,
+     "popularity": 0,
+     "description": "Cast Channel by paying {G}{G}.\nActivate the ability granted by Channel by paying 1 life, adding {C}.\nRepeat step 2 as desired.\nCast Torment of Hailfire by paying {B}{B} and all remaining available mana. Each opponent will lose 3 life unless they sacrifice a nonland permanent or discard a card for each mana paid beyond the {B}{B}.",
+     "missing": [
+      "Channel"
+     ]
+    }
+   ]
+  }
+ }
+}

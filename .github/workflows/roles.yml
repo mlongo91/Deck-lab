@@ -1,0 +1,44 @@
+name: Refresh card roles
+
+# Builds app/data/roles.json (card name -> role tags such as ramp, removal, tutor)
+# from Scryfall's community oracle tags. Requirement DAT-04; see governance/04_DLAB_Design.md.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 8 * * 2"     # every Tuesday, 08:17 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build roles.json
+        run: node tools/build_roles.mjs
+      - name: Sanity check
+        run: |
+          node -e '
+            const d = JSON.parse(require("fs").readFileSync("app/data/roles.json","utf8"));
+            const n = d.names.length, b = JSON.stringify(d).length;
+            console.log("cards", n, "bytes", b);
+            if (n < 15000) { console.error("too few cards - refusing to commit"); process.exit(1); }
+            if (b > 1048576) { console.error("over the 1 MB budget"); process.exit(1); }
+            const sol = d.names.indexOf("Sol Ring");
+            if (sol < 0 || !d.cards[sol].includes(d.roles.indexOf("ramp"))) { console.error("Sol Ring is not ramp - tag data looks wrong"); process.exit(1); }'
+      - name: Commit if changed
+        run: |
+          git config user.name "roles-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add app/data/roles.json
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "Refresh card roles $(date -u +%Y-%m-%d)"
+            git push
+          fi

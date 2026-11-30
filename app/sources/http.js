@@ -20,13 +20,23 @@ export class HttpError extends Error {
  * @param {{method?:string, json?:any, headers?:object, timeoutMs?:number, fetchImpl?:Function}} opts
  */
 export async function request(url, opts = {}){
+  // 429 / 503: back off and retry (Retry-After if given, else 1s, 2s, 4s).
+  for (let attempt = 0; ; attempt++){
+    const r = await requestOnce(url, opts);
+    if ((r.status !== 429 && r.status !== 503) || attempt >= (opts.retries ?? 3)) return r;
+    const ra = parseFloat(r.retryAfter); const wait = (isFinite(ra) ? ra * 1000 : 1000 * 2 ** attempt);
+    await new Promise(res => setTimeout(res, Math.min(wait, 15000)));
+  }
+}
+
+async function requestOnce(url, opts){
   const method = opts.method || (opts.json !== undefined ? "POST" : "GET");
   const headers = { "Accept": "application/json", "User-Agent": USER_AGENT, ...(opts.headers || {}) };
   if (opts.json !== undefined) headers["Content-Type"] = "application/json";
   const native = !opts.fetchImpl && nativeHttp();
   if (native){
     const r = await native.request({ url, method, headers, data: opts.json, connectTimeout: opts.timeoutMs || 20000, readTimeout: opts.timeoutMs || 20000 });
-    return { status: r.status, ok: r.status >= 200 && r.status < 300, data: r.data };
+    return { status: r.status, ok: r.status >= 200 && r.status < 300, data: r.data, retryAfter: r.headers && (r.headers["Retry-After"] || r.headers["retry-after"]) };
   }
   const f = opts.fetchImpl || globalThis.fetch;
   const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), opts.timeoutMs || 20000);
@@ -34,7 +44,7 @@ export async function request(url, opts = {}){
     const r = await f(url, { method, headers, body: opts.json !== undefined ? JSON.stringify(opts.json) : undefined, signal: ctrl.signal });
     const text = await r.text();
     let data = text; try { data = JSON.parse(text); } catch {}
-    return { status: r.status, ok: r.ok, data };
+    return { status: r.status, ok: r.ok, data, retryAfter: r.headers.get("retry-after") };
   } finally { clearTimeout(timer); }
 }
 

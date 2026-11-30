@@ -1,0 +1,3255 @@
+{
+ "_source": "Scryfall + Commander Spellbook live, 2026-11-30",
+ "deck": {
+  "commanders": [
+   {
+    "name": "Wyleth, Soul of Steel",
+    "qty": 1
+   }
+  ],
+  "companion": null,
+  "main": [
+   {
+    "name": "Arcane Signet",
+    "qty": 1
+   },
+   {
+    "name": "Basilisk Collar",
+    "qty": 1
+   },
+   {
+    "name": "Battlefield Forge",
+    "qty": 1
+   },
+   {
+    "name": "Blackblade Reforged",
+    "qty": 1
+   },
+   {
+    "name": "Blazing Sunsteel",
+    "qty": 1
+   },
+   {
+    "name": "Bloodforged Battle-Axe",
+    "qty": 1
+   },
+   {
+    "name": "Boros Charm",
+    "qty": 1
+   },
+   {
+    "name": "Boros Garrison",
+    "qty": 1
+   },
+   {
+    "name": "Boros Guildgate",
+    "qty": 1
+   },
+   {
+    "name": "Boros Signet",
+    "qty": 1
+   },
+   {
+    "name": "Brilliant Restoration",
+    "qty": 1
+   },
+   {
+    "name": "Bulk Up",
+    "qty": 1
+   },
+   {
+    "name": "Burnished Hart",
+    "qty": 1
+   },
+   {
+    "name": "Champion's Helm",
+    "qty": 1
+   },
+   {
+    "name": "Chaos Warp",
+    "qty": 1
+   },
+   {
+    "name": "Colossus Hammer",
+    "qty": 1
+   },
+   {
+    "name": "Comeuppance",
+    "qty": 1
+   },
+   {
+    "name": "Command Beacon",
+    "qty": 1
+   },
+   {
+    "name": "Command Tower",
+    "qty": 1
+   },
+   {
+    "name": "Council's Judgment",
+    "qty": 1
+   },
+   {
+    "name": "Danitha Capashen, Paragon",
+    "qty": 1
+   },
+   {
+    "name": "Dawn Charm",
+    "qty": 1
+   },
+   {
+    "name": "Deflecting Palm",
+    "qty": 1
+   },
+   {
+    "name": "Disenchant",
+    "qty": 1
+   },
+   {
+    "name": "Enlightened Tutor",
+    "qty": 1
+   },
+   {
+    "name": "Evolving Wilds",
+    "qty": 1
+   },
+   {
+    "name": "Face of Divinity",
+    "qty": 1
+   },
+   {
+    "name": "Fellwar Stone",
+    "qty": 1
+   },
+   {
+    "name": "Fireshrieker",
+    "qty": 1
+   },
+   {
+    "name": "Forgotten Cave",
+    "qty": 1
+   },
+   {
+    "name": "Grafted Exoskeleton",
+    "qty": 1
+   },
+   {
+    "name": "Hammer of Nazahn",
+    "qty": 1
+   },
+   {
+    "name": "Haunted Cloak",
+    "qty": 1
+   },
+   {
+    "name": "Hexplate Wallbreaker",
+    "qty": 1
+   },
+   {
+    "name": "Kediss, Emberclaw Familiar",
+    "qty": 1
+   },
+   {
+    "name": "Legion Leadership",
+    "qty": 1
+   },
+   {
+    "name": "Lightning Greaves",
+    "qty": 1
+   },
+   {
+    "name": "Mantle of the Ancients",
+    "qty": 1
+   },
+   {
+    "name": "Mask of Memory",
+    "qty": 1
+   },
+   {
+    "name": "Masterwork of Ingenuity",
+    "qty": 1
+   },
+   {
+    "name": "Mind Stone",
+    "qty": 1
+   },
+   {
+    "name": "Mother of Runes",
+    "qty": 1
+   },
+   {
+    "name": "Mountain",
+    "qty": 7
+   },
+   {
+    "name": "Myriad Landscape",
+    "qty": 1
+   },
+   {
+    "name": "On Serra's Wings",
+    "qty": 1
+   },
+   {
+    "name": "Plains",
+    "qty": 15
+   },
+   {
+    "name": "Puresteel Paladin",
+    "qty": 1
+   },
+   {
+    "name": "Reconnaissance",
+    "qty": 1
+   },
+   {
+    "name": "Relentless Assault",
+    "qty": 1
+   },
+   {
+    "name": "Response // Resurgence",
+    "qty": 1
+   },
+   {
+    "name": "Return to Dust",
+    "qty": 1
+   },
+   {
+    "name": "Rip Apart",
+    "qty": 1
+   },
+   {
+    "name": "Rogue's Passage",
+    "qty": 1
+   },
+   {
+    "name": "Sacred Foundry",
+    "qty": 1
+   },
+   {
+    "name": "Shardmage's Rescue",
+    "qty": 1
+   },
+   {
+    "name": "Sigarda's Aid",
+    "qty": 1
+   },
+   {
+    "name": "Slayers' Stronghold",
+    "qty": 1
+   },
+   {
+    "name": "Sol Ring",
+    "qty": 1
+   },
+   {
+    "name": "Steelshaper's Gift",
+    "qty": 1
+   },
+   {
+    "name": "Stone Quarry",
+    "qty": 1
+   },
+   {
+    "name": "Sunforger",
+    "qty": 1
+   },
+   {
+    "name": "Sunhome, Fortress of the Legion",
+    "qty": 1
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "qty": 1
+   },
+   {
+    "name": "Sword of Hours",
+    "qty": 1
+   },
+   {
+    "name": "Sword of the Animist",
+    "qty": 1
+   },
+   {
+    "name": "Swords to Plowshares",
+    "qty": 1
+   },
+   {
+    "name": "Thought Vessel",
+    "qty": 1
+   },
+   {
+    "name": "Thran Power Suit",
+    "qty": 1
+   },
+   {
+    "name": "Timely Ward",
+    "qty": 1
+   },
+   {
+    "name": "Trailblazer's Boots",
+    "qty": 1
+   },
+   {
+    "name": "Twinblade Blessing",
+    "qty": 1
+   },
+   {
+    "name": "Unbreakable Formation",
+    "qty": 1
+   },
+   {
+    "name": "Unquestioned Authority",
+    "qty": 1
+   },
+   {
+    "name": "Valorous Stance",
+    "qty": 1
+   },
+   {
+    "name": "Wear // Tear",
+    "qty": 1
+   },
+   {
+    "name": "Weathered Wayfarer",
+    "qty": 1
+   },
+   {
+    "name": "Whispersilk Cloak",
+    "qty": 1
+   },
+   {
+    "name": "Wind-Scarred Crag",
+    "qty": 1
+   },
+   {
+    "name": "Winds of Rath",
+    "qty": 1
+   }
+  ],
+  "excluded": [
+   {
+    "name": "Abrade",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Armillary Sphere",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Blade of Selves",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Bonesplitter",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Brass Squire",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Cast into the Fire",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Comet Storm",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Condemn",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Decanter of Endless Water",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Decaying Time Loop",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Dualcaster Mage",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Encroaching Wastes",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Expedite",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Explorer's Scope",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Faith Unbroken",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Fists of Flame",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Flickerwisp",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Fountain Watch",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Generous Gift",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Golem-Skin Gauntlets",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Hero's Blade",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Ironclad Slayer",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Jaya's Immolating Inferno",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Kor Cartographer",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Leyline of Sanctity",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Loxodon Warhammer",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Lunarch Mantle",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Marked by Honor",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Martial Coup",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Mask of Avacyn",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Master Warcraft",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Memorial to War",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Odric, Lunarch Marshal",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Oppressive Rays",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Oreskos Explorer",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Plains",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Relic Seeker",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Ring of Thune",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Ring of Valkas",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Rupture Spire",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Scrollshift",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Secluded Steppe",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Sentinel's Eyes",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Skywhaler's Shot",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Smoke Bomb",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Spirit Mantle",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Sram, Senior Edificer",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Sword of Vengeance",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Talisman of Conviction",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Temur Battle Rage",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "The Millennium Calendar",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Thraben Charm",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Tiana, Ship's Caretaker",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Transguild Promenade",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Volcanic Fallout",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Wayfarer's Bauble",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "White Sun's Zenith",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Wild Ricochet",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   },
+   {
+    "name": "Word of Seizing",
+    "qty": 1,
+    "why": "sideboard/maybeboard"
+   }
+  ],
+  "unparsed": [],
+  "source": {
+   "kind": "text",
+   "ref": null
+  }
+ },
+ "cards": [
+  {
+   "object": "card",
+   "id": "7c5ada8c-98f2-4f9c-bcb5-dfa4f804fbe6",
+   "oracle_id": "35bef4d3-4473-4265-86b0-f1393c82fd1d",
+   "name": "Wyleth, Soul of Steel",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Warrior",
+   "oracle_text": "Trample\nWhenever Wyleth attacks, draw a card for each Aura and Equipment attached to it.",
+   "mana_cost": "{1}{R}{W}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [
+    "Trample"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 7190,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "795df2ee-fbfc-4961-852c-e3ec50cc52da",
+   "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+   "name": "Arcane Signet",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.47"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7b36fba7-71f7-4b7f-bde5-b3a9752ad21c",
+   "oracle_id": "f5f4dd28-f4ae-4d39-b9b8-6ebfd63c93fe",
+   "name": "Basilisk Collar",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has deathtouch and lifelink. (Any amount of damage it deals to a creature is enough to destroy it. Damage dealt by this creature also causes you to gain that much life.)\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{1}",
+   "cmc": 1,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 257,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.30"
+   }
+  },
+  {
+   "object": "card",
+   "id": "8df9b92c-7d6b-4ded-a025-6db9750b70a7",
+   "oracle_id": "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+   "name": "Battlefield Forge",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{T}: Add {R} or {W}. This land deals 1 damage to you.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 115,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.22"
+   }
+  },
+  {
+   "object": "card",
+   "id": "240448cd-c308-49ae-9e4b-0c35adc59fba",
+   "oracle_id": "dca51281-fb21-45b6-beb4-1f13397caee2",
+   "name": "Blackblade Reforged",
+   "layout": "normal",
+   "type_line": "Legendary Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +1/+1 for each land you control.\nEquip legendary creature {3}\nEquip {7}",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 366,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.50"
+   }
+  },
+  {
+   "object": "card",
+   "id": "69d276fe-5f2b-41aa-80fa-64d3b60fd54f",
+   "oracle_id": "46c77100-ab2e-43eb-b1cb-c22ed114213e",
+   "name": "Blazing Sunsteel",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +1/+0 for each opponent you have.\nWhenever equipped creature is dealt damage, it deals that much damage to any target.\nEquip {4}",
+   "mana_cost": "{1}{R}",
+   "cmc": 2,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 6389,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "5.46"
+   }
+  },
+  {
+   "object": "card",
+   "id": "14f12690-377e-46ae-bbae-f17c27b6acb4",
+   "oracle_id": "81a7f559-5edd-47ec-91f7-51e5ee998ed0",
+   "name": "Bloodforged Battle-Axe",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +2/+0.\nWhenever equipped creature deals combat damage to a player, create a token that's a copy of this Equipment.\nEquip {2}",
+   "mana_cost": "{1}",
+   "cmc": 1,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1585,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.69"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e0d8c9f6-cbbd-4694-b100-01cfb81036cc",
+   "oracle_id": "2679d0dd-ba30-4a1c-b6a0-b3ac6c790496",
+   "name": "Boros Charm",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Choose one —\n• Boros Charm deals 4 damage to target player or planeswalker.\n• Permanents you control gain indestructible until end of turn.\n• Target creature gains double strike until end of turn.",
+   "mana_cost": "{R}{W}",
+   "cmc": 2,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 181,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1",
+   "oracle_id": "8fa3ac81-3dfe-4565-be99-5554f7597b4b",
+   "name": "Boros Garrison",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {R}{W}.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 539,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.24"
+   }
+  },
+  {
+   "object": "card",
+   "id": "3e3c74ea-40e9-4ad9-a491-c208403b68ad",
+   "oracle_id": "73c423b7-cab8-4e69-8070-9edbf96a6c2c",
+   "name": "Boros Guildgate",
+   "layout": "normal",
+   "type_line": "Land — Gate",
+   "oracle_text": "This land enters tapped.\n{T}: Add {R} or {W}.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1916,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.25"
+   }
+  },
+  {
+   "object": "card",
+   "id": "49c37c0e-d363-4033-a069-710241cd9923",
+   "oracle_id": "41c84665-1f99-40ab-aaca-1188649eb263",
+   "name": "Boros Signet",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "{1}, {T}: Add {R}{W}.",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 260,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.70"
+   }
+  },
+  {
+   "object": "card",
+   "id": "64f7a506-0aa1-4c2d-b322-e0e9179d05fb",
+   "oracle_id": "9584a8ae-2aba-42b8-8983-0467d6bd5698",
+   "name": "Brilliant Restoration",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Return all artifact and enchantment cards from your graveyard to the battlefield.",
+   "mana_cost": "{3}{W}{W}{W}{W}",
+   "cmc": 7,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2446,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.93"
+   }
+  },
+  {
+   "object": "card",
+   "id": "977dcc50-da10-4281-b522-9240c1204f5d",
+   "oracle_id": "fade8af0-5fdb-4237-9dd6-48bfd1d62767",
+   "name": "Bulk Up",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Double target creature's power until end of turn.\nFlashback {4}{R}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+   "mana_cost": "{1}{R}",
+   "cmc": 2,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Flashback",
+    "Double"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1375,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.30"
+   }
+  },
+  {
+   "object": "card",
+   "id": "65ebbff0-fbe6-4310-a33f-e00bb2534979",
+   "oracle_id": "893fed41-c144-433f-af88-bc7d419b7fb3",
+   "name": "Burnished Hart",
+   "layout": "normal",
+   "type_line": "Artifact Creature — Elk",
+   "oracle_text": "{3}, Sacrifice this creature: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle.",
+   "mana_cost": "{3}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 537,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.21"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c6548a30-577a-47e7-aa6e-8f6db1f7b78e",
+   "oracle_id": "c01aafb8-3da5-4eb1-8731-2a223e747d63",
+   "name": "Champion's Helm",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +2/+2.\nAs long as equipped creature is legendary, it has hexproof. (It can't be the target of spells or abilities your opponents control.)\nEquip {1}",
+   "mana_cost": "{3}",
+   "cmc": 3,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 730,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.53"
+   }
+  },
+  {
+   "object": "card",
+   "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1",
+   "oracle_id": "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8",
+   "name": "Chaos Warp",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "The owner of target permanent shuffles it into their library, then reveals the top card of their library. If it's a permanent card, they put it onto the battlefield.",
+   "mana_cost": "{2}{R}",
+   "cmc": 3,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 28,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.85"
+   }
+  },
+  {
+   "object": "card",
+   "id": "897a134e-7e61-4fe1-bbae-23ef1fe5c0cf",
+   "oracle_id": "8ec03b88-8d3a-4a32-8b7c-7da59b0c03d0",
+   "name": "Colossus Hammer",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +10/+10 and loses flying.\nEquip {8} ({8}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{1}",
+   "cmc": 1,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 809,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.20"
+   }
+  },
+  {
+   "object": "card",
+   "id": "b63d828d-4f62-424b-969a-00dcc4651b56",
+   "oracle_id": "01f29158-2dc9-4b9d-b726-add5d3fd5782",
+   "name": "Comeuppance",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Prevent all damage that would be dealt to you and planeswalkers you control this turn by sources you don't control. If damage from a creature source is prevented this way, Comeuppance deals that much damage to that creature. If damage from a noncreature source is prevented this way, Comeuppance deals that much damage to the source's controller.",
+   "mana_cost": "{3}{W}",
+   "cmc": 4,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2971,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "6.07"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e537cbf9-1e27-48bf-bb52-97daf3e5b41d",
+   "oracle_id": "7e8c2a18-e404-40ff-a9e0-ec3eeb6d576e",
+   "name": "Command Beacon",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{T}, Sacrifice this land: Put your commander into your hand from the command zone.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 184,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.60"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a73297d2-580c-4174-a427-265f6916d09f",
+   "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+   "name": "Command Tower",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.29"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4005e82f-0b30-4165-87e2-51250c00adb0",
+   "oracle_id": "acf4d685-a718-42f7-9a7a-dee069ae8db2",
+   "name": "Council's Judgment",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Will of the council — Starting with you, each player votes for a nonland permanent you don't control. Exile each permanent with the most votes or tied for most votes.",
+   "mana_cost": "{1}{W}{W}",
+   "cmc": 3,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Will of the council"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3580,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.80"
+   }
+  },
+  {
+   "object": "card",
+   "id": "21b78c55-20cf-4a65-b50b-2f8093465646",
+   "oracle_id": "4b6377da-83e7-4519-9582-16a9c16b8faa",
+   "name": "Danitha Capashen, Paragon",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Knight",
+   "oracle_text": "First strike, vigilance, lifelink\nAura and Equipment spells you cast cost {1} less to cast.",
+   "mana_cost": "{2}{W}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Lifelink",
+    "Vigilance",
+    "First strike"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 813,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "fc47e26a-2ba6-4b7a-bb03-43f7ecb9012e",
+   "oracle_id": "a8f5cfa7-4956-4182-8e44-acf3493239f0",
+   "name": "Dawn Charm",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Choose one —\n• Prevent all combat damage that would be dealt this turn.\n• Regenerate target creature.\n• Counter target spell that targets you.",
+   "mana_cost": "{1}{W}",
+   "cmc": 2,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Regenerate"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2078,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.26"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c5bda1a7-537f-4a80-95a0-c45eb127969b",
+   "oracle_id": "dc5dffc8-fac5-4956-bac4-1ad2cc16f6be",
+   "name": "Deflecting Palm",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "The next time a source of your choice would deal damage to you this turn, prevent that damage. If damage is prevented this way, Deflecting Palm deals that much damage to that source's controller.",
+   "mana_cost": "{R}{W}",
+   "cmc": 2,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1136,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7ac43e16-8b14-46f2-877a-600ea918766b",
+   "oracle_id": "a7e97fa9-4b72-4548-b854-5be5f18a6f1a",
+   "name": "Disenchant",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Destroy target artifact or enchantment.",
+   "mana_cost": "{1}{W}",
+   "cmc": 2,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1127,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.61"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1c9675fb-1a89-420f-aea8-50e0642f549c",
+   "oracle_id": "c5229c17-b7be-4b05-b683-f2277edc4849",
+   "name": "Enlightened Tutor",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Search your library for an artifact or enchantment card, reveal it, then shuffle and put that card on top.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 125,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "37.82"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6e01ec28-d815-47a8-ab0f-d383a4736ebe",
+   "oracle_id": "a75445d3-1303-4bb5-89ad-26ea93fecd48",
+   "name": "Evolving Wilds",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 19,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.34"
+   }
+  },
+  {
+   "object": "card",
+   "id": "207b7c60-ecf0-4661-8022-1e1714237e9f",
+   "oracle_id": "90b5ed05-7a67-4bd3-a8c4-2a4565d084fc",
+   "name": "Face of Divinity",
+   "layout": "normal",
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Enchant creature\nEnchanted creature gets +2/+2.\nAs long as another Aura is attached to enchanted creature, it has first strike and lifelink.",
+   "mana_cost": "{2}{W}",
+   "cmc": 3,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 11871,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "3ef87948-0ad9-4757-a692-2262c8e24367",
+   "oracle_id": "95560508-7ac9-4be9-8a3f-3c7d5b52807b",
+   "name": "Fellwar Stone",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 17,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.96"
+   }
+  },
+  {
+   "object": "card",
+   "id": "484fbce6-71bd-40eb-a71b-86958a094708",
+   "oracle_id": "a02e1ca7-23c5-41e3-a744-72fc9e9dd8ba",
+   "name": "Fireshrieker",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has double strike. (It deals both first-strike and regular combat damage.)\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{3}",
+   "cmc": 3,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1177,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.40"
+   }
+  },
+  {
+   "object": "card",
+   "id": "def316dd-0fed-4595-9c8d-23a0123d8d20",
+   "oracle_id": "394c6de5-7957-4a0b-a6b9-ee0c707cd022",
+   "name": "Forgotten Cave",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\n{T}: Add {R}.\nCycling {R} ({R}, Discard this card: Draw a card.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Cycling"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 879,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f86a9d3f-43a8-4da3-9eed-353582986140",
+   "oracle_id": "f4350c4e-7e53-4401-b889-14bed27bee9c",
+   "name": "Grafted Exoskeleton",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +2/+2 and has infect. (It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\nWhenever this Equipment becomes unattached from a permanent, sacrifice that permanent.\nEquip {2}",
+   "mana_cost": "{4}",
+   "cmc": 4,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2320,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "e77a8ac1-f40d-423e-a0b3-0a8e236a6c1e",
+   "oracle_id": "e3955573-3db5-490e-903e-65e0172a9202",
+   "name": "Hammer of Nazahn",
+   "layout": "normal",
+   "type_line": "Legendary Artifact — Equipment",
+   "oracle_text": "Whenever Hammer of Nazahn or another Equipment you control enters, you may attach that Equipment to target creature you control.\nEquipped creature gets +2/+0 and has indestructible.\nEquip {4}",
+   "mana_cost": "{4}",
+   "cmc": 4,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 722,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "11.87"
+   }
+  },
+  {
+   "object": "card",
+   "id": "abffd0a3-ea7a-43cf-b92d-d9f436bef58e",
+   "oracle_id": "74fc88d5-19c3-4516-9a06-e9573d659caa",
+   "name": "Haunted Cloak",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has vigilance, trample, and haste.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{3}",
+   "cmc": 3,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2175,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.36"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f75e6145-79a4-4400-8e0a-c334e4a780fb",
+   "oracle_id": "f7f78825-10d6-441a-ae26-51b77cc271cd",
+   "name": "Hexplate Wallbreaker",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "For Mirrodin! (When this Equipment enters, create a 2/2 red Rebel creature token, then attach this to it.)\nEquipped creature gets +2/+2.\nWhenever equipped creature attacks, if it's the first combat phase of the turn, untap each attacking creature. After this phase, there is an additional combat phase.\nEquip {3}{R}",
+   "mana_cost": "{3}{R}{R}",
+   "cmc": 5,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "For Mirrodin!",
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3806,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "6.44"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f606ebf1-483d-4331-b16a-9fb6f591a39f",
+   "oracle_id": "d9c87cc2-943e-49b6-becc-748857549617",
+   "name": "Kediss, Emberclaw Familiar",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elemental Lizard",
+   "oracle_text": "Whenever a commander you control deals combat damage to an opponent, it deals that much damage to each other opponent.\nPartner (You can have two commanders if both have partner.)",
+   "mana_cost": "{1}{R}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1208,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "5.12"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7676abd9-0a3d-4721-b17b-778d2e3c2e25",
+   "oracle_id": "ad225ec2-ff3a-48f6-81a7-dfdd1b75e1f7",
+   "name": "Legion Leadership // Legion Stronghold",
+   "layout": "modal_dfc",
+   "type_line": "Instant // Land",
+   "cmc": 2,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [
+    "Double"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1242,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.42"
+   },
+   "card_faces": [
+    {
+     "name": "Legion Leadership",
+     "type_line": "Instant",
+     "oracle_text": "Until end of turn, double target creature's power and it gains first strike.",
+     "mana_cost": "{1}{R/W}"
+    },
+    {
+     "name": "Legion Stronghold",
+     "type_line": "Land",
+     "oracle_text": "This land enters tapped.\n{T}: Add {R} or {W}.",
+     "mana_cost": ""
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "659ef698-96ea-4fa9-b63c-0da93a2d1e78",
+   "oracle_id": "ca204b66-8d0c-431a-8d34-282f7c2d17da",
+   "name": "Lightning Greaves",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 13,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.67"
+   }
+  },
+  {
+   "object": "card",
+   "id": "867124fc-c8e4-4e0e-be41-b74a6bb34e86",
+   "oracle_id": "7424560f-557f-4bc9-a3e7-eb890c73aaa3",
+   "name": "Mantle of the Ancients",
+   "layout": "normal",
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Enchant creature you control\nWhen this Aura enters, return any number of target Aura and/or Equipment cards from your graveyard to the battlefield attached to enchanted creature.\nEnchanted creature gets +1/+1 for each Aura and Equipment attached to it.",
+   "mana_cost": "{3}{W}{W}",
+   "cmc": 5,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1465,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.30"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ba275c02-8581-46a0-9c7c-8baa0fdb4982",
+   "oracle_id": "d6b2c998-a226-426c-a40d-6e6007041bfe",
+   "name": "Mask of Memory",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Whenever equipped creature deals combat damage to a player, you may draw two cards. If you do, discard a card.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 977,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.26"
+   }
+  },
+  {
+   "object": "card",
+   "id": "80b38b13-fc19-4ffc-8100-249f9eb8cca6",
+   "oracle_id": "35d458fb-dfdb-41e4-92e3-f0fd392e1c69",
+   "name": "Masterwork of Ingenuity",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "You may have this Equipment enter as a copy of any Equipment on the battlefield.",
+   "mana_cost": "{1}",
+   "cmc": 1,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1638,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.48"
+   }
+  },
+  {
+   "object": "card",
+   "id": "091600ae-6578-4353-8e0f-d170f555bcd0",
+   "oracle_id": "c97361b5-af16-4a7b-af85-a429dbaf4ad2",
+   "name": "Mind Stone",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 32,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.28"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a5e19147-e459-43a6-8ef0-e37968a462e3",
+   "oracle_id": "60433b48-d27f-413c-905c-43839b1943f1",
+   "name": "Mother of Runes",
+   "layout": "normal",
+   "type_line": "Creature — Human Cleric",
+   "oracle_text": "{T}: Target creature you control gains protection from the color of your choice until end of turn.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 503,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "11.24"
+   }
+  },
+  {
+   "object": "card",
+   "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c",
+   "oracle_id": "a3fb7228-e76b-4e96-a40e-20b5fed75685",
+   "name": "Mountain",
+   "layout": "normal",
+   "type_line": "Basic Land — Mountain",
+   "oracle_text": "({T}: Add {R}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "a0e2098f-1d94-491a-a7e9-a45a9f69e3a8",
+   "oracle_id": "2549bc57-9ffb-4053-9f10-f2a5f792b845",
+   "name": "Myriad Landscape",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\n{T}: Add {C}.\n{2}, {T}, Sacrifice this land: Search your library for up to two basic land cards that share a land type, put them onto the battlefield tapped, then shuffle.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 31,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.28"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c0a57c65-5010-4472-b877-42daf2f15af2",
+   "oracle_id": "f43584de-4f60-46e6-9e6b-e704bc3ecd59",
+   "name": "On Serra's Wings",
+   "layout": "normal",
+   "type_line": "Legendary Enchantment — Aura",
+   "oracle_text": "Enchant creature\nEnchanted creature is legendary, gets +1/+1, and has flying, vigilance, and lifelink.",
+   "mana_cost": "{3}{W}",
+   "cmc": 4,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 6006,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.43"
+   }
+  },
+  {
+   "object": "card",
+   "id": "09ac862f-0a51-44dd-b86f-9412b8218b13",
+   "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+   "name": "Plains",
+   "layout": "normal",
+   "type_line": "Basic Land — Plains",
+   "oracle_text": "({T}: Add {W}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": null
+   }
+  },
+  {
+   "object": "card",
+   "id": "d8f8a324-006d-4cb8-9816-620a603b4229",
+   "oracle_id": "74a62c7b-4753-4af2-b7a1-9a4ae8988801",
+   "name": "Puresteel Paladin",
+   "layout": "normal",
+   "type_line": "Creature — Human Knight",
+   "oracle_text": "Whenever an Equipment you control enters, you may draw a card.\nMetalcraft — Equipment you control have equip {0} as long as you control three or more artifacts.",
+   "mana_cost": "{W}{W}",
+   "cmc": 2,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Metalcraft"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 591,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.52"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a16012d8-703c-4385-8769-13e3caba3fc6",
+   "oracle_id": "32599d7c-243b-447b-9d5d-e8e29830ac61",
+   "name": "Reconnaissance",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "{0}: Remove target attacking creature you control from combat and untap it. (If you activate during end of combat, the creature will untap after it deals combat damage.)",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 872,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "5.02"
+   }
+  },
+  {
+   "object": "card",
+   "id": "97622209-9357-4347-8961-f77f8d2389d8",
+   "oracle_id": "dc1c0e8c-d0c1-445c-968f-7dec91e5d5fc",
+   "name": "Relentless Assault",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Untap all creatures that attacked this turn. After this main phase, there is an additional combat phase followed by an additional main phase.",
+   "mana_cost": "{2}{R}{R}",
+   "cmc": 4,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1594,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.93"
+   }
+  },
+  {
+   "object": "card",
+   "id": "2502d3bf-1956-4294-b4d5-38eee79eeda1",
+   "oracle_id": "ae93854b-c808-44cb-b0be-7d1035c597d7",
+   "name": "Response // Resurgence",
+   "layout": "split",
+   "type_line": "Instant // Sorcery",
+   "mana_cost": "{R/W}{R/W} // {3}{R}{W}",
+   "cmc": 7,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5640,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.39"
+   },
+   "card_faces": [
+    {
+     "name": "Response",
+     "type_line": "Instant",
+     "oracle_text": "Response deals 5 damage to target attacking or blocking creature.",
+     "mana_cost": "{R/W}{R/W}"
+    },
+    {
+     "name": "Resurgence",
+     "type_line": "Sorcery",
+     "oracle_text": "Creatures you control gain first strike and vigilance until end of turn. After this main phase, there is an additional combat phase followed by an additional main phase.",
+     "mana_cost": "{3}{R}{W}"
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "3e8e99f7-749f-4270-8732-2bc27f27f339",
+   "oracle_id": "3029df1d-d02a-4fed-8ab4-000a2096f823",
+   "name": "Return to Dust",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Exile target artifact or enchantment. If you cast this spell during your main phase, you may exile up to one other target artifact or enchantment.",
+   "mana_cost": "{2}{W}{W}",
+   "cmc": 4,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1672,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.34"
+   }
+  },
+  {
+   "object": "card",
+   "id": "b4964c78-b9ca-43c2-bcaa-bf75d92b9065",
+   "oracle_id": "cbdbf18f-0180-4ade-a79e-1e644dd42d6f",
+   "name": "Rip Apart",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Choose one —\n• Rip Apart deals 3 damage to target creature or planeswalker.\n• Destroy target artifact or enchantment.",
+   "mana_cost": "{R}{W}",
+   "cmc": 2,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2577,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.23"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c84f49bb-3780-4f92-8db2-b27605ceefed",
+   "oracle_id": "f29dc596-2121-4421-8463-15f6c2e8b9b3",
+   "name": "Rogue's Passage",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{4}, {T}: Target creature can't be blocked this turn.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 18,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.41"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a7758cc6-4e18-48a5-8720-5f42b5cd9d31",
+   "oracle_id": "45181cb8-2090-4471-ba90-e5a8f04d525f",
+   "name": "Sacred Foundry",
+   "layout": "normal",
+   "type_line": "Land — Mountain Plains",
+   "oracle_text": "({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 72,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "7.20"
+   }
+  },
+  {
+   "object": "card",
+   "id": "aed0cafa-d701-4e1f-9773-abcf817c244c",
+   "oracle_id": "406247ee-2b86-4068-b5fa-65cdc83a82f4",
+   "name": "Shardmage's Rescue",
+   "layout": "normal",
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Flash\nEnchant creature you control\nAs long as this Aura entered this turn, enchanted creature has hexproof.\nEnchanted creature gets +1/+1.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant",
+    "Flash"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 5523,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.31"
+   }
+  },
+  {
+   "object": "card",
+   "id": "531da950-dc96-4050-94a8-e01b73ddd965",
+   "oracle_id": "4f5f2792-0cc4-4caa-b798-2ee9597f2524",
+   "name": "Sigarda's Aid",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "You may cast Aura and Equipment spells as though they had flash.\nWhenever an Equipment you control enters, you may attach it to target creature you control.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 847,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "16.94"
+   }
+  },
+  {
+   "object": "card",
+   "id": "3b2c82ea-6793-407c-ac9f-5fc14d4d09ea",
+   "oracle_id": "2de7367b-a5a4-43f4-8f8f-b931ea28150d",
+   "name": "Slayers' Stronghold",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{R}{W}, {T}: Target creature gets +2/+0 and gains vigilance and haste until end of turn.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1280,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.30"
+   }
+  },
+  {
+   "object": "card",
+   "id": "fc817e07-c1f3-469f-9cf7-0945dea7400f",
+   "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+   "name": "Sol Ring",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add {C}{C}.",
+   "mana_cost": "{1}",
+   "cmc": 1,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.45"
+   }
+  },
+  {
+   "object": "card",
+   "id": "55d61383-b739-4422-a76c-d8cbca13c5b2",
+   "oracle_id": "d9abda7e-6ca2-42ea-ab24-c542e57014f1",
+   "name": "Steelshaper's Gift",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Search your library for an Equipment card, reveal that card, put it into your hand, then shuffle.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1019,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "8.30"
+   }
+  },
+  {
+   "object": "card",
+   "id": "aa3575e1-7d2c-4777-b469-16f7483bb8e7",
+   "oracle_id": "90bccf66-58ec-445d-ac96-c6013054a1b4",
+   "name": "Stone Quarry",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\n{T}: Add {R} or {W}.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 6023,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.17"
+   }
+  },
+  {
+   "object": "card",
+   "id": "dd3e42ee-ab13-460b-90fd-86e677abce4f",
+   "oracle_id": "d1421070-a3cc-4af3-bf91-0f97372f4161",
+   "name": "Sunforger",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +4/+0.\n{R}{W}, Unattach this Equipment: Search your library for a red or white instant card with mana value 4 or less and cast that card without paying its mana cost. Then shuffle.\nEquip {3}",
+   "mana_cost": "{3}",
+   "cmc": 3,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2059,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.29"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4ebb97da-e4d5-41ba-9a70-2a1de91f513c",
+   "oracle_id": "a9f8344c-1705-4254-81d6-aa05e0c69c29",
+   "name": "Sunhome, Fortress of the Legion",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{2}{R}{W}, {T}: Target creature gains double strike until end of turn.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1917,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.35"
+   }
+  },
+  {
+   "object": "card",
+   "id": "3b69b12e-ef29-455c-8939-eacf44c6c3f6",
+   "oracle_id": "c8b143ad-43ec-4e0d-a440-e348daa31391",
+   "name": "Swiftfoot Boots",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has hexproof and haste. (It can't be the target of spells or abilities your opponents control. It can attack and {T} no matter when it came under your control.)\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 12,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.05"
+   }
+  },
+  {
+   "object": "card",
+   "id": "eaedf482-9f2c-497a-bf1c-bebb4168c52f",
+   "oracle_id": "abaddcce-9039-4b4e-baf8-fdab304b5c52",
+   "name": "Sword of Hours",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Whenever equipped creature attacks, put a +1/+1 counter on it.\nWhenever equipped creature deals combat damage, roll a d12. If the result is greater than the damage dealt or the result is 12, double the number of +1/+1 counters on that creature.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip",
+    "Double"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 5206,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.10"
+   }
+  },
+  {
+   "object": "card",
+   "id": "64401acc-d080-4763-b67a-95164c11c69e",
+   "oracle_id": "d79cbc61-6c15-48ea-bbba-3cffb819ccba",
+   "name": "Sword of the Animist",
+   "layout": "normal",
+   "type_line": "Legendary Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +1/+1.\nWhenever equipped creature attacks, you may search your library for a basic land card, put it onto the battlefield tapped, then shuffle.\nEquip {2}",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 236,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "4.26"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0",
+   "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+   "name": "Swords to Plowshares",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 11,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.47"
+   }
+  },
+  {
+   "object": "card",
+   "id": "df44b703-e025-480d-9c7b-55873407bdf4",
+   "oracle_id": "9965d9c5-2ebf-4a6c-930e-55c5890979be",
+   "name": "Thought Vessel",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "You have no maximum hand size.\n{T}: Add {C}.",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 21,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.80"
+   }
+  },
+  {
+   "object": "card",
+   "id": "17bfb8c5-9105-41e4-a58f-9c9eee32b18a",
+   "oracle_id": "3952c288-5633-4e40-abe6-18940d079644",
+   "name": "Thran Power Suit",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +1/+1 for each Aura and Equipment attached to it and has ward {2}. (Whenever equipped creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1687,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.37"
+   }
+  },
+  {
+   "object": "card",
+   "id": "d61f8db1-0148-47bd-ae97-9aedccb83813",
+   "oracle_id": "8e589dca-d31e-4d2f-81b1-18e5f9198795",
+   "name": "Timely Ward",
+   "layout": "normal",
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "You may cast this spell as though it had flash if it targets a commander.\nEnchant creature\nEnchanted creature has indestructible.",
+   "mana_cost": "{2}{W}",
+   "cmc": 3,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1803,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "3.07"
+   }
+  },
+  {
+   "object": "card",
+   "id": "aa05985b-e2cb-412f-a2ad-b8d723d9f451",
+   "oracle_id": "634d5009-cbf3-44cb-8c15-7057f501a210",
+   "name": "Trailblazer's Boots",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has nonbasic landwalk. (It can't be blocked as long as defending player controls a nonbasic land.)\nEquip {2}",
+   "mana_cost": "{2}",
+   "cmc": 2,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 659,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.92"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ecf01cbe-9fcb-4f35-bc6b-2280620b06ff",
+   "oracle_id": "b3e1674f-dba1-4570-9990-e5dc643e237d",
+   "name": "Twinblade Blessing",
+   "layout": "normal",
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Flash (You may cast this spell any time you could cast an instant.)\nEnchant creature\nEnchanted creature has double strike. (It deals both first-strike and regular combat damage.)",
+   "mana_cost": "{1}{W}{W}",
+   "cmc": 3,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant",
+    "Flash"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 4746,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.26"
+   }
+  },
+  {
+   "object": "card",
+   "id": "06e1cc7b-9319-4f6f-88ee-2e6b6d2efbc6",
+   "oracle_id": "97435e03-2fff-4fe0-8fa9-69ab0a046a33",
+   "name": "Unbreakable Formation",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Creatures you control gain indestructible until end of turn.\nAddendum — If you cast this spell during your main phase, put a +1/+1 counter on each of those creatures and they gain vigilance until end of turn.",
+   "mana_cost": "{2}{W}",
+   "cmc": 3,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Addendum"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 578,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.78"
+   }
+  },
+  {
+   "object": "card",
+   "id": "829710f9-6554-4391-bdb1-2ccdefc2caf5",
+   "oracle_id": "3d50266f-5a2f-4a48-ab15-87e733624fd4",
+   "name": "Unquestioned Authority",
+   "layout": "normal",
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Enchant creature\nWhen this Aura enters, draw a card.\nEnchanted creature has protection from creatures.",
+   "mana_cost": "{2}{W}",
+   "cmc": 3,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2604,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "1.52"
+   }
+  },
+  {
+   "object": "card",
+   "id": "2565ab55-e89c-49bb-b03d-1e0cd3a0561e",
+   "oracle_id": "1f938353-9081-4dc1-b8e7-d18ece038bd4",
+   "name": "Valorous Stance",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Choose one —\n• Target creature gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)\n• Destroy target creature with toughness 4 or greater.",
+   "mana_cost": "{1}{W}",
+   "cmc": 2,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2521,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.31"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e01cc65a-0e38-4f41-b9ed-796ef0355d0b",
+   "oracle_id": "9842734c-1eac-4509-a731-4c22017ae586",
+   "name": "Wear // Tear",
+   "layout": "split",
+   "type_line": "Instant // Instant",
+   "mana_cost": "{1}{R} // {W}",
+   "cmc": 3,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [
+    "Fuse"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1057,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.74"
+   },
+   "card_faces": [
+    {
+     "name": "Wear",
+     "type_line": "Instant",
+     "oracle_text": "Destroy target artifact.\nFuse (You may cast one or both halves of this card from your hand.)",
+     "mana_cost": "{1}{R}"
+    },
+    {
+     "name": "Tear",
+     "type_line": "Instant",
+     "oracle_text": "Destroy target enchantment.\nFuse (You may cast one or both halves of this card from your hand.)",
+     "mana_cost": "{W}"
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "09656d96-c366-49ec-b687-cad903de1385",
+   "oracle_id": "1093fdb6-bd4f-46a8-92e3-5aa46b52bb4f",
+   "name": "Weathered Wayfarer",
+   "layout": "normal",
+   "type_line": "Creature — Human Nomad Cleric",
+   "oracle_text": "{W}, {T}: Search your library for a land card, reveal it, put it into your hand, then shuffle. Activate only if an opponent controls more lands than you.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1424,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.50"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a3f31ac4-09ca-4712-a311-50d28824bfad",
+   "oracle_id": "9ad4f730-a18e-4a7c-a468-a926c718c741",
+   "name": "Whispersilk Cloak",
+   "layout": "normal",
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature can't be blocked and has shroud. (It can't be the target of spells or abilities.)\nEquip {2}",
+   "mana_cost": "{3}",
+   "cmc": 3,
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 336,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "2.04"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4912e4d0-b16a-4aa6-a583-3430d26bd591",
+   "oracle_id": "b0af0c54-2a59-4075-8543-d41ff20c4c87",
+   "name": "Wind-Scarred Crag",
+   "layout": "normal",
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\nWhen this land enters, you gain 1 life.\n{T}: Add {R} or {W}.",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1059,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.18"
+   }
+  },
+  {
+   "object": "card",
+   "id": "8dee155b-1f06-4d74-afa8-a1244c254978",
+   "oracle_id": "a6fd90dc-0ec3-4dce-a77a-4d04f5e254bf",
+   "name": "Winds of Rath",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Destroy all creatures that aren't enchanted. They can't be regenerated.",
+   "mana_cost": "{3}{W}{W}",
+   "cmc": 5,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1725,
+   "legalities": {
+    "commander": "legal"
+   },
+   "prices": {
+    "usd": "0.25"
+   }
+  }
+ ],
+ "spellbook": {
+  "estimate": {
+   "tag": "S",
+   "flags": {
+    "arcane signet": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "basilisk collar": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "battlefield forge": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "blackblade reforged": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "blazing sunsteel": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "bloodforged battle-axe": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "boros charm": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "boros garrison": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "boros guildgate": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "boros signet": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "brilliant restoration": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "bulk up": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "burnished hart": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "champion's helm": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "chaos warp": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "colossus hammer": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "comeuppance": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "command beacon": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "command tower": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "council's judgment": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "danitha capashen, paragon": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "dawn charm": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "deflecting palm": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "disenchant": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "enlightened tutor": {
+     "gameChanger": true,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "evolving wilds": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "face of divinity": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "fellwar stone": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "fireshrieker": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "forgotten cave": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "grafted exoskeleton": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "hammer of nazahn": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "haunted cloak": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "hexplate wallbreaker": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "kediss, emberclaw familiar": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "lightning greaves": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "mantle of the ancients": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "mask of memory": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "masterwork of ingenuity": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "mind stone": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "mother of runes": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "mountain": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "myriad landscape": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "on serra's wings": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "plains": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "puresteel paladin": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "reconnaissance": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "relentless assault": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "response // resurgence": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "return to dust": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "rip apart": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "rogue's passage": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "sacred foundry": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "shardmage's rescue": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "sigarda's aid": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "slayers' stronghold": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "sol ring": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "steelshaper's gift": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "stone quarry": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "sunforger": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "sunhome, fortress of the legion": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "swiftfoot boots": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "sword of hours": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "sword of the animist": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "swords to plowshares": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "thought vessel": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "thran power suit": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "timely ward": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "trailblazer's boots": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "twinblade blessing": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "unbreakable formation": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "unquestioned authority": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "valorous stance": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "wear // tear": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "weathered wayfarer": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "whispersilk cloak": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "wind-scarred crag": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "winds of rath": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    },
+    "wyleth, soul of steel": {
+     "gameChanger": false,
+     "massLandDenial": false,
+     "extraTurn": false
+    }
+   },
+   "combos": [
+    {
+     "id": "2822-3681",
+     "cards": [
+      "Kediss, Emberclaw Familiar",
+      "Grafted Exoskeleton"
+     ],
+     "produces": [
+      "Each opponent loses the game"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 5301,
+     "description": "Deal combat damage to an opponent using your commander, which will get at least ten poison counters due to its infect. This will cause the opponent to lose the game due to having ten or more poison counters.\nKediss triggers, causing your commander to give each other opponent at least ten poison counters due to its infect. This will cause each opponent to lose the game due to having ten or more poison counters.",
+     "twoCard": "arguably",
+     "relevant": true,
+     "lock": false,
+     "extraTurn": false,
+     "massLandDenial": false
+    }
+   ]
+  },
+  "combos": {
+   "included": [
+    {
+     "id": "2822-3681",
+     "cards": [
+      "Kediss, Emberclaw Familiar",
+      "Grafted Exoskeleton"
+     ],
+     "produces": [
+      "Each opponent loses the game"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 5301,
+     "description": "Deal combat damage to an opponent using your commander, which will get at least ten poison counters due to its infect. This will cause the opponent to lose the game due to having ten or more poison counters.\nKediss triggers, causing your commander to give each other opponent at least ten poison counters due to its infect. This will cause each opponent to lose the game due to having ten or more poison counters."
+    }
+   ],
+   "almost": [
+    {
+     "id": "1228-3500",
+     "cards": [
+      "Goblin Sharpshooter",
+      "Basilisk Collar"
+     ],
+     "produces": [
+      "Lock",
+      "Destroy all creatures opponents control",
+      "From now on, destroy any creatures opponents control at instant speed"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 16417,
+     "description": "Activate Goblin Sharpshooter by tapping it, dealing 1 damage to target creature.\nThat creature dies from lethal damage due to Goblin Sharpshooter's deathtouch ability.\nGoblin Sharpshooter triggers, untapping itself.\nRepeat for each creature opponents control and whenever an opponent controls a creature.",
+     "missing": [
+      "Goblin Sharpshooter"
+     ]
+    },
+    {
+     "id": "3422-3587",
+     "cards": [
+      "Boros Reckoner",
+      "Boros Charm"
+     ],
+     "produces": [
+      "Infinite lifegain",
+      "Infinite lifegain triggers"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 2,
+     "popularity": 14568,
+     "description": "Give Boros Reckoner lifelink.\nCast Boros Charm by paying {R}{W}, giving permanents you control indestructible until end of turn.\nDeal damage to Boros Reckoner.\nBoros Reckoner triggers, dealing that much damage to itself and causing you to gain that much life.\nRepeat step 4 any number of times.",
+     "missing": [
+      "Boros Reckoner"
+     ]
+    },
+    {
+     "id": "876-4944",
+     "cards": [
+      "Crackdown Construct",
+      "Lightning Greaves"
+     ],
+     "produces": [
+      "Infinitely large creature until end of turn"
+     ],
+     "bracketTag": "O",
+     "mvNeeded": 0,
+     "popularity": 4087,
+     "description": "Activate Lightning Greaves's equip ability by paying {0}, targeting any creature you control except the creature that has Lightning Greaves attached.\nCrackdown Construct triggers, giving it +1/+1 until end of turn.\nResolve Lightning Greaves's equip ability.\nRepeat.",
+     "missing": [
+      "Crackdown Construct"
+     ]
+    },
+    {
+     "id": "3681-6714",
+     "cards": [
+      "Super State",
+      "Grafted Exoskeleton"
+     ],
+     "produces": [
+      "Each opponent loses the game"
+     ],
+     "bracketTag": "R",
+     "mvNeeded": 0,
+     "popularity": 3838,
+     "description": "Deal combat damage using the creature that has Super State and Grafted Exoskeleton attached, causing the opponent it was attacking to get at least eleven poison counters. The opponent loses the game as a state-based action due to having ten or more poison counters.\nSuper State triggers, causing the creature to cause each opponent to get at least eleven poison counters. The opponents lose the game as a state-based action due to having ten or more poison counters.",
+     "missing": [
+      "Super State"
+     ]
+    },
+    {
+     "id": "3011-3681",
+     "cards": [
+      "Heartless Hidetsugu",
+      "Grafted Exoskeleton"
+     ],
+     "produces": [
+      "Each opponent loses the game"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 1730,
+     "description": "Activate Heartless Hidetsugu by tapping it, causing each player to get a number of poison counters equal to half their life total, rounded down.\nEach opponent loses the game due to having ten or more poison counters.",
+     "missing": [
+      "Heartless Hidetsugu"
+     ]
+    },
+    {
+     "id": "1069-4944",
+     "cards": [
+      "Crackdown Construct",
+      "Puresteel Paladin"
+     ],
+     "produces": [
+      "Infinitely large creature until end of turn"
+     ],
+     "bracketTag": "O",
+     "mvNeeded": 0,
+     "popularity": 1386,
+     "description": "Activate the Equipment by paying {0}, targeting Crackdown Construct.\nCrackdown Construct triggers, giving itself +1/+1 until end of turn.\nResolve the equip ability, attaching the Equipment to Crackdown Construct.\nRepeat.",
+     "missing": [
+      "Crackdown Construct"
+     ]
+    },
+    {
+     "id": "2723-4163",
+     "cards": [
+      "Blazing Sunsteel",
+      "Metropolis Reformer"
+     ],
+     "produces": [
+      "Infinite damage",
+      "Infinite lifegain",
+      "Infinite lifegain triggers"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 1099,
+     "description": "Give Metropolis Reformer indestructible, and then deal damage to Metropolis Reformer.\nMetropolis Reformer and Blazing Sunsteel trigger.\nResolve the Metropolis Reformer trigger, causing you to gain life equal to the damage dealt.\nResolve the Blazing Sunsteel trigger, dealing that much damage to Metropolis Reformer.\nRepeat from step 2.",
+     "missing": [
+      "Metropolis Reformer"
+     ]
+    },
+    {
+     "id": "2723-5191",
+     "cards": [
+      "Blazing Sunsteel",
+      "Raptor Hatchling"
+     ],
+     "produces": [
+      "Infinite damage",
+      "Infinite creature ETB",
+      "Infinite creature tokens"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 949,
+     "description": "Deal damage to Raptor Hatchling.\nRaptor Hatchling and Blazing Sunsteel trigger.\nResolve the Raptor Hatchling trigger, creating a creature token.\nResolve the Blazing Sunsteel trigger, dealing damage to Raptor Hatchling.\nRepeat from step 2.",
+     "missing": [
+      "Raptor Hatchling"
+     ]
+    },
+    {
+     "id": "2723-7283",
+     "cards": [
+      "Raphael, Ninja Destroyer",
+      "Blazing Sunsteel"
+     ],
+     "produces": [
+      "Infinite damage",
+      "Infinite red mana"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 841,
+     "description": "Deal damage to Raphael.\nRaphael and Blazing Sunsteel trigger.\nResolve the Raphael trigger, adding that much {R}.\nResolve the Blazing Sunsteel trigger, dealing that much damage to Raphael.\nRepeat from step 2.",
+     "missing": [
+      "Raphael, Ninja Destroyer"
+     ]
+    },
+    {
+     "id": "661-2723",
+     "cards": [
+      "Blazing Sunsteel",
+      "Sculpting Steel"
+     ],
+     "produces": [
+      "Infinite damage"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 553,
+     "description": "Deal damage to the indestructible creature.\nBlazing Sunsteel and Sculpting Steel trigger.\nResolve the Blazing Sunsteel trigger, dealing damage equal to the damage dealt to any target.\nResolve the Sculpting Steel trigger, dealing damage equal to the damage dealt to the indestructible creature.\nRepeat from step 2.",
+     "missing": [
+      "Sculpting Steel"
+     ]
+    },
+    {
+     "id": "514-2723",
+     "cards": [
+      "Blazing Sunsteel",
+      "The Mycosynth Gardens"
+     ],
+     "produces": [
+      "Infinite damage"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 6,
+     "popularity": 467,
+     "description": "Activate The Mycosynth Gardens' third ability by paying {2} and tapping it, causing it to become a copy of Blazing Sunsteel.\nActivate The Mycosynth Gardens' equip ability by paying {4}, attaching it to the creature that has Blazing Sunsteel attached.\nDeal damage to the creature with Blazing Sunsteel and The Mycosynth Gardens attached.\nBlazing Sunsteel and The Mycosynth Gardens trigger.\nResolve the Blazing Sunsteel trigger, dealing damage to any target.\nResolve the Mycosynth Gardens trigger, dealing damage to the creature.\nRepeat from step 4.",
+     "missing": [
+      "The Mycosynth Gardens"
+     ]
+    },
+    {
+     "id": "2202-2723",
+     "cards": [
+      "Zalto, Fire Giant Duke",
+      "Blazing Sunsteel"
+     ],
+     "produces": [
+      "Infinite damage",
+      "Near-infinite +1/+1 counters on creatures you control",
+      "Infinite ventures into the dungeon",
+      "Infinite card draw",
+      "Near-infinite lifegain",
+      "Near-infinite lifeloss",
+      "Near-infinite lifegain triggers",
+      "Near-infinite creature ETB",
+      "Infinite draw triggers",
+      "Near-infinite colored mana",
+      "Near-infinite creature tokens",
+      "Near-infinite Treasure tokens",
+      "Cast a subset of spells in your library"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 0,
+     "popularity": 346,
+     "description": "Give Zalto indestructible by any method.\nDeal damage to Zalto.\nBlazing Sunsteel and Zalto trigger.\nResolve the Zalto trigger, causing you to venture into the dungeon.\nResolve the Blazing Sunsteel trigger, dealing that much damage to Zalto.\nRepeat from step 3.",
+     "missing": [
+      "Zalto, Fire Giant Duke"
+     ]
+    },
+    {
+     "id": "2500-2723",
+     "cards": [
+      "Blazing Sunsteel",
+      "Mirage Mirror"
+     ],
+     "produces": [
+      "Infinite damage"
+     ],
+     "bracketTag": "S",
+     "mvNeeded": 6,
+     "popularity": 297,
+     "description": "Activate Mirage Mirror by paying {2}, causing it to become a copy of Blazing Sunsteel until end of turn.\nActivate Mirage Mirror's equip ability by paying {4}, attaching it to the indestructible creature with Blazing Sunsteel attached.\nDeal damage to the indestructible creature.\nBlazing Sunsteel and Mirage Mirror trigger.\nResolve the Blazing Sunsteel trigger, dealing damage equal to the damage dealt to any target.\nResolve the Mirage Mirror trigger, dealing damage equal to the damage dealt to the indestructible creature.\nRepeat from step 2.",
+     "missing": [
+      "Mirage Mirror"
+     ]
+    }
+   ]
+  }
+ }
+}

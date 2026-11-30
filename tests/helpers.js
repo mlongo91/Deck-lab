@@ -10,3 +10,11 @@ export function deckOf({ commanders = [], main = [], pad = null, size = 100 }){
   if (pad){ const n = size - d.commanders.length - d.main.reduce((s, e) => s + e.qty, 0); if (n > 0) d.main.push({ name: pad, qty: n }); }
   return d;
 }
+
+/** Load a reference deck snapshot (tests/fixtures/decks/<id>.json): {deck, cards, spellbook}. */
+export function deckFixture(id){
+  const f = JSON.parse(fixture("decks/" + id + ".json"));
+  return { deck: f.deck, cards: indexCards(f.cards.map(normalizeCard)), spellbook: f.spellbook };
+}
+export const ROLES_JSON = JSON.parse(readFileSync(new URL("../app/data/roles.json", import.meta.url), "utf8"));
+export const BRACKETS = JSON.parse(readFileSync(new URL("../app/data/brackets.json", import.meta.url), "utf8"));

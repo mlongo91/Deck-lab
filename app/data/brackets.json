@@ -1,0 +1,29 @@
+{
+  "_doc": "WotC Commander Brackets (beta) as data (BRK-01). Change this file when WotC updates the brackets; no code changes needed. Every field cites its source.",
+  "version": "2026-02-09",
+  "sources": [
+    {"id": "intro", "date": "2025-02-11", "url": "https://magic.wizards.com/en/news/announcements/introducing-commander-brackets-beta", "used_for": "deck-building restrictions per bracket; mass land denial definition"},
+    {"id": "oct25", "date": "2025-10-21", "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025", "used_for": "tutor restrictions removed; minimum game length per bracket; combo timing guidance"},
+    {"id": "feb26", "date": "2026-02-09", "url": "https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-february-9-2026", "used_for": "bracket levels unchanged; Game Changers list updated (read live from Scryfall)"}
+  ],
+  "brackets": [
+    {"n": 1, "name": "Exhibition", "gameChangerMax": 0, "twoCardCombos": "none", "massLandDenial": false, "extraTurns": "none", "minTurns": 9,
+     "summary": "Theme over power. No Game Changers, no intentional two-card infinite combos, mass land denial, or extra-turn cards.", "src": ["intro", "oct25"]},
+    {"n": 2, "name": "Core", "gameChangerMax": 0, "twoCardCombos": "none", "massLandDenial": false, "extraTurns": "few-unchained", "minTurns": 8,
+     "summary": "Unoptimized and straightforward. No Game Changers, two-card infinite combos or mass land denial; extra turns only in low quantities, never chained.", "src": ["intro", "oct25"]},
+    {"n": 3, "name": "Upgraded", "gameChangerMax": 3, "twoCardCombos": "late-only", "massLandDenial": false, "extraTurns": "few-unchained", "minTurns": 6,
+     "summary": "Strong synergy and card quality. Up to three Game Changers; no early-game two-card infinite combos; no mass land denial; extra turns few and unchained.", "src": ["intro", "oct25"]},
+    {"n": 4, "name": "Optimized", "gameChangerMax": null, "twoCardCombos": "any", "massLandDenial": true, "extraTurns": "any", "minTurns": 4,
+     "summary": "Lethal, consistent and fast. No restrictions other than the banned list.", "src": ["intro", "oct25"]},
+    {"n": 5, "name": "cEDH", "gameChangerMax": null, "twoCardCombos": "any", "massLandDenial": true, "extraTurns": "any", "minTurns": 0,
+     "summary": "Built for the competitive cEDH metagame. Same rules as Bracket 4; the difference is intent, which a list can't show.", "src": ["oct25"]}
+  ],
+  "heuristics": {
+    "_doc": "Deck Lab's own judgement calls, shown to users as estimates.",
+    "chainedExtraTurnsAt": 3,
+    "earlyComboMaxTotalManaValue": 6,
+    "earlyComboNote": "WotC: Bracket 3 combos should not 'happen cheaply and in about the first six or so turns'. Deck Lab treats a two-card combo as early if it is a definite two-card combo (Commander Spellbook) whose pieces cost 6 or less in total, or if Spellbook rates the combo 'R'. Combos Spellbook calls only 'arguably' two-card need extra conditions and are not treated as early on cost alone.",
+    "tutorRule": "none (removed by WotC 2025-10-21; efficient tutors are Game Changers)"
+  },
+  "intentCaveat": "Brackets 1 and 2, and Brackets 4 and 5, differ mostly by intent and table expectations, which a decklist can't show. WotC also asks players to 'bracket up' when a deck plays stronger than its list suggests."
+}
