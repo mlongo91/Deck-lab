@@ -1,0 +1,98 @@
+# Deck Lab — M6 Mac Guide: put the app on your iPhone
+
+**Version:** 1.0 · **Date:** 30 Nov 2026 · **For:** the owner's Mac (Xcode 27.2) and iPhone · **Time:** about 30 minutes the first time
+
+What's already prepared in the repo (branch `claude/new-project-p6a7ki`): the Xcode project (`ios/`, made with Capacitor 8.6.3 using Swift Package Manager, so no CocoaPods), app id `io.github.mlongo91.decklab`, display name "Deck Lab", iOS 15 or later, "Open in Deck Lab" for text files, and a `decklab://` link for the share extension later (M6b).
+
+Work through the steps in order. After each **Expect**, stop if what you see is different. Send me a screenshot or the exact text and we'll fix it before going on.
+
+---
+
+## Part A: one-time setup in Terminal
+
+**A1. Node.js 22 or newer**
+```bash
+node -v
+```
+**Expect:** `v22.x` or higher. If you get "command not found" or a lower number, install the **LTS** version from https://nodejs.org (the macOS installer), open a **new** Terminal window, and run `node -v` again.
+
+**A2. Get the latest code.** If your `Deck-lab` folder is already a git clone:
+```bash
+cd ~/PATH/TO/Deck-lab            # the folder you added to Remote Control
+git fetch origin
+git checkout claude/new-project-p6a7ki
+git pull
+```
+If it isn't a clone (or `git` says "not a git repository"):
+```bash
+mkdir -p ~/Developer && cd ~/Developer
+git clone https://github.com/mlongo91/Deck-lab.git
+cd Deck-lab
+git checkout claude/new-project-p6a7ki
+```
+**Expect:** this prints `App.xcodeproj`:
+```bash
+ls ios/App
+```
+
+**A3. Install the iOS shell's packages**
+```bash
+npm install
+```
+**Expect:** `added … packages` with no red `ERR!` lines. (Warnings in yellow are fine.)
+
+**A4. Copy the app into the Xcode project**
+```bash
+npx cap sync ios
+```
+**Expect:** lines ending with `✔ Copying web assets from app to ios/App/App/public`, `Found 2 Capacitor plugins for ios: @capacitor/preferences, @capacitor/app` and `Sync finished`.
+
+**A5. Open Xcode**
+```bash
+npx cap open ios
+```
+**Expect:** Xcode opens the **App** project. The first time, the bar at the top says "Resolving Package Graph" or "Fetching capacitor-swift-pm". Wait until it finishes, which can take a minute or two.
+
+## Part B: sign with your free Apple ID (one time)
+
+**B1.** Xcode menu → **Settings…** (⌘,) → **Accounts** → **+** → **Apple Account** → sign in.
+**Expect:** your name with **(Personal Team)** under it.
+
+**B2.** In Xcode's left sidebar, click the blue **App** project icon. Under **TARGETS**, select **App**, then open the **Signing & Capabilities** tab.
+- Tick **Automatically manage signing**.
+- **Team:** choose *Your Name (Personal Team)*.
+
+**Expect:** Bundle Identifier `io.github.mlongo91.decklab`, and no red error under Signing.
+- If it says the identifier **isn't available**, change it to `io.github.mlongo91.decklab.` followed by your initials (for example `.ab`), tell me what you used, and I'll update the project to match.
+
+## Part C: run it on your iPhone
+
+**C1.** Plug the iPhone into the Mac and unlock it. If it asks **Trust This Computer?**, tap **Trust**.
+
+**C2.** On the iPhone: **Settings → Privacy & Security → Developer Mode → On**, then restart when asked. If Developer Mode isn't listed, do C3 once; the option appears after the first attempt.
+
+**C3.** In Xcode's top toolbar, choose your **iPhone** as the run destination (not a simulator), then press **▶** (⌘R).
+**Expect:** "Build Succeeded" (the first build takes a few minutes), and Deck Lab opens on the phone.
+
+**C4.** If the iPhone says **Untrusted Developer**: **Settings → General → VPN & Device Management →** your Apple ID **→ Trust**, then press ▶ again.
+
+> **Free Apple ID limits:** the app stops opening after **7 days**. Plug in and press ▶ again to renew it (nothing is lost). You can have at most 3 apps installed this way at once.
+
+## Part D: checks on the phone (tell me each result)
+
+| # | Do this | Expect |
+|---|---|---|
+| D1 | Scroll to the bottom of the first screen | Small text: **"Deck Lab 0.2.0 · ios app · native HTTP on"**. Tell me the exact words. This shows the app uses native requests, which Spellbook, EDHREC and Archidekt need. |
+| D2 | Paste `https://archidekt.com/decks/6182278/golgari_elf_tribal`, tap **Analyze deck**, and time it roughly | Lathril · **Legal** · **Bracket 3** · **Kindred / Tribal (Elves)**, with no yellow "unreachable" notes. About how many seconds? |
+| D3 | **Improve** → **Suggest** | Swaps, adds and cuts appear |
+| D4 | Save your Moxfield Wyleth `.txt` into the Files app. In Deck Lab, tap **Open a file** and pick it | Wyleth · Legal · Bracket 3 · **Voltron** |
+| D5 | In the **Files** app, long-press that `.txt` → **Share** → look for **Deck Lab** in the app row (or under "More") | Deck Lab opens and analyzes it. If Deck Lab isn't listed, just tell me. |
+| D6 | Tap **Save deck**, swipe Deck Lab away (force quit), then reopen it | The deck is listed under **Saved decks** |
+| D7 | Turn on Airplane Mode and open the saved deck | Either it loads from the cache, or a clear message appears; never a blank screen |
+| D8 | Rotate the phone, and try your largest text size (Settings → Display → Text Size) | Nothing cut off |
+
+If anything fails: take a screenshot, and in Xcode open **View → Debug Area → Activate Console** and copy the red lines.
+
+---
+
+**Next, after Part D passes (M6b):** the share-sheet extension, so "Share → Deck Lab" works from Safari and the Moxfield app. That's a small Swift addition that I'll prepare. Whether it works on a free Apple ID (R-03) is the first thing we'll find out.

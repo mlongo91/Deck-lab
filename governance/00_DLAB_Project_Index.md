@@ -6,7 +6,7 @@
 | Owner | Repo owner (`mlongo91`) — accountable human owner |
 | Governing framework | AI-Assisted Project Development Framework v1.0 (29 Nov 2026) |
 | Project class | Lightweight / personal → **Team operational at App Store submission** |
-| Current state | **APPROVED** (D-20). **M1–M5 BUILT + TESTED in the cloud** (30 Nov 2026): the engine, pipeline and UI. 57 offline + 12 live tests; 14-screen iPhone-size UI run with 0 errors. **Awaiting owner review of the M5 screenshots** |
+| Current state | **APPROVED** (D-20, D-22). **M1–M5 BUILT + TESTED in the cloud; M5 screens approved.** **M6 prepared**: Xcode project in `ios/`, Mac guide `governance/05_DLAB_M6_Mac_Guide.md`. 60 offline + 12 live tests |
 | Web app baseline | **build 18** on `main` ("Archidekt link import + MTGO/Moxfield commander fix"). Pages deploy **confirmed live** (E-05). **Build 19** (Archidekt diagnostics + export fallback) prepared on branch |
 | Latest iOS release | none |
 | App identity | Deck Lab · `io.github.mlongo91.decklab` · free Personal Team (D-07, D-08) |
@@ -19,6 +19,7 @@
 | Project Index (this file) | `governance/00_DLAB_Project_Index.md` | active |
 | Requirements Register v2 | `governance/03_DLAB_Requirements_Register.md` | v1.0 approved |
 | Re-foundation Design | `governance/04_DLAB_Design.md` | v1.0 approved |
+| M6 Mac Guide (Xcode setup, signing, device checks D1–D8) | `governance/05_DLAB_M6_Mac_Guide.md` | v1.0 |
 | Foundation Review (objectives O1–O5, code review, options) | `governance/02_DLAB_Foundation_Review.md` | active, v1.0 |
 | Project Control (charter, baseline, requirements, architecture, decisions, issues, tests, working agreement) | `governance/01_DLAB_Project_Control.md` | active, v0.4 |
 | App source of truth | `index.html` (repo root) | build 18 on `main` (PR #1, merged 30 Nov 2026) |
@@ -29,14 +30,13 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Open gates
 
-1. **Owner review of the M5 screenshots** (sent 30 Nov 2026); any changes before M6.
-2. Owner to confirm D-21 (REC-05 test correction).
-3. M6 on the Mac: Capacitor iOS shell, signing (free Personal Team), native HTTP, file open, share extension (R-03: App Groups on the free tier).
-4. Open: R-05 (Spellbook E/P/S letters); no Spellslinger validation deck yet.
+1. **M6 on the owner's Mac**: follow `05_DLAB_M6_Mac_Guide.md` Parts A–C, then report the device checks D1–D8.
+2. M6b: share extension (R-03: App Groups on a free Personal Team; fallback is the `decklab://` link, already registered).
+3. Open: R-05 (Spellbook E/P/S letters); no Spellslinger validation deck yet.
 
 ## Next action
 
-**Owner:** Review the screenshots and reply with changes or "approved". **AI then:** prepares the M6 step-by-step Mac guide (Capacitor + Xcode 27.2). **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
+**Owner:** Work through `governance/05_DLAB_M6_Mac_Guide.md` on the Mac and report D1–D8 (screenshots welcome). **AI then:** fixes anything the device shows, records the evidence, and prepares M6b (share extension). **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
 
 ## Fresh-session handoff prompt
 

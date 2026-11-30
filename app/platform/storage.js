@@ -3,20 +3,20 @@
 //   bulk   — the data cache (card JSON etc.): IndexedDB (works in the iOS WKWebView), memory if unavailable.
 // Nothing leaves the device.
 
-const cap = () => globalThis.Capacitor;
-const prefsPlugin = () => { const c = cap(); return c && c.isNativePlatform && c.isNativePlatform() && c.Plugins && c.Plugins.Preferences; };
+import { isNative, call } from "./native.js";
 
+// Capacitor Preferences (UserDefaults) in the app; localStorage in a browser.
 export const prefs = {
   async get(key){
-    const p = prefsPlugin(); if (p) { const r = await p.get({ key }); return r.value ?? null; }
+    if (isNative()) { try { const r = await call("Preferences", "get", { key }); return r.value ?? null; } catch {} }
     try { return localStorage.getItem(key); } catch { return null; }
   },
   async set(key, value){
-    const p = prefsPlugin(); if (p) return p.set({ key, value });
+    if (isNative()) { try { return await call("Preferences", "set", { key, value }); } catch {} }
     try { localStorage.setItem(key, value); } catch {}
   },
   async remove(key){
-    const p = prefsPlugin(); if (p) return p.remove({ key });
+    if (isNative()) { try { return await call("Preferences", "remove", { key }); } catch {} }
     try { localStorage.removeItem(key); } catch {}
   }
 };

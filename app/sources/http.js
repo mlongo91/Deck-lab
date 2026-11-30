@@ -5,11 +5,7 @@
 export const APP_VERSION = "0.2.0";
 export const USER_AGENT = "DeckLab/" + APP_VERSION + " (Commander deck analyzer; iOS)";
 
-const nativeHttp = () => {
-  const cap = globalThis.Capacitor;
-  return cap && cap.isNativePlatform && cap.isNativePlatform() && cap.Plugins && cap.Plugins.CapacitorHttp
-    ? cap.Plugins.CapacitorHttp : null;
-};
+import { isNative, call } from "../platform/native.js";
 
 export class HttpError extends Error {
   constructor(status, url, message){ super(message || "HTTP " + status + " from " + new URL(url).host); this.status = status; this.url = url; }
@@ -33,9 +29,8 @@ async function requestOnce(url, opts){
   const method = opts.method || (opts.json !== undefined ? "POST" : "GET");
   const headers = { "Accept": "application/json", "User-Agent": USER_AGENT, ...(opts.headers || {}) };
   if (opts.json !== undefined) headers["Content-Type"] = "application/json";
-  const native = !opts.fetchImpl && nativeHttp();
-  if (native){
-    const r = await native.request({ url, method, headers, data: opts.json, connectTimeout: opts.timeoutMs || 20000, readTimeout: opts.timeoutMs || 20000 });
+  if (!opts.fetchImpl && isNative()){
+    const r = await call("CapacitorHttp", "request", { url, method, headers, data: opts.json, connectTimeout: opts.timeoutMs || 20000, readTimeout: opts.timeoutMs || 20000 });
     return { status: r.status, ok: r.status >= 200 && r.status < 300, data: r.data, retryAfter: r.headers && (r.headers["Retry-After"] || r.headers["retry-after"]) };
   }
   const f = opts.fetchImpl || globalThis.fetch;

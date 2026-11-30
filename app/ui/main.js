@@ -6,6 +6,7 @@ import { bulkStore, savedDecks, saveDeck, deleteDeck } from "../platform/storage
 import { onIncomingDeck } from "../platform/share.js";
 import { APP_VERSION } from "../sources/http.js";
 import { partnerPair } from "../engine/rules.js";
+import { runtimeLabel } from "../platform/native.js";
 
 const cache = createCache(bulkStore());
 const $app = document.getElementById("app"), $sheet = document.getElementById("sheet");
@@ -218,7 +219,7 @@ function deck(){
 }
 
 const footer = () => html`<footer>Card data <a href="https://scryfall.com" target="_blank" rel="noopener">Scryfall</a> · combos <a href="https://commanderspellbook.com" target="_blank" rel="noopener">Commander Spellbook</a> · synergy <a href="https://edhrec.com" target="_blank" rel="noopener">EDHREC</a> · decks <a href="https://archidekt.com" target="_blank" rel="noopener">Archidekt</a><br>
-  Deck Lab is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.<br>Free, no ads, decks stay on your device.</footer>`;
+  Deck Lab is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.<br>Free, no ads, decks stay on your device.<br><span class="tiny">Deck Lab ${APP_VERSION} · ${runtimeLabel()}</span></footer>`;
 
 /* ------------------------------ card sheet ------------------------------ */
 function showCard(name){
