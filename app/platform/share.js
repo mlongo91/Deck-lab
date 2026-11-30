@@ -2,7 +2,19 @@
 // The native share extension (M6) hands text or a URL to the app; this module turns those events into
 // one callback. In a browser it also accepts ?import=<text or url> for testing.
 
-import { listen } from "./native.js";
+import { listen, call, isNative, nativePlugins } from "./native.js";
+
+/** Text on the clipboard, or "" if there is none or it can't be read. In the iOS app this uses the native
+ *  Clipboard plugin (the WebView's navigator.clipboard didn't work on device, E-14); iOS may ask "Allow Paste?". */
+export async function readClipboard(){
+  try {
+    if (isNative() && nativePlugins().includes("Clipboard")){
+      const r = await call("Clipboard", "read");
+      return r && r.type === "text/plain" && typeof r.value === "string" ? r.value : "";
+    }
+    return globalThis.navigator && navigator.clipboard && navigator.clipboard.readText ? (await navigator.clipboard.readText()) || "" : "";
+  } catch { return ""; }
+}
 
 /** decklab://import?text=<decklist> or ?url=<deck link>, as built by the share extension (M6b). */
 export function deckFromLink(link){

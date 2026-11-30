@@ -27,3 +27,21 @@ test("other or empty links give nothing", () => {
   assert.equal(deckFromLink("https://example.com/?text=x"), null);
   assert.equal(deckFromLink("not a url"), null);
 });
+
+import { readClipboard } from "../app/platform/share.js";
+
+test("in the iOS app the clipboard is read through the native Clipboard plugin", async () => {
+  const calls = [];
+  globalThis.Capacitor = { isNativePlatform: () => true, PluginHeaders: [{ name: "Clipboard" }],
+    nativePromise: async (p, m) => { calls.push([p, m]); return { value: "1 Sol Ring", type: "text/plain" }; } };
+  try { assert.equal(await readClipboard(), "1 Sol Ring"); assert.deepEqual(calls, [["Clipboard", "read"]]); }
+  finally { delete globalThis.Capacitor; }
+});
+
+test("an empty clipboard, an image, or a refusal gives an empty string, never an error", async () => {
+  for (const nativePromise of [async () => { throw new Error("There is no data on the clipboard"); },
+                               async () => ({ value: "data:image/png;base64,AAA", type: "image/png" })]){
+    globalThis.Capacitor = { isNativePlatform: () => true, PluginHeaders: [{ name: "Clipboard" }], nativePromise };
+    try { assert.equal(await readClipboard(), ""); } finally { delete globalThis.Capacitor; }
+  }
+});

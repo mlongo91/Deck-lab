@@ -3,7 +3,7 @@ import { html, raw, esc, pips, cardLink } from "./dom.js";
 import { analyzeInput, recommendFor, commanderChoices, chooseCommanders } from "../pipeline.js";
 import { createCache } from "../sources/cache.js";
 import { bulkStore, savedDecks, saveDeck, deleteDeck } from "../platform/storage.js";
-import { onIncomingDeck } from "../platform/share.js";
+import { onIncomingDeck, readClipboard } from "../platform/share.js";
 import { APP_VERSION } from "../sources/http.js";
 import { partnerPair } from "../engine/rules.js";
 import { runtimeLabel } from "../platform/native.js";
@@ -23,15 +23,23 @@ const set = patch => { Object.assign(S, patch); render(); };
 
 /* ------------------------------ actions ------------------------------ */
 async function analyze(input){
-  set({ screen: "working", input, progress: "Starting…", error: null, recs: null, tab: "overview" });
+  set({ screen: "working", input, progress: "Starting…", error: null, guide: null, recs: null, tab: "overview" });
   try {
     let session = await analyzeInput(input, { cache, onProgress: p => set({ progress: p }) });
     const choices = !session.analysis.deck.commanders.length ? commanderChoices(session) : [];
     if (choices.length === 1){ session = await chooseCommanders(session, choices, { cache, onProgress: p => set({ progress: p }) }); session.warnings.push("No commander was marked, so Deck Lab picked " + choices[0] + ", the only card that can be one."); }
     set({ session, screen: "deck", goal: { id: "improve", target: session.analysis.bracket.floor, styleId: (session.analysis.style.styles[0] || {}).id } });
   } catch (e){
-    set({ screen: "import", error: e.message || String(e), errorKind: e.code === "moxfield" ? "warn" : "err" });
+    set({ screen: "import", error: e.message || String(e), errorKind: e.code === "moxfield" ? "warn" : "err", guide: e.code === "moxfield" ? "moxfield" : null });
   }
+}
+
+/** After Moxfield's Export → "Copy for Moxfield", one tap brings the copied list in (iOS shows its Paste bubble). */
+async function pasteClipboard(){
+  const text = await readClipboard();
+  if (text.trim()) return analyze(text);
+  set({ screen: "import", error: "Deck Lab couldn’t read the clipboard. Copy the deck in Moxfield first, or tap the box below and choose Paste.", errorKind: "warn", guide: null });
+  const box = document.getElementById("deckInput"); if (box) box.focus();
 }
 
 async function pickCommander(value){
@@ -68,7 +76,8 @@ function importView(){
   return html`
   <header class="spread"><h1>Deck Lab</h1><span class="tiny">v${APP_VERSION}</span></header>
   <p class="sub">Commander deck analysis: legality, bracket, play style, and upgrades.</p>
-  ${S.error ? html`<div class="note ${S.errorKind || "err"}" role="alert">${S.error}</div>` : ""}
+  ${S.error ? html`<div class="note ${S.errorKind || "err"}" role="alert">${S.error}${S.guide === "moxfield" ? html`
+    <div class="row" style="margin-top:10px"><button class="primary" data-action="paste-clipboard">Paste from clipboard</button></div>` : ""}</div>` : ""}
   <section class="panel">
     <h2>Paste a decklist or deck link</h2>
     <p class="sub">Any export (Moxfield, Archidekt, MTGO, Arena, plain text) or an Archidekt link. Mark your commander with *CMDR* if the list doesn’t say.</p>
@@ -243,8 +252,9 @@ document.addEventListener("click", async ev => {
   if (ev.target === $sheet || t.dataset.action === "close-sheet"){ $sheet.hidden = true; return; }
   const a = t.dataset.action;
   if (a === "analyze"){ const v = document.getElementById("deckInput").value; analyze(v); }
+  else if (a === "paste-clipboard") pasteClipboard();
   else if (a === "tab"){ set({ tab: t.dataset.tab }); window.scrollTo(0, 0); }
-  else if (a === "home") set({ screen: "import", session: null, error: null, savedMsg: "" });
+  else if (a === "home") set({ screen: "import", session: null, error: null, guide: null, savedMsg: "" });
   else if (a === "card") showCard(t.dataset.name);
   else if (a === "goal") set({ goal: { ...S.goal, id: t.dataset.goal }, recs: null });
   else if (a === "run-recs") runRecs();

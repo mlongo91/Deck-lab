@@ -136,3 +136,13 @@ Built on the Mac by the Claude Code session: target `ShareExtension` (`ios/App/S
 | S5 | Share while Deck Lab is in the background | **Pass** |
 
 If Deck Lab isn't in a share sheet: tap **More** at the end of the app row and switch Deck Lab on.
+
+### Paste from clipboard (Moxfield), 30 Nov 2026
+
+How to import a Moxfield deck: in Moxfield, open the deck → **More → Export → Copy for Moxfield**. Open Deck Lab and tap **Paste from clipboard**, then pick the commander. A Moxfield *link* alone shows the guide with that button; Moxfield blocks direct reads.
+
+| # | Check | Result |
+|---|---|---|
+| P1 | Copy for Moxfield → Paste from clipboard | **Pass** (second build: native clipboard). The first build's web clipboard read didn't work on device |
+| P2 | One copied word → Paste from clipboard | No "Allow Paste" prompt appeared; no blank screen |
+| P3 | Tap into the text box | **Pass**: no zoom (ISS-11 fixed) |
