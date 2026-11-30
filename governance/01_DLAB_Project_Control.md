@@ -129,13 +129,14 @@ Expected result for the fixture: 80 entries, total quantity **100**, commander *
 | D-08 | 30 Nov 2026 | Start with a **free Apple ID (Personal Team)** instead of the paid Developer Program (owner decision) | No cost while proving the app works | Paid enrollment now |
 | D-09 | 30 Nov 2026 | **§5 architecture approved** by the owner (closes D-PENDING-01) | — | — |
 | D-11 | 30 Nov 2026 | On the **website**, Archidekt is tried directly first, then through the same two public CORS relays EDHREC already uses. In the app, native HTTP makes the relays unnecessary (AI technical choice; reversible) | Archidekt's CORS policy toward github.io is [U]; matches the existing EDHREC pattern | Website without Archidekt link import |
+| D-12 | 30 Nov 2026 | **Release:** owner authorized merging build 18 to `main` (PR #1, merge commit `d7910ac`) | Ships the ISS-01 fix to web users | Holding build 18 on the branch |
 | D-10 | 30 Nov 2026 | Moxfield handled by **option (a)**: the app recognizes a Moxfield link and guides the user to Moxfield's text export. API access is requested separately; the AI drafts the request and the owner sends it. Inferred from the owner's reply, which asked how to request access and included a recording of the export flow | Moxfield blocks API clients (E-01) | (b) defer; (c) bypass Cloudflare, rejected |
 
 ## 7. Issue / lesson log
 
 | ID | Observation | Status |
 |---|---|---|
-| ISS-01 | **Observed:** Moxfield's downloaded file imports as 99 cards with no commander (E-04). **Root cause:** `parseDecklist()` treats everything after `SIDEBOARD:` as sideboard, including the trailing commander block that MTGO-style exports put last. **Fix (build 18):** `mtgoCommanderBlock()` treats a final block of 1–2 single-copy lines, after a non-empty sideboard and a blank line, as the commander(s); one-slash split names become `A // B`. **Verified:** 25 harness tests in `governance/tests/import_tests.js`, including regressions for `*CMDR*`, `//Commander` headers, set codes and double-faced names. **Prevention:** each new export format gets a real fixture plus a test before parser changes. This was a pre-existing defect on the live website too | fixed in build 18; **not yet live** (branch only) |
+| ISS-01 | **Observed:** Moxfield's downloaded file imports as 99 cards with no commander (E-04). **Root cause:** `parseDecklist()` treats everything after `SIDEBOARD:` as sideboard, including the trailing commander block that MTGO-style exports put last. **Fix (build 18):** `mtgoCommanderBlock()` treats a final block of 1–2 single-copy lines, after a non-empty sideboard and a blank line, as the commander(s); one-slash split names become `A // B`. **Verified:** 25 harness tests in `governance/tests/import_tests.js`, including regressions for `*CMDR*`, `//Commander` headers, set codes and double-faced names. **Prevention:** each new export format gets a real fixture plus a test before parser changes. This was a pre-existing defect on the live website too | fixed in build 18; **released to `main`** via PR #1 (merge `d7910ac`, 30 Nov 2026); live check pending |
 
 ## 8. Risks & open questions
 
