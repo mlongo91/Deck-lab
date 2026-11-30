@@ -32,7 +32,7 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Next action
 
-**Owner:** Decide OQ-02 (Moxfield option a or b), approve the §5 architecture (D-PENDING-01), and upload the full Archidekt JSON for deck 6182278. **AI then:** logs the approval (→ APPROVED) and designs the import router against the real Archidekt schema.
+**Owner:** Decide OQ-02 (Moxfield option a or b), approve the §5 architecture (D-PENDING-01). (Archidekt JSON: received, contract C-ARCH-01 drafted.) **AI then:** logs the approval (→ APPROVED) and prepares the import-router change to `index.html` with harness tests against the fixture.
 
 ## Fresh-session handoff prompt
 

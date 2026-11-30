@@ -34,6 +34,7 @@ Knowledge-state labels used below: **[F]** fact verified in this repo · **[I]**
 - **[F] E-01 (spike, 30 Nov 2026, owner's Mac, curl, UA `DeckLab/0.1`):**
   - Moxfield `api2.moxfield.com/v3/...` and `/v2/decks/all/7HGwyHiwzE27ue2Jadlwdg` both returned **HTTP 403** from `server: cloudflare` with an "Attention Required! | Cloudflare" HTML page. Moxfield's bot protection blocks automated API clients.
   - Archidekt `archidekt.com/api/decks/6182278/` returned **HTTP 200** `application/json` (`server: nginx`), with deck `"Golgari Elf Tribal"`, `"deckFormat":3` and `"private":false`. Archidekt's public API works without credentials.
+- **[F] E-02 (30 Nov 2026):** the owner uploaded the full Archidekt JSON for deck 6182278 (245 KB) and it was profiled here. The field map is in §5.1.
 - **[I]** The app's native HTTP would get the same Moxfield 403 as curl did. Getting around Cloudflare (browser impersonation, scraping through a hidden web view) would bypass the site's access control. That's rejected as a matter of principle, not just for technical risk.
 
 ## 3. Working agreement (project-specific)
@@ -52,7 +53,7 @@ Follows framework §2–§3 in full. For this project specifically:
 | REQ-IMP-01 | Paste a decklist (current behavior) | owner | accepted | T-01 |
 | REQ-IMP-02 | Open a `.txt`/`.dek` decklist from Files, or via "Open in Deck Lab" | owner | accepted | T-02 |
 | REQ-IMP-03 | Paste or share a **Moxfield** deck URL and import it | owner | **blocked by E-01. Owner decision needed: OQ-02** | T-03 |
-| REQ-IMP-04 | Paste or share an **Archidekt** deck URL and import it | owner | accepted; feasible (E-01). Card-list JSON shape still to capture | T-04 |
+| REQ-IMP-04 | Paste or share an **Archidekt** deck URL and import it | owner | accepted; feasible (E-01); contract C-ARCH-01 drafted (E-02) | T-04 |
 | REQ-IMP-05 | Receive a deck (text or URL) shared to Deck Lab from another app's share sheet | owner | accepted | T-05 |
 | REQ-IMP-06 | A failed import shows a specific reason (private deck, not found, offline, unsupported site) and never leaves a half-loaded deck | AI (framework §7.4) | proposed | T-06 |
 | REQ-APP-01 | The iOS app gives the same analysis results as web build N for the same list | owner | accepted | T-07 |
@@ -89,6 +90,27 @@ Capacitor iOS shell (ios/ — Xcode project, generated on the Mac)
 | GitHub Actions data | data | Unchanged. The app fetches it live and falls back to a bundled snapshot |
 
 Key contract: the import router outputs plain decklist text in the format `parseDecklist()` already accepts. Every source converts to that one format, so the parser and analysis code stay unchanged.
+
+### 5.1 Contract C-ARCH-01: Archidekt deck JSON → decklist text (v0.1)
+
+Source: `GET https://archidekt.com/api/decks/{id}/`. The `{id}` is the number in `archidekt.com/decks/{id}/{slug}`. Evidence: E-01, E-02. Fixture: `governance/fixtures/archidekt_6182278.min.json`.
+
+| Field | Meaning | Use |
+|---|---|---|
+| `private` | true means the deck isn't public | If true, show a "private deck" error (REQ-IMP-06) |
+| `categories[]` `{name, includedInDeck, isPremier}` | The deck's own category definitions, set by its owner | Lookup table for the rules below |
+| `cards[].quantity` | Number of copies | The line's count |
+| `cards[].categories[]` | The card's category names. **[I]** The first one is its primary category | Decides commander status and inclusion |
+| `cards[].deletedAt` | Non-null means removed | Skip the card |
+| `cards[].card.oracleCard.name` | Oracle name; double-faced cards appear as `A // B` | The line's name |
+
+Rules: **commander** = the card's categories include a category with `isPremier: true` (written out with `*CMDR*`). **Excluded** = the card's primary category has `includedInDeck: false` (this is how maybeboard and sideboard work), or `deletedAt` is set. Output line: `{quantity} {name}`.
+
+**Ignored by design:** Archidekt's own `gameChanger`, `salt`, combos, prices and legalities. Scryfall and Commander Spellbook stay authoritative for anything the rules enforce (CLAUDE.md design constraint).
+
+Expected result for the fixture: 80 entries, total quantity **100**, commander **Lathril, Blade of the Elves**, 1 double-faced land (`Darkbore Pathway // Slitherbore Pathway`), 0 excluded.
+
+**[U]** Not yet seen in a real deck: a category with `includedInDeck: false` (in this deck, "Sideboard" is set to `true` and is empty), a partner pair (two premier cards), and a companion (`companion: true`). The tests must cover all three before VERIFIED.
 
 ## 6. Decision & change log
 
