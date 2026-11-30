@@ -21,10 +21,10 @@ body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 var(--sans);
   padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 main{max-width:640px;margin:0 auto;padding:12px var(--gap) 96px}
 h1,h2,h3{font-family:var(--serif);font-weight:normal;margin:0}
-h1{font-size:28px;letter-spacing:.2px}
+h1{font-size:clamp(22px,7vw,30px);letter-spacing:.2px;overflow-wrap:anywhere}
 h2{font-size:20px;margin-bottom:8px}
 h3{font-size:16px;margin:14px 0 6px;color:var(--dim);font-family:var(--sans);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:12px}
-p{margin:6px 0}
+p{margin:6px 0;overflow-wrap:anywhere}
 .sub{color:var(--dim);font-size:14px}
 .tiny{color:var(--dim);font-size:12px}
 .gold{color:var(--gold)}
@@ -41,9 +41,14 @@ button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-vis
 textarea,input,select{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;width:100%}
 textarea{min-height:180px;font:14px/1.4 ui-monospace,Menlo,monospace;resize:vertical}
 select,input{min-height:44px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
+/* Option rows never scroll sideways: they wrap into a grid that fits any iPhone width (375–440pt and up). */
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 6px}
+.chip{border-radius:999px;padding:8px 14px;min-height:44px;font-size:14px;line-height:1.2}
+.tabs .chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.tabs .chip{padding:8px 4px;text-align:center;border-radius:10px}
+.goals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.goals .chip{border-radius:10px;text-align:left;white-space:normal;padding:10px 12px}
+@media (min-width:560px){ .tabs .chips{grid-template-columns:repeat(6,minmax(0,1fr))} .goals{grid-template-columns:repeat(3,minmax(0,1fr))} }
 .chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111;font-weight:600}
 .tabs{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 calc(-1*var(--gap));padding:8px var(--gap) 4px;border-bottom:1px solid var(--line)}
 .badge{display:inline-block;border-radius:6px;padding:1px 7px;font-size:12px;font-weight:600;border:1px solid var(--line);color:var(--dim);white-space:nowrap}

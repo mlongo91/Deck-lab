@@ -61,8 +61,34 @@ await page.waitForSelector("text=Which card is your commander?", { timeout: 6000
 await page.click("text=(partners)"); await page.waitForSelector("[data-tab=overview]", { timeout: 60000 }); await shot("09b-partners-chosen");
 // light mode
 await page.emulateMedia({ colorScheme: "light" }); await page.click("[data-action=home]"); await shot("10-import-light");
-// horizontal overflow check
-const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+// Fit check across current iPhone widths: no page overflow and no element clipped/scrolling sideways (NF-01).
+const FIT = async () => page.evaluate(() => {
+  const bad = [];
+  if (document.documentElement.scrollWidth > window.innerWidth + 1) bad.push("page " + document.documentElement.scrollWidth);
+  for (const el of document.querySelectorAll("body *")){
+    if (el.tagName === "TEXTAREA" || el.closest(".sheet[hidden]")) continue;
+    const r = el.getBoundingClientRect();
+    if (r.width && (r.right > window.innerWidth + 1 || r.left < -1)) bad.push(el.tagName + "." + el.className + " [" + Math.round(r.left) + "," + Math.round(r.right) + "] " + (el.textContent || "").trim().slice(0, 30));
+    if (el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).overflowX !== "visible") bad.push("scrolls: " + el.tagName + "." + el.className);
+  }
+  return bad;
+});
+const fitProblems = [];
+await page.emulateMedia({ colorScheme: "dark" });
+await page.fill("#deckInput", "https://archidekt.com/decks/6182278/golgari_elf_tribal"); await page.click("[data-action=analyze]");
+await page.waitForSelector("[data-tab=overview]", { timeout: 60000 });
+for (const w of [375, 390, 402, 430, 440, 320]){
+  await page.setViewportSize({ width: w, height: 844 });
+  for (const t of ["overview", "legality", "bracket", "style", "deck", "improve"]){
+    await page.click(`[data-action=tab][data-tab=${t}]`); await page.waitForTimeout(80);
+    if (t === "improve"){ await page.click("[data-action=goal][data-goal=bracket]"); await page.selectOption("#target", "2"); await page.click("[data-action=run-recs]"); await page.waitForSelector("text=Consider cutting", { timeout: 90000 }); }
+    for (const b of await FIT()) fitProblems.push(w + "pt " + t + ": " + b);
+  }
+  if (w === 375) await page.screenshot({ path: OUT + "/11-improve-375.png", fullPage: false });
+  if (w === 440) await page.screenshot({ path: OUT + "/12-improve-440.png", fullPage: false });
+}
+console.log("fit problems:", fitProblems.length ? fitProblems.slice(0, 20) : "none");
+const overflow = fitProblems.length > 0;
 console.log("hosts called:", [...new Set(calls)].join(", "));
 console.log("page errors:", errors.length ? errors : "none", "| horizontal overflow:", overflow);
 await browser.close(); server.close();

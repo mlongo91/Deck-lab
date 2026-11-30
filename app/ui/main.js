@@ -95,7 +95,7 @@ function deckView(){
   return html`
   <header class="spread">
     <div><button class="link" data-action="home">‹ New deck</button>
-      <h1 style="font-size:22px">${cmdrs.length ? cmdrs.join(" + ") : "No commander yet"}</h1>
+      <h1 style="font-size:clamp(20px,6vw,26px)">${cmdrs.length ? cmdrs.join(" + ") : "No commander yet"}</h1>
       <div class="row">${pips(a.legality.colorIdentity)} ${STATUS(a.legality.ok)} <span class="badge gold">Bracket ${a.bracket.floor}</span></div></div>
   </header>
   ${S.session.warnings.map(w => html`<div class="note warn">${w}</div>`)}
@@ -176,7 +176,7 @@ function improve(){
   const r = S.recs;
   return html`
   <section class="panel"><h2>What do you want?</h2>
-    <div class="chips" role="radiogroup" aria-label="Goal">${G.map(x => html`<button class="chip" role="radio" aria-pressed="${g.id === x.id}" data-action="goal" data-goal="${x.id}">${x.name}</button>`)}</div>
+    <div class="chips goals" role="radiogroup" aria-label="Goal">${G.map(x => html`<button class="chip" role="radio" aria-pressed="${g.id === x.id}" data-action="goal" data-goal="${x.id}">${x.name}</button>`)}</div>
     <p class="sub">${(G.find(x => x.id === g.id) || {}).describe}</p>
     ${g.id === "bracket" ? html`<label class="tiny" for="target">Target bracket (now ${a.bracket.floor})</label>
       <select id="target" data-action="target">${[1, 2, 3, 4].map(n => html`<option value="${n}" ${g.target === n ? raw("selected") : ""}>${n}: ${S.session.data.brackets.brackets[n - 1].name}</option>`)}</select>` : ""}

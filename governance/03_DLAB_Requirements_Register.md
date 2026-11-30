@@ -108,7 +108,7 @@ Evidence: `tests/ui/screens.mjs` drives the real app in headless Chromium at 390
 
 | ID | P | Requirement |
 |---|---|---|
-| NF-01 | M | Mobile-first iPhone layout; works one-handed; no horizontal scroll at 375 pt |
+| NF-01 | M | Mobile-first iPhone layout that **sizes to any iPhone width** (owner, 30 Nov 2026): nothing cut off or scrolling sideways from 375 pt (SE) to 440 pt (Pro Max), checked down to 320 pt; works one-handed |
 | NF-02 | M | Full analysis of a 100-card deck in under 10 s on a warm cache, under 20 s on a cold one (cellular) |
 | NF-03 | M | Engine modules are pure functions with unit tests runnable with `node --test`; there are no runtime dependencies |
 | NF-04 | M | No build step (D-15): native ES modules |
