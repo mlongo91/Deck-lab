@@ -1,0 +1,22 @@
+{
+  "name": "deck-lab",
+  "private": true,
+  "description": "Deck Lab: Commander deck analyzer (iOS app via Capacitor). App code has no runtime dependencies and no build step; the Capacitor packages only build the native iOS shell.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:live": "NODE_USE_ENV_PROXY=1 node --test tests/live/*.test.js",
+    "ios:sync": "npx cap sync ios",
+    "ios:open": "npx cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  },
+  "dependencies": {
+    "@capacitor/app": "8.1.2",
+    "@capacitor/clipboard": "8.0.1",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/ios": "8.6.3",
+    "@capacitor/preferences": "8.0.1"
+  }
+}

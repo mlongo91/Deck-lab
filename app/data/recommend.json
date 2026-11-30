@@ -1,0 +1,18 @@
+{
+  "_doc": "Recommendation settings (REC-01..07) as data. roleTargets are common Commander deck-building guidelines (approximate community norms, not rules); they drive the 'Fill gaps' goal and the gap bonus in ranking.",
+  "version": "2026-11-30",
+  "goals": [
+    {"id": "improve",      "name": "Stay in bracket & improve", "describe": "Stronger cards for this commander that keep the deck in its current bracket."},
+    {"id": "bracket",      "name": "Move to bracket…",          "describe": "Change the deck's bracket: what to add to move up, or what to replace to move down."},
+    {"id": "style",        "name": "Strengthen a style",        "describe": "Lean harder into a play style the deck already shows."},
+    {"id": "gaps",         "name": "Fill gaps",                 "describe": "Roles the deck is short on, such as ramp, card draw, or removal."},
+    {"id": "cuts",         "name": "Find cuts",                 "describe": "Cards that look weakest or off-plan, with the reason for each."}
+  ],
+  "roleTargets": {
+    "ramp": 10, "draw": 10, "removal": 8, "board-wipe": 2, "protection": 3, "recursion": 2
+  },
+  "landRange": [33, 38],
+  "coreRoles": ["ramp", "draw", "removal", "board-wipe", "counterspell", "protection", "tutor", "recursion"],
+  "ranking": { "inclusion": 0.55, "synergy": 0.45, "gapBonus": 0.2, "styleBonus": 0.15, "comboBonus": 0.25 },
+  "limits": { "adds": 12, "cuts": 10, "swaps": 8 }
+}

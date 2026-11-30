@@ -1,0 +1,1656 @@
+{
+ "_source": "api.scryfall.com /cards/collection, fetched 2026-11-30 by tests/tools_fetch_fixture_cards.mjs",
+ "cards": [
+  {
+   "object": "card",
+   "id": "8d4e5480-a287-4a25-b855-a26dae555b1c",
+   "oracle_id": "9b568c34-ba0a-44a7-a0ee-bee3a37b3396",
+   "name": "Lathril, Blade of the Elves",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Elf Noble",
+   "oracle_text": "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever Lathril deals combat damage to a player, create that many 1/1 green Elf Warrior creature tokens.\n{T}, Tap ten untapped Elves you control: Each opponent loses 10 life and you gain 10 life.",
+   "mana_cost": "{2}{B}{G}",
+   "cmc": 4,
+   "power": "2",
+   "toughness": "3",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Menace"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1978,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7c5ada8c-98f2-4f9c-bcb5-dfa4f804fbe6",
+   "oracle_id": "35bef4d3-4473-4265-86b0-f1393c82fd1d",
+   "name": "Wyleth, Soul of Steel",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Warrior",
+   "oracle_text": "Trample\nWhenever Wyleth attacks, draw a card for each Aura and Equipment attached to it.",
+   "mana_cost": "{1}{R}{W}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [
+    "Trample"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 7190,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "d0d33d52-3d28-4635-b985-51e126289259",
+   "oracle_id": "7e6b9b59-cd68-4e3c-827b-38833c92d6eb",
+   "name": "Atraxa, Praetors' Voice",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Phyrexian Angel Horror",
+   "oracle_text": "Flying, vigilance, deathtouch, lifelink\nAt the beginning of your end step, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+   "mana_cost": "{G}{W}{U}{B}",
+   "cmc": 4,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "B",
+    "G",
+    "U",
+    "W"
+   ],
+   "keywords": [
+    "Deathtouch",
+    "Flying",
+    "Lifelink",
+    "Vigilance",
+    "Proliferate"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2336,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "bc7cbe9b-324e-42b8-94e2-36e91cb32163",
+   "oracle_id": "d15642e4-e61c-4d29-af48-de837991245e",
+   "name": "Tymna the Weaver",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Cleric",
+   "oracle_text": "Lifelink\nAt the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards.\nPartner (You can have two commanders if both have partner.)",
+   "mana_cost": "{1}{W}{B}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [
+    "Lifelink",
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 4145,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "21e27b91-c7f1-4709-aa0d-8b5d81b22a0a",
+   "oracle_id": "3d867016-2601-4a37-a73d-308898d3bd37",
+   "name": "Thrasios, Triton Hero",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Merfolk Wizard",
+   "oracle_text": "{4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a card.\nPartner (You can have two commanders if both have partner.)",
+   "mana_cost": "{G}{U}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "3",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "keywords": [
+    "Partner",
+    "Scry"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2587,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "5a7241f5-4d69-47fe-b037-95037008184c",
+   "oracle_id": "7683c2b2-a06f-4691-9cc5-1968dc032885",
+   "name": "Pir, Imaginative Rascal",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human",
+   "oracle_text": "Partner with Toothy, Imaginary Friend (When this creature enters, target player may put Toothy into their hand from their library, then shuffle.)\nIf one or more counters would be put on a permanent your team controls, that many plus one of each of those kinds of counters are put on that permanent instead.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Partner with",
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 6158,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ebdf2f50-f69a-47c4-a75f-ff55781bb0c8",
+   "oracle_id": "41d6cce0-b852-4d0e-aee2-081df13dd9b8",
+   "name": "Toothy, Imaginary Friend",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Illusion",
+   "oracle_text": "Partner with Pir, Imaginative Rascal (When this creature enters, target player may put Pir into their hand from their library, then shuffle.)\nWhenever you draw a card, put a +1/+1 counter on Toothy.\nWhen Toothy leaves the battlefield, draw a card for each +1/+1 counter on it.",
+   "mana_cost": "{3}{U}",
+   "cmc": 4,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Partner with",
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 5300,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "dfe0daf8-43da-484b-baa1-76f8313c5a0c",
+   "oracle_id": "d2766fd7-5cf9-4037-9f34-9ae3982c613a",
+   "name": "Wilson, Refined Grizzly",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Bear Warrior",
+   "oracle_text": "This spell can't be countered.\nReach, vigilance, trample\nWard {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)\nChoose a Background (You can have a Background as a second commander.)",
+   "mana_cost": "{1}{G}",
+   "cmc": 2,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Reach",
+    "Vigilance",
+    "Choose a background",
+    "Trample",
+    "Ward"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3990,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "11c93414-935e-462b-ad89-27ca21d01bf9",
+   "oracle_id": "1682cf24-17a3-49ad-8b6f-9b7f13ebf53c",
+   "name": "Raised by Giants",
+   "layout": "normal",
+   "type_line": "Legendary Enchantment — Background",
+   "oracle_text": "Commander creatures you own have base power and toughness 10/10 and are Giants in addition to their other types.",
+   "mana_cost": "{5}{G}",
+   "cmc": 6,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 6267,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e50a2faa-91e3-4e89-ba8d-2cbf7ac005c0",
+   "oracle_id": "aa7d3e99-fc14-4f62-bf00-c0428c11e4f2",
+   "name": "Amy Pond",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human",
+   "oracle_text": "Partner with Rory Williams (When this creature enters, target player may put Rory into their hand from their library, then shuffle.)\nWhenever Amy Pond deals combat damage to a player, choose a suspended card you own and remove that many time counters from it.\nDoctor's companion (You can have two commanders if the other is the Doctor.)",
+   "mana_cost": "{2}{R}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Partner with",
+    "Partner",
+    "Doctor's companion"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 13973,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f51a010d-641c-413f-8f91-0c8ff3b2085c",
+   "oracle_id": "16a44586-ea1d-45f1-b9de-da1c11f729df",
+   "name": "Rory Williams",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Soldier",
+   "oracle_text": "Partner with Amy Pond\nFirst strike, lifelink\nThe Last Centurion — When you cast this spell from anywhere other than exile, exile it with three time counters on it. It gains suspend. Then investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+   "mana_cost": "{W}{U}",
+   "cmc": 2,
+   "power": "3",
+   "toughness": "3",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [
+    "Lifelink",
+    "Investigate",
+    "The Last Centurion",
+    "Partner with",
+    "First strike",
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 15164,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "0dc4ec90-1650-4b98-9350-66341394cf0b",
+   "oracle_id": "3778e06c-62c7-4b8f-90ff-b2fc2d2e213c",
+   "name": "The Thirteenth Doctor",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Time Lord Doctor",
+   "oracle_text": "Paradox — Whenever you cast a spell from anywhere other than your hand, put a +1/+1 counter on target creature.\nTeam TARDIS — At the beginning of your end step, untap each creature you control with a counter on it.",
+   "mana_cost": "{1}{G}{U}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "keywords": [
+    "Paradox",
+    "Team TARDIS"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 5244,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c84ea0fd-efc7-4614-9f8f-41a3c71fceaa",
+   "oracle_id": "c19fdee3-5fbc-4e2d-ac23-85b46eacafdc",
+   "name": "The Fourth Doctor",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Time Lord Doctor",
+   "oracle_text": "You may look at the top card of your library any time.\nWould You Like A...? — Once each turn, you may play a historic land or cast a historic spell from the top of your library. When you do, create a Food token. (Artifacts, legendaries, and Sagas are historic.)",
+   "mana_cost": "{2}{G}{U}",
+   "cmc": 4,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "G",
+    "U"
+   ],
+   "keywords": [
+    "Food"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 10505,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "713ab02f-cd48-420d-a2fe-ef460e6ce2d2",
+   "oracle_id": "64611260-c9f7-4375-b67a-f88fee6d3bff",
+   "name": "Joel, Resolute Survivor",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Survivor",
+   "oracle_text": "Menace\nWhenever a creature token dies, put a +1/+1 counter on Joel and draw a card. This ability triggers only once each turn.\nPartner—Survivors (You can have two commanders if both have this ability.)",
+   "mana_cost": "{3}{B}{G}",
+   "cmc": 5,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "B",
+    "G"
+   ],
+   "keywords": [
+    "Partner",
+    "Menace"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 22077,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "dd0b3ace-91aa-46b7-8265-b8bc22dff5f7",
+   "oracle_id": "e619cb66-8c0d-408a-829c-6f02bf25fd0f",
+   "name": "Ellie, Vengeful Hunter",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Survivor",
+   "oracle_text": "Pay 2 life, Sacrifice another creature: Ellie deals 2 damage to target player and gains indestructible until end of turn.\nPartner—Survivors (You can have two commanders if both have this ability.)",
+   "mana_cost": "{1}{B}{R}",
+   "cmc": 3,
+   "power": "3",
+   "toughness": "1",
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "keywords": [
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 15994,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "83b0b716-bcb0-4044-b64a-354e3cbbd563",
+   "oracle_id": "c880fbdc-bdd9-4f80-81d4-e3e1124f76ca",
+   "name": "Bjorna, Nightfall Alchemist",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human",
+   "oracle_text": "{T}, Sacrifice an artifact: Bjorna, Nightfall Alchemist deals 1 damage to target creature. Goad that creature. (Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)\nPartner—Friends forever (You can have two commanders if both have this ability.)",
+   "mana_cost": "{U}{R}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "3",
+   "color_identity": [
+    "R",
+    "U"
+   ],
+   "keywords": [
+    "Goad",
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 12342,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a09ffd51-8ea4-40a6-b64e-58f3acfee533",
+   "oracle_id": "a726c27d-2955-4d41-b8a6-fca654c020a2",
+   "name": "Cecily, Haunted Mage",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Wizard",
+   "oracle_text": "Your maximum hand size is eleven.\nWhenever Cecily, Haunted Mage attacks, you draw a card and you lose 1 life. Then if you have eleven or more cards in your hand, you may cast an instant or sorcery spell from your hand without paying its mana cost.\nPartner—Friends forever (You can have two commanders if both have this ability.)",
+   "mana_cost": "{1}{U}{B}{R}",
+   "cmc": 4,
+   "power": "3",
+   "toughness": "5",
+   "color_identity": [
+    "B",
+    "R",
+    "U"
+   ],
+   "keywords": [
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 12605,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1eb501cc-0f83-40ca-8987-424bbee5f584",
+   "oracle_id": "dbbf6379-01b4-400d-a277-5887e6be1d0f",
+   "name": "Seluma, Light of Aysen",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Angel Warrior",
+   "oracle_text": "Rulebreaker — A deck with this commander can have Angel cards of any color identity and any basic land cards.\nFlying\nWhenever Seluma deals combat damage to a player, return target Angel creature card from your graveyard to the battlefield.",
+   "mana_cost": "{4}{W}",
+   "cmc": 5,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Flying",
+    "Rulebreaker"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 20630,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f42c02c2-e3d8-4690-8a93-7c7a4c96bdd6",
+   "oracle_id": "56d71eda-4037-45fb-9e98-1725147af6fc",
+   "name": "Tolabow, Loch Rascal",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Otter",
+   "oracle_text": "Rulebreaker — If Tolabow, Loch Rascal is your commander, the color identity of instant and sorcery cards in your deck can include one color of your choice not in your commander's color identity, and your deck can have any basic land cards.\nWhenever you cast an instant or sorcery spell, create a 1/1 blue and red Otter creature token with prowess. (Whenever you cast a noncreature spell, it gets +1/+1 until end of turn.)",
+   "mana_cost": "{2}{U}{U}",
+   "cmc": 4,
+   "power": "3",
+   "toughness": "2",
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Rulebreaker"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 22371,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "726f8ac7-d7a3-442c-adb6-82836e4490a7",
+   "oracle_id": "73ba7ed0-0f08-4ba4-9f51-42c48f1b62ea",
+   "name": "Whtz, the Bibliophile",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Homunculus",
+   "oracle_text": "Rulebreaker — A deck with this commander has no maximum deck size.\n{3}, {T}: You draw a card and gain 1 life. This ability costs {3} less to activate if you had 200 or more cards in your starting deck.",
+   "mana_cost": "{1}{W}{U}",
+   "cmc": 3,
+   "power": "1",
+   "toughness": "3",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [
+    "Rulebreaker"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 12925,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "9aa1869b-4a5a-4f95-8a45-7a671be1c127",
+   "oracle_id": "3f5db55a-8bae-4e97-86bd-f2a2dacf07a4",
+   "name": "Grizzlegom, Hurloon Hero",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Minotaur Warrior",
+   "oracle_text": "Rulebreaker — A deck with this commander can have any land cards.\nWhenever Grizzlegom attacks, create a 1/1 white Soldier creature token for each Plains you control. Draw a card for each Island you control. Each opponent loses 1 life for each Swamp you control. Put a +1/+1 counter on Grizzlegom for each Mountain you control. You gain 1 life for each Forest you control.",
+   "mana_cost": "{5}{R}{G}",
+   "cmc": 7,
+   "power": "4",
+   "toughness": "4",
+   "color_identity": [
+    "G",
+    "R"
+   ],
+   "keywords": [
+    "Rulebreaker"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 20078,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ac8d307f-5340-4419-95b4-b0ca09f9fd89",
+   "oracle_id": "214f4e0a-eba7-4a08-86b2-d490d6ae1048",
+   "name": "Maular, the Next Evolution",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Dinosaur Mutant",
+   "oracle_text": "Rulebreaker — A deck with this commander can have creature cards with mana value 7 or greater of any color identity and any basic land cards.\nWhenever a creature you control with mana value 7 or greater attacks, double its power and toughness until end of turn.",
+   "mana_cost": "{5}{G}{G}",
+   "cmc": 7,
+   "power": "10",
+   "toughness": "10",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Rulebreaker",
+    "Double"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 18131,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "74e5dcec-ef1d-4461-bb23-61d98ff082dd",
+   "oracle_id": "216cb26e-8da9-478b-bfbc-8030f7adee72",
+   "name": "Avacyn, Angel of Hope",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Angel",
+   "oracle_text": "Flying, vigilance, indestructible\nOther permanents you control have indestructible.",
+   "mana_cost": "{5}{W}{W}{W}",
+   "cmc": 8,
+   "power": "8",
+   "toughness": "8",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Flying",
+    "Indestructible",
+    "Vigilance"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 725,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4bd3014b-94bb-4a9f-92cf-239a2dcc7e97",
+   "oracle_id": "0e11792b-7fe5-4208-aa0b-e5d09b2b65fe",
+   "name": "Baneslayer Angel",
+   "layout": "normal",
+   "type_line": "Creature — Angel",
+   "oracle_text": "Flying, first strike, lifelink, protection from Demons and from Dragons",
+   "mana_cost": "{3}{W}{W}",
+   "cmc": 5,
+   "power": "5",
+   "toughness": "5",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Flying",
+    "Lifelink",
+    "First strike",
+    "Protection"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 4988,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "969ac7dd-f3aa-4888-9ff0-d16a31b5e7a9",
+   "oracle_id": "e2962883-6daf-4a84-af73-917afc73092c",
+   "name": "Shorikai, Genesis Engine",
+   "layout": "normal",
+   "type_line": "Legendary Artifact — Vehicle",
+   "oracle_text": "{1}, {T}: Draw two cards, then discard a card. Create a 1/1 colorless Pilot creature token with \"This token crews Vehicles as though its power were 2 greater.\"\nCrew 8 (Tap any number of creatures you control with total power 8 or more: This Vehicle becomes an artifact creature until end of turn.)",
+   "mana_cost": "{2}{W}{U}",
+   "cmc": 4,
+   "power": "8",
+   "toughness": "8",
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [
+    "Crew"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2305,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "871279e6-9a59-470e-8acc-fd5fe4fda5b3",
+   "oracle_id": "24d22bcb-8a77-4c47-a508-6f4bc093c1d0",
+   "name": "Parhelion II",
+   "layout": "normal",
+   "type_line": "Legendary Artifact — Vehicle",
+   "oracle_text": "Flying, first strike, vigilance\nWhenever Parhelion II attacks, create two 4/4 white Angel creature tokens with flying and vigilance that are attacking.\nCrew 4 (Tap any number of creatures you control with total power 4 or more: This Vehicle becomes an artifact creature until end of turn.)",
+   "mana_cost": "{6}{W}{W}",
+   "cmc": 8,
+   "power": "5",
+   "toughness": "5",
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Flying",
+    "Vigilance",
+    "First strike",
+    "Crew"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3313,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6b913e79-a9f6-44d4-bb37-c4f6f66b8151",
+   "oracle_id": "8d6f82d9-5c5b-4c41-8857-c0936f2d894c",
+   "name": "Hearthhull, the Worldseed",
+   "layout": "normal",
+   "type_line": "Legendary Artifact — Spacecraft",
+   "oracle_text": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\n2+ | {1}, {T}, Sacrifice a land: Draw two cards. You may play an additional land this turn.\n8+ | Flying, vigilance, haste\nWhenever you sacrifice a land, each opponent loses 2 life.",
+   "mana_cost": "{1}{B}{R}{G}",
+   "cmc": 4,
+   "power": "6",
+   "toughness": "7",
+   "color_identity": [
+    "B",
+    "G",
+    "R"
+   ],
+   "keywords": [
+    "Station"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3242,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "5fbc6091-a161-45b0-9932-543b569caaee",
+   "oracle_id": "04eeb9ad-5c59-411b-8809-db8349838588",
+   "name": "Westvale Abbey // Ormendahl, Profane Prince",
+   "layout": "transform",
+   "type_line": "Land // Legendary Creature — Demon",
+   "cmc": 0,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [
+    "Flying",
+    "Lifelink",
+    "Indestructible",
+    "Transform",
+    "Haste"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1516,
+   "legalities": {
+    "commander": "legal"
+   },
+   "card_faces": [
+    {
+     "name": "Westvale Abbey",
+     "type_line": "Land",
+     "oracle_text": "{T}: Add {C}.\n{5}, {T}, Pay 1 life: Create a 1/1 white and black Human Cleric creature token.\n{5}, {T}, Sacrifice five creatures: Transform this land, then untap it.",
+     "mana_cost": ""
+    },
+    {
+     "name": "Ormendahl, Profane Prince",
+     "type_line": "Legendary Creature — Demon",
+     "oracle_text": "Flying, lifelink, indestructible, haste",
+     "mana_cost": "",
+     "power": "9",
+     "toughness": "7"
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "7cb9d4a0-66bd-454d-b676-80192a96c723",
+   "oracle_id": "ea9f4de3-fc35-435a-8dff-a5657d14a9bd",
+   "name": "Daretti, Scrap Savant",
+   "layout": "normal",
+   "type_line": "Legendary Planeswalker — Daretti",
+   "oracle_text": "+2: Discard up to two cards, then draw that many cards.\n−2: Sacrifice an artifact. If you do, return target artifact card from your graveyard to the battlefield.\n−10: You get an emblem with \"Whenever an artifact is put into your graveyard from the battlefield, return that card to the battlefield at the beginning of the next end step.\"\nDaretti, Scrap Savant can be your commander.",
+   "mana_cost": "{3}{R}",
+   "cmc": 4,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2077,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c8817585-0d32-4d56-9142-0d29512e86a9",
+   "oracle_id": "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+   "name": "Jace, the Mind Sculptor",
+   "layout": "normal",
+   "type_line": "Legendary Planeswalker — Jace",
+   "oracle_text": "+2: Look at the top card of target player's library. You may put that card on the bottom of that player's library.\n0: Draw three cards, then put two cards from your hand on top of your library in any order.\n−1: Return target creature to its owner's hand.\n−12: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+   "mana_cost": "{2}{U}{U}",
+   "cmc": 4,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3235,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6904ea20-e504-47da-95a0-08739fdde260",
+   "oracle_id": "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+   "name": "Delver of Secrets // Insectile Aberration",
+   "layout": "transform",
+   "type_line": "Creature — Human Wizard // Creature — Human Insect",
+   "cmc": 1,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Transform"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 16392,
+   "legalities": {
+    "commander": "legal"
+   },
+   "card_faces": [
+    {
+     "name": "Delver of Secrets",
+     "type_line": "Creature — Human Wizard",
+     "oracle_text": "At the beginning of your upkeep, look at the top card of your library. You may reveal that card. If an instant or sorcery card is revealed this way, transform this creature.",
+     "mana_cost": "{U}",
+     "power": "1",
+     "toughness": "1"
+    },
+    {
+     "name": "Insectile Aberration",
+     "type_line": "Creature — Human Insect",
+     "oracle_text": "Flying",
+     "mana_cost": "",
+     "power": "3",
+     "toughness": "2"
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "75f47b6e-9557-4853-b8d6-7602a91c59a7",
+   "oracle_id": "104ea189-14cd-420f-afdc-57b0f827ab8e",
+   "name": "Relentless Rats",
+   "layout": "normal",
+   "type_line": "Creature — Rat",
+   "oracle_text": "This creature gets +1/+1 for each other creature on the battlefield named Relentless Rats.\nA deck can have any number of cards named Relentless Rats.",
+   "mana_cost": "{1}{B}{B}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 11472,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "464adbae-70ea-48e1-b8ae-b404766f7a5a",
+   "oracle_id": "526ca4a9-3f50-4f7a-8169-2bda95792401",
+   "name": "Seven Dwarves",
+   "layout": "normal",
+   "type_line": "Creature — Dwarf",
+   "oracle_text": "This creature gets +1/+1 for each other creature named Seven Dwarves you control.\nA deck can have up to seven cards named Seven Dwarves.",
+   "mana_cost": "{1}{R}",
+   "cmc": 2,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 11757,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "fc817e07-c1f3-469f-9cf7-0945dea7400f",
+   "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+   "name": "Sol Ring",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add {C}{C}.",
+   "mana_cost": "{1}",
+   "cmc": 1,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a24b4cb6-cebb-428b-8654-74347a6a8d63",
+   "oracle_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+   "name": "Demonic Tutor",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Search your library for a card, put that card into your hand, then shuffle.",
+   "mana_cost": "{1}{B}",
+   "cmc": 2,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 66,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8",
+   "oracle_id": "cc187110-1148-4090-bbb8-e205694a39f5",
+   "name": "Counterspell",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Counter target spell.",
+   "mana_cost": "{U}{U}",
+   "cmc": 2,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 16,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4d960186-4559-4af0-bd22-63baa15f8939",
+   "oracle_id": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+   "name": "Mana Crypt",
+   "layout": "normal",
+   "type_line": "Artifact",
+   "oracle_text": "At the beginning of your upkeep, flip a coin. If you lose the flip, this artifact deals 3 damage to you.\n{T}: Add {C}{C}.",
+   "mana_cost": "{0}",
+   "cmc": 0,
+   "color_identity": [],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "banned"
+   }
+  },
+  {
+   "object": "card",
+   "id": "2e781bfd-f8cb-4d20-b977-4359f3a21311",
+   "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+   "name": "Forest",
+   "layout": "normal",
+   "type_line": "Basic Land — Forest",
+   "oracle_text": "({T}: Add {G}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "b233b117-9369-45c1-80c5-cc857386b6be",
+   "oracle_id": "56719f6a-1a6c-4c0a-8d21-18f7d7350b68",
+   "name": "Swamp",
+   "layout": "normal",
+   "type_line": "Basic Land — Swamp",
+   "oracle_text": "({T}: Add {B}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "09ac862f-0a51-44dd-b86f-9412b8218b13",
+   "oracle_id": "bc71ebf6-2056-41f7-be35-b2e5c34afa99",
+   "name": "Plains",
+   "layout": "normal",
+   "type_line": "Basic Land — Plains",
+   "oracle_text": "({T}: Add {W}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ca17acea-f079-4e53-8176-a2f5c5c408a1",
+   "oracle_id": "5f0d3be8-e63e-4ade-ae58-6b0c14f2ce6d",
+   "name": "Snow-Covered Forest",
+   "layout": "normal",
+   "type_line": "Basic Snow Land — Forest",
+   "oracle_text": "({T}: Add {G}.)",
+   "mana_cost": "",
+   "cmc": 0,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd",
+   "oracle_id": "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+   "name": "Llanowar Elves",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {G}.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 54,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a844d537-df73-422d-a154-f1c6b92d0469",
+   "oracle_id": "5470dcfa-4eff-43da-abf7-19922841f719",
+   "name": "Kitchen Finks",
+   "layout": "normal",
+   "type_line": "Creature — Ouphe",
+   "oracle_text": "When this creature enters, you gain 2 life.\nPersist (When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)",
+   "mana_cost": "{1}{G/W}{G/W}",
+   "cmc": 3,
+   "power": "3",
+   "toughness": "2",
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "keywords": [
+    "Persist"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 14899,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "25d309d6-9e56-441e-bd29-5c903d5221bf",
+   "oracle_id": "c7b044c3-3cfa-407e-bf20-2875e8e04b7b",
+   "name": "Brazen Borrower // Petty Theft",
+   "layout": "adventure",
+   "type_line": "Creature — Faerie Rogue // Instant — Adventure",
+   "mana_cost": "{1}{U}{U} // {1}{U}",
+   "cmc": 3,
+   "power": "3",
+   "toughness": "1",
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2672,
+   "legalities": {
+    "commander": "legal"
+   },
+   "card_faces": [
+    {
+     "name": "Brazen Borrower",
+     "type_line": "Creature — Faerie Rogue",
+     "oracle_text": "Flash\nFlying\nThis creature can block only creatures with flying.",
+     "mana_cost": "{1}{U}{U}",
+     "power": "3",
+     "toughness": "1"
+    },
+    {
+     "name": "Petty Theft",
+     "type_line": "Instant — Adventure",
+     "oracle_text": "Return target nonland permanent an opponent controls to its owner's hand.",
+     "mana_cost": "{1}{U}"
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "5ad36fb2-c44e-4085-ba0d-54277841ad3a",
+   "oracle_id": "3bc757c1-3adb-4321-8832-8e1cc9e687f7",
+   "name": "Lurrus of the Dream-Den",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Cat Nightmare",
+   "oracle_text": "Companion — Each permanent card in your starting deck has mana value 2 or less. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nLifelink\nOnce during each of your turns, you may cast a permanent spell with mana value 2 or less from your graveyard.",
+   "mana_cost": "{1}{W/B}{W/B}",
+   "cmc": 3,
+   "power": "3",
+   "toughness": "2",
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [
+    "Lifelink",
+    "Companion"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2888,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "e01cc65a-0e38-4f41-b9ed-796ef0355d0b",
+   "oracle_id": "9842734c-1eac-4509-a731-4c22017ae586",
+   "name": "Wear // Tear",
+   "layout": "split",
+   "type_line": "Instant // Instant",
+   "mana_cost": "{1}{R} // {W}",
+   "cmc": 3,
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "keywords": [
+    "Fuse"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1057,
+   "legalities": {
+    "commander": "legal"
+   },
+   "card_faces": [
+    {
+     "name": "Wear",
+     "type_line": "Instant",
+     "oracle_text": "Destroy target artifact.\nFuse (You may cast one or both halves of this card from your hand.)",
+     "mana_cost": "{1}{R}"
+    },
+    {
+     "name": "Tear",
+     "type_line": "Instant",
+     "oracle_text": "Destroy target enchantment.\nFuse (You may cast one or both halves of this card from your hand.)",
+     "mana_cost": "{W}"
+    }
+   ]
+  },
+  {
+   "object": "card",
+   "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f",
+   "oracle_id": "4457ed35-7c10-48c8-9776-456485fdf070",
+   "name": "Lightning Bolt",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Lightning Bolt deals 3 damage to any target.",
+   "mana_cost": "{R}",
+   "cmc": 1,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 159,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "bbc99a51-1501-4525-a3cc-f48249b64bed",
+   "oracle_id": "713332c1-5bd8-400f-bfff-c1ca0697a043",
+   "name": "Opt",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Scry 1. (Look at the top card of your library. You may put that card on the bottom.)\nDraw a card.",
+   "mana_cost": "{U}",
+   "cmc": 1,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Scry"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 220,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "06a981cd-1951-438e-95c9-68294795638e",
+   "oracle_id": "18e421c0-2879-4ad8-b027-397f168dfbc2",
+   "name": "Krark, the Thumbless",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Goblin Wizard",
+   "oracle_text": "Whenever you cast an instant or sorcery spell, flip a coin. If you lose the flip, return that spell to its owner's hand. If you win the flip, copy that spell, and you may choose new targets for the copy.\nPartner (You can have two commanders if both have partner.)",
+   "mana_cost": "{1}{R}",
+   "cmc": 2,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 3623,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "714c3a1f-7b30-4ed8-8f38-6176758741fb",
+   "oracle_id": "8ecdaf4b-4442-42da-9714-4257a83faf50",
+   "name": "Sakashima of a Thousand Faces",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Human Rogue",
+   "oracle_text": "You may have Sakashima enter as a copy of another creature you control, except it has Sakashima's other abilities.\nThe \"legend rule\" doesn't apply to permanents you control.\nPartner (You can have two commanders if both have partner.)",
+   "mana_cost": "{3}{U}",
+   "cmc": 4,
+   "power": "3",
+   "toughness": "1",
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Partner"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1062,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "77f1f6ac-983f-4f3e-8906-47f774e8367b",
+   "oracle_id": "c9ed8b01-959a-47d6-891e-0abbdccf6e4f",
+   "name": "Armageddon",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Destroy all lands.",
+   "mana_cost": "{3}{W}",
+   "cmc": 4,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 4094,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "7c46dd99-8af8-4cf2-9f98-734f73d9c456",
+   "oracle_id": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425",
+   "name": "Time Warp",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Target player takes an extra turn after this one.",
+   "mana_cost": "{3}{U}{U}",
+   "cmc": 5,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 2008,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6270b93e-8cd2-4668-982a-f4c4628da9d9",
+   "oracle_id": "6b6ac99a-7548-4cad-9fe5-ea611618ab9e",
+   "name": "Temporal Manipulation",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Take an extra turn after this one.",
+   "mana_cost": "{3}{U}{U}",
+   "cmc": 5,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 3164,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f87d0298-f76b-4ea8-82c4-5861c4539d8b",
+   "oracle_id": "89aa65d9-2502-40b0-90b6-b25a8e9f6155",
+   "name": "Capture of Jingzhou",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Take an extra turn after this one.",
+   "mana_cost": "{3}{U}{U}",
+   "cmc": 5,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 5264,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "726e8b29-13e9-4138-b6a9-d2a0d8188d1c",
+   "oracle_id": "1de1b591-a73f-4974-b507-8c63e07a0868",
+   "name": "Thassa's Oracle",
+   "layout": "normal",
+   "type_line": "Creature — Merfolk Wizard",
+   "oracle_text": "When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",
+   "mana_cost": "{U}{U}",
+   "cmc": 2,
+   "power": "1",
+   "toughness": "3",
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 464,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "1d779f19-3068-4976-b96b-8f93d156900b",
+   "oracle_id": "9a1412db-45ad-46ea-8f12-a85d203113d8",
+   "name": "Demonic Consultation",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Choose a card name. Exile the top six cards of your library, then reveal cards from the top of your library until you reveal a card with the chosen name. Put that card into your hand and exile all other cards revealed this way.",
+   "mana_cost": "{B}",
+   "cmc": 1,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 933,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
+   "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+   "name": "Rhystic Study",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+   "mana_cost": "{2}{U}",
+   "cmc": 3,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "game_changer": true,
+   "edhrec_rank": 46,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
+   "oracle_id": "153376c9-dffd-458c-8ce3-a4c8269bc4e9",
+   "name": "Smothering Tithe",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+   "mana_cost": "{3}{W}",
+   "cmc": 4,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Treasure"
+   ],
+   "game_changer": true,
+   "edhrec_rank": 68,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
+   "oracle_id": "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
+   "name": "Cyclonic Rift",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+   "mana_cost": "{1}{U}",
+   "cmc": 2,
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Overload"
+   ],
+   "game_changer": true,
+   "edhrec_rank": 58,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "0e8ccfa7-4178-476a-a155-0ca1c98556c9",
+   "oracle_id": "8f933fae-6c0c-42d7-a817-14760d8285cd",
+   "name": "Exquisite Blood",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent loses life, you gain that much life.",
+   "mana_cost": "{4}{B}",
+   "cmc": 5,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 526,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "ad4de9f1-7a39-45af-828e-c59234d9e9b9",
+   "oracle_id": "73089a39-a2f6-4aa2-a058-e6551475153d",
+   "name": "Sanguine Bond",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever you gain life, target opponent loses that much life.",
+   "mana_cost": "{3}{B}{B}",
+   "cmc": 5,
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 508,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a2ff0ee3-9600-4c7d-acec-6ec90595384e",
+   "oracle_id": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+   "name": "Kiki-Jiki, Mirror Breaker",
+   "layout": "normal",
+   "type_line": "Legendary Creature — Goblin Shaman",
+   "oracle_text": "Haste\n{T}: Create a token that's a copy of target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",
+   "mana_cost": "{2}{R}{R}{R}",
+   "cmc": 5,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Haste"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 1321,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "b5ca6c08-bfe0-4021-b6ad-e235c8905661",
+   "oracle_id": "1dae6f39-2cbd-485c-b190-017a26401fd4",
+   "name": "Zealous Conscripts",
+   "layout": "normal",
+   "type_line": "Creature — Human Warrior",
+   "oracle_text": "Haste\nWhen this creature enters, gain control of target permanent until end of turn. Untap that permanent. It gains haste until end of turn.",
+   "mana_cost": "{4}{R}",
+   "cmc": 5,
+   "power": "3",
+   "toughness": "3",
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [
+    "Haste"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 2470,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba",
+   "oracle_id": "8b755881-a72d-4e21-a369-d2924eb4585a",
+   "name": "Cultivate",
+   "layout": "normal",
+   "type_line": "Sorcery",
+   "oracle_text": "Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield tapped and the other into your hand, then shuffle.",
+   "mana_cost": "{2}{G}",
+   "cmc": 3,
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 20,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4645eebf-c9fc-4ee7-b646-61dc1205b4b0",
+   "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+   "name": "Swords to Plowshares",
+   "layout": "normal",
+   "type_line": "Instant",
+   "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+   "mana_cost": "{W}",
+   "cmc": 1,
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 11,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "d072e9ca-aae7-45dc-8025-3ce590bae63f",
+   "oracle_id": "94fac5fe-97d5-4c12-a80c-8efff9d853ae",
+   "name": "Blood Moon",
+   "layout": "normal",
+   "type_line": "Enchantment",
+   "oracle_text": "Nonbasic lands are Mountains.",
+   "mana_cost": "{2}{R}",
+   "cmc": 3,
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 1600,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c6f1e60f-a195-4590-80b0-86767de6c423",
+   "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+   "name": "Avenger of Zendikar",
+   "layout": "normal",
+   "type_line": "Creature — Elemental",
+   "oracle_text": "When this creature enters, create a 0/1 green Plant creature token for each land you control.\nLandfall — Whenever a land you control enters, you may put a +1/+1 counter on each Plant creature you control.",
+   "mana_cost": "{5}{G}{G}",
+   "cmc": 7,
+   "power": "5",
+   "toughness": "5",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [
+    "Landfall"
+   ],
+   "game_changer": false,
+   "edhrec_rank": 304,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "006ff5a3-355b-4a7d-b402-bb3c8d32a585",
+   "oracle_id": "6e2c2423-d854-4478-99e6-64f29851f026",
+   "name": "Elvish Archdruid",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "Other Elf creatures you control get +1/+1.\n{T}: Add {G} for each Elf you control.",
+   "mana_cost": "{1}{G}{G}",
+   "cmc": 3,
+   "power": "2",
+   "toughness": "2",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 897,
+   "legalities": {
+    "commander": "legal"
+   }
+  },
+  {
+   "object": "card",
+   "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd",
+   "oracle_id": "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+   "name": "Llanowar Elves",
+   "layout": "normal",
+   "type_line": "Creature — Elf Druid",
+   "oracle_text": "{T}: Add {G}.",
+   "mana_cost": "{G}",
+   "cmc": 1,
+   "power": "1",
+   "toughness": "1",
+   "color_identity": [
+    "G"
+   ],
+   "keywords": [],
+   "game_changer": false,
+   "edhrec_rank": 54,
+   "legalities": {
+    "commander": "legal"
+   }
+  }
+ ]
+}

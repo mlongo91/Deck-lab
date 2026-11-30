@@ -1,0 +1,13 @@
+{
+  "appId": "io.github.mlongo91.decklab",
+  "appName": "Deck Lab",
+  "webDir": "app",
+  "ios": {
+    "contentInset": "never"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": false
+    }
+  }
+}
