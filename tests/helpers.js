@@ -14,7 +14,8 @@ export function deckOf({ commanders = [], main = [], pad = null, size = 100 }){
 /** Load a reference deck snapshot (tests/fixtures/decks/<id>.json): {deck, cards, spellbook}. */
 export function deckFixture(id){
   const f = JSON.parse(fixture("decks/" + id + ".json"));
-  return { deck: f.deck, cards: indexCards(f.cards.map(normalizeCard)), spellbook: f.spellbook };
+  return { deck: f.deck, cards: indexCards(f.cards.map(normalizeCard)), spellbook: f.spellbook, edhrec: f.edhrec || null };
 }
 export const ROLES_JSON = JSON.parse(readFileSync(new URL("../app/data/roles.json", import.meta.url), "utf8"));
 export const BRACKETS = JSON.parse(readFileSync(new URL("../app/data/brackets.json", import.meta.url), "utf8"));
+export const STYLES = JSON.parse(readFileSync(new URL("../app/data/styles.json", import.meta.url), "utf8"));

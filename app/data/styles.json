@@ -1,0 +1,465 @@
+{
+ "_doc": "Play-style catalog (STY-01) as data. Each signal reads a deck feature (a role count from engine/roles.js, or a derived feature: attach = equipment+aura, spells = instant+sorcery, combos = Spellbook combos in the deck, lowCurve = 1 if average nonland MV <= 3, highCurve = 1 if >= 4). A signal contributes weight x clamp((value - base) / (target - base), 0, 1); 'base' is roughly what an ordinary deck already has, so generic staples don't create a style. 'edhrec' lists EDHREC theme slugs that count as prior evidence for the style. Tribal (kindred) is scored by engine/style.js from creature types. A style may declare 'require': {f, min}; if the deck has less, the style's deck score is multiplied by 0.25 (e.g. Aggro and Go-wide need creatures). Derived feature enchantment-nonaura = enchantment - aura (Auras are counted by Voltron).",
+ "version": "2026-11-30",
+ "blend": {
+  "deck": 0.75,
+  "edhrec": 0.25
+ },
+ "confidence": {
+  "high": {
+   "min": 0.55,
+   "gap": 0.15
+  },
+  "medium": {
+   "min": 0.35
+  }
+ },
+ "styles": [
+  {
+   "id": "voltron",
+   "name": "Voltron",
+   "describe": "Suits up one creature, usually the commander, with Equipment and Auras and wins through commander damage.",
+   "signals": [
+    {
+     "f": "attach",
+     "base": 3,
+     "target": 14,
+     "w": 4
+    },
+    {
+     "f": "protection",
+     "base": 3,
+     "target": 8,
+     "w": 1.5
+    },
+    {
+     "f": "evasion",
+     "base": 1,
+     "target": 5,
+     "w": 1
+    },
+    {
+     "f": "extra-combat",
+     "base": 0,
+     "target": 2,
+     "w": 0.5
+    },
+    {
+     "f": "attack-payoff",
+     "base": 4,
+     "target": 12,
+     "w": 1
+    }
+   ],
+   "edhrec": [
+    "voltron",
+    "equipment",
+    "auras"
+   ]
+  },
+  {
+   "id": "go-wide",
+   "name": "Go-wide / Tokens",
+   "describe": "Floods the board with creatures or tokens, then wins with anthems or a mass pump.",
+   "signals": [
+    {
+     "f": "token-maker",
+     "base": 4,
+     "target": 16,
+     "w": 3
+    },
+    {
+     "f": "anthem",
+     "base": 1,
+     "target": 5,
+     "w": 2
+    },
+    {
+     "f": "creature",
+     "base": 25,
+     "target": 40,
+     "w": 1
+    }
+   ],
+   "edhrec": [
+    "tokens",
+    "go-wide"
+   ],
+   "require": {
+    "f": "creature",
+    "min": 20
+   }
+  },
+  {
+   "id": "aristocrats",
+   "name": "Aristocrats",
+   "describe": "Sacrifices its own creatures for value and drains opponents with death triggers.",
+   "signals": [
+    {
+     "f": "sac-outlet",
+     "base": 2,
+     "target": 8,
+     "w": 3
+    },
+    {
+     "f": "death-payoff",
+     "base": 1,
+     "target": 8,
+     "w": 3
+    },
+    {
+     "f": "token-maker",
+     "base": 4,
+     "target": 12,
+     "w": 1
+    },
+    {
+     "f": "recursion",
+     "base": 3,
+     "target": 8,
+     "w": 1
+    }
+   ],
+   "edhrec": [
+    "aristocrats",
+    "sacrifice"
+   ],
+   "require": {
+    "f": "creature",
+    "min": 15
+   }
+  },
+  {
+   "id": "counters",
+   "name": "+1/+1 Counters",
+   "describe": "Grows creatures with +1/+1 counters and multiplies them.",
+   "signals": [
+    {
+     "f": "plus-counters",
+     "base": 4,
+     "target": 20,
+     "w": 4
+    }
+   ],
+   "edhrec": [
+    "plus-1-plus-1-counters",
+    "counters"
+   ]
+  },
+  {
+   "id": "spellslinger",
+   "name": "Spellslinger",
+   "describe": "Casts lots of instants and sorceries and rewards each one.",
+   "signals": [
+    {
+     "f": "spells",
+     "base": 15,
+     "target": 32,
+     "w": 3
+    },
+    {
+     "f": "spell-payoff",
+     "base": 1,
+     "target": 8,
+     "w": 3
+    }
+   ],
+   "edhrec": [
+    "spellslinger",
+    "storm",
+    "spells-matter"
+   ]
+  },
+  {
+   "id": "reanimator",
+   "name": "Reanimator",
+   "describe": "Fills its graveyard and brings big creatures back for cheap.",
+   "signals": [
+    {
+     "f": "reanimate",
+     "base": 2,
+     "target": 9,
+     "w": 3
+    },
+    {
+     "f": "self-mill",
+     "base": 2,
+     "target": 8,
+     "w": 2
+    },
+    {
+     "f": "discard",
+     "base": 1,
+     "target": 5,
+     "w": 1
+    }
+   ],
+   "edhrec": [
+    "reanimator",
+    "graveyard"
+   ]
+  },
+  {
+   "id": "landfall",
+   "name": "Landfall / Lands",
+   "describe": "Plays extra lands and rewards every land drop.",
+   "signals": [
+    {
+     "f": "landfall",
+     "base": 1,
+     "target": 10,
+     "w": 4
+    },
+    {
+     "f": "ramp",
+     "base": 10,
+     "target": 18,
+     "w": 1
+    }
+   ],
+   "edhrec": [
+    "landfall",
+    "lands"
+   ]
+  },
+  {
+   "id": "artifacts",
+   "name": "Artifacts",
+   "describe": "Built around artifacts and the cards that reward them.",
+   "signals": [
+    {
+     "f": "artifact",
+     "base": 12,
+     "target": 30,
+     "w": 3
+    },
+    {
+     "f": "artifact-payoff",
+     "base": 1,
+     "target": 8,
+     "w": 3
+    }
+   ],
+   "edhrec": [
+    "artifacts"
+   ]
+  },
+  {
+   "id": "enchantress",
+   "name": "Enchantress",
+   "describe": "Plays many enchantments and draws cards off them.",
+   "signals": [
+    {
+     "f": "enchantment-nonaura",
+     "base": 5,
+     "target": 18,
+     "w": 3
+    },
+    {
+     "f": "enchantment-payoff",
+     "base": 0,
+     "target": 6,
+     "w": 3
+    }
+   ],
+   "edhrec": [
+    "enchantress",
+    "enchantments"
+   ]
+  },
+  {
+   "id": "stax",
+   "name": "Stax",
+   "describe": "Taxes and locks the table so opponents can't develop.",
+   "signals": [
+    {
+     "f": "tax",
+     "base": 1,
+     "target": 7,
+     "w": 4
+    },
+    {
+     "f": "mass-land-denial",
+     "base": 0,
+     "target": 2,
+     "w": 1
+    }
+   ],
+   "edhrec": [
+    "stax",
+    "hatebears"
+   ]
+  },
+  {
+   "id": "control",
+   "name": "Control",
+   "describe": "Answers everything with counterspells, removal and wipes, then wins late.",
+   "signals": [
+    {
+     "f": "counterspell",
+     "base": 3,
+     "target": 10,
+     "w": 2
+    },
+    {
+     "f": "board-wipe",
+     "base": 3,
+     "target": 7,
+     "w": 1.5
+    },
+    {
+     "f": "removal",
+     "base": 10,
+     "target": 18,
+     "w": 1
+    },
+    {
+     "f": "draw",
+     "base": 10,
+     "target": 18,
+     "w": 1
+    }
+   ],
+   "edhrec": [
+    "control"
+   ]
+  },
+  {
+   "id": "group-hug",
+   "name": "Group Hug",
+   "describe": "Gives every player resources and steers the table politically.",
+   "signals": [
+    {
+     "f": "group-hug",
+     "base": 1,
+     "target": 7,
+     "w": 4
+    }
+   ],
+   "edhrec": [
+    "group-hug"
+   ]
+  },
+  {
+   "id": "mill",
+   "name": "Mill",
+   "describe": "Empties opponents' libraries.",
+   "signals": [
+    {
+     "f": "mill",
+     "base": 2,
+     "target": 10,
+     "w": 4
+    }
+   ],
+   "edhrec": [
+    "mill"
+   ]
+  },
+  {
+   "id": "lifegain",
+   "name": "Lifegain",
+   "describe": "Gains life repeatedly and turns it into card draw, counters or drain.",
+   "signals": [
+    {
+     "f": "lifegain",
+     "base": 9,
+     "target": 22,
+     "w": 4
+    }
+   ],
+   "edhrec": [
+    "lifegain",
+    "lifedrain"
+   ]
+  },
+  {
+   "id": "big-mana",
+   "name": "Ramp / Big Mana",
+   "describe": "Ramps hard into expensive game-ending threats.",
+   "signals": [
+    {
+     "f": "ramp",
+     "base": 11,
+     "target": 20,
+     "w": 3
+    },
+    {
+     "f": "highCurve",
+     "base": 0,
+     "target": 1,
+     "w": 1.5
+    }
+   ],
+   "edhrec": [
+    "ramp",
+    "big-mana"
+   ]
+  },
+  {
+   "id": "aggro",
+   "name": "Aggro",
+   "describe": "Cheap creatures and attack triggers that pressure early.",
+   "signals": [
+    {
+     "f": "creature",
+     "base": 25,
+     "target": 38,
+     "w": 2
+    },
+    {
+     "f": "attack-payoff",
+     "base": 4,
+     "target": 12,
+     "w": 1.5
+    },
+    {
+     "f": "lowCurve",
+     "base": 0,
+     "target": 1,
+     "w": 1.5
+    },
+    {
+     "f": "extra-combat",
+     "base": 0,
+     "target": 2,
+     "w": 0.5
+    }
+   ],
+   "edhrec": [
+    "aggro",
+    "extra-combats"
+   ],
+   "require": {
+    "f": "creature",
+    "min": 20
+   }
+  },
+  {
+   "id": "combo",
+   "name": "Combo",
+   "describe": "Assembles a combo that wins the game outright, with tutors to find it.",
+   "signals": [
+    {
+     "f": "combos",
+     "base": 1,
+     "target": 6,
+     "w": 3
+    },
+    {
+     "f": "tutor",
+     "base": 3,
+     "target": 9,
+     "w": 2
+    }
+   ],
+   "edhrec": [
+    "combo"
+   ],
+   "require": {
+    "f": "combos",
+    "min": 3
+   }
+  }
+ ]
+}

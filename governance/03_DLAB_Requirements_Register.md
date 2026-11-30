@@ -21,6 +21,10 @@ Not yet: RUL-08 (companion requirement is a warning only), RUL-10 (UI copy), dev
 
 Built and tested: **BRK-01 to BRK-06, DAT-04** (roles.json plus weekly workflow), the Spellbook adapter, and **BRK-07 data** (Spellbook's estimate is carried through; the UI explanation comes in M5). Evidence: `npm test` 42/42, `npm run test:live` 7/7. Reference results: Wyleth → Bracket 3 (1 Game Changer, 1 late arguable two-card combo); Lathril → Bracket 3 (3 Game Changers).
 
+## Status after M3 (30 Nov 2026, cloud)
+
+Built and tested: **STY-01** (17 styles + Kindred in `styles.json`; validation 13/17 top-1, 17/17 top-2 on deck evidence alone; Spellslinger has no validation deck yet), **STY-02, STY-03, STY-04, STY-05**, and the EDHREC adapter. Evidence: `npm test` 47/47, `npm run test:live` 9/9.
+
 ## O1 — Import (iOS)
 
 | ID | P | Requirement | Acceptance test |

@@ -6,6 +6,7 @@ import { parseDeckText } from "../app/engine/parse.js";
 import { archidektToDeck } from "../app/engine/importers.js";
 import { estimateBracket, findMyCombos } from "../app/sources/spellbook.js";
 import { frontName } from "../app/sources/scryfall.js";
+import { fetchCommanderPage } from "../app/sources/edhrec.js";
 
 const fx = p => readFileSync(new URL("./fixtures/" + p, import.meta.url), "utf8");
 const decks = {
@@ -25,6 +26,7 @@ for (const [id, deck] of Object.entries(decks)){
   }
   const estimate = await estimateBracket(deck);
   const combos = await findMyCombos(deck);
-  writeFileSync(new URL("./fixtures/decks/" + id + ".json", import.meta.url), JSON.stringify({ _source: "Scryfall + Commander Spellbook live, " + new Date().toISOString().slice(0, 10), deck, cards, spellbook: { estimate, combos } }, null, 1));
-  console.log(id, "cards", cards.length, "| SB tag", estimate.tag, "| SB combos in deck", estimate.combos.length, "| almost", combos.almost.length, "| included", combos.included.length);
+  const edhrec = await fetchCommanderPage(deck.commanders.map(e => e.name));
+  writeFileSync(new URL("./fixtures/decks/" + id + ".json", import.meta.url), JSON.stringify({ _source: "Scryfall + Commander Spellbook live, " + new Date().toISOString().slice(0, 10), deck, cards, spellbook: { estimate, combos }, edhrec }, null, 1));
+  console.log(id, "cards", cards.length, "| SB tag", estimate.tag, "| SB combos in deck", estimate.combos.length, "| almost", combos.almost.length, "| included", combos.included.length, "| EDHREC decks", edhrec && edhrec.numDecks, "cards", edhrec && edhrec.cards.length);
 }

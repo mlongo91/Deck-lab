@@ -3205,5 +3205,2915 @@
     }
    ]
   }
+ },
+ "edhrec": {
+  "commander": "Lathril, Blade of the Elves",
+  "numDecks": 36408,
+  "themes": [
+   {
+    "slug": "elves",
+    "name": "Elves",
+    "count": 3277
+   },
+   {
+    "slug": "tokens",
+    "name": "Tokens",
+    "count": 1853
+   },
+   {
+    "slug": "aggro",
+    "name": "Aggro",
+    "count": 579
+   },
+   {
+    "slug": "plus-1-plus-1-counters",
+    "name": "+1/+1 Counters",
+    "count": 550
+   },
+   {
+    "slug": "ramp",
+    "name": "Ramp",
+    "count": 541
+   },
+   {
+    "slug": "combo",
+    "name": "Combo",
+    "count": 376
+   },
+   {
+    "slug": "voltron",
+    "name": "Voltron",
+    "count": 200
+   },
+   {
+    "slug": "lifegain",
+    "name": "Lifegain",
+    "count": 149
+   },
+   {
+    "slug": "lifedrain",
+    "name": "Lifedrain",
+    "count": 125
+   },
+   {
+    "slug": "midrange",
+    "name": "Midrange",
+    "count": 117
+   },
+   {
+    "slug": "anthems",
+    "name": "Anthems",
+    "count": 102
+   },
+   {
+    "slug": "tap-untap",
+    "name": "Tap / Untap",
+    "count": 96
+   },
+   {
+    "slug": "aristocrats",
+    "name": "Aristocrats",
+    "count": 94
+   },
+   {
+    "slug": "warriors",
+    "name": "Warriors",
+    "count": 79
+   },
+   {
+    "slug": "big-mana",
+    "name": "Big Mana",
+    "count": 66
+   },
+   {
+    "slug": "equipment",
+    "name": "Equipment",
+    "count": 61
+   },
+   {
+    "slug": "go-wide",
+    "name": "Go Wide",
+    "count": 49
+   },
+   {
+    "slug": "burn",
+    "name": "Burn",
+    "count": 43
+   },
+   {
+    "slug": "good-stuff",
+    "name": "Good Stuff",
+    "count": 36
+   },
+   {
+    "slug": "commander-matters",
+    "name": "Commander Matters",
+    "count": 35
+   },
+   {
+    "slug": "reanimator",
+    "name": "Reanimator",
+    "count": 35
+   },
+   {
+    "slug": "activated-abilities",
+    "name": "Activated Abilities",
+    "count": 34
+   },
+   {
+    "slug": "graveyard",
+    "name": "Graveyard",
+    "count": 30
+   },
+   {
+    "slug": "minus-1-minus-1-counters",
+    "name": "-1/-1 Counters",
+    "count": 29
+   },
+   {
+    "slug": "infect",
+    "name": "Infect",
+    "count": 29
+   },
+   {
+    "slug": "mana-dorks",
+    "name": "Mana Dorks",
+    "count": 29
+   },
+   {
+    "slug": "enchantress",
+    "name": "Enchantress",
+    "count": 26
+   },
+   {
+    "slug": "group-slug",
+    "name": "Group Slug",
+    "count": 22
+   },
+   {
+    "slug": "auras",
+    "name": "Auras",
+    "count": 21
+   },
+   {
+    "slug": "tempo",
+    "name": "Tempo",
+    "count": 20
+   },
+   {
+    "slug": "deathtouch",
+    "name": "Deathtouch",
+    "count": 19
+   },
+   {
+    "slug": "sacrifice",
+    "name": "Sacrifice",
+    "count": 18
+   },
+   {
+    "slug": "unblockable",
+    "name": "Unblockable",
+    "count": 16
+   },
+   {
+    "slug": "artifacts",
+    "name": "Artifacts",
+    "count": 15
+   },
+   {
+    "slug": "legends",
+    "name": "Legends",
+    "count": 15
+   },
+   {
+    "slug": "populate",
+    "name": "Populate",
+    "count": 15
+   },
+   {
+    "slug": "control",
+    "name": "Control",
+    "count": 14
+   },
+   {
+    "slug": "spellslinger",
+    "name": "Spellslinger",
+    "count": 14
+   },
+   {
+    "slug": "birthing-pod",
+    "name": "Birthing Pod",
+    "count": 13
+   },
+   {
+    "slug": "toolbox",
+    "name": "Toolbox",
+    "count": 13
+   },
+   {
+    "slug": "zoo",
+    "name": "Zoo",
+    "count": 12
+   },
+   {
+    "slug": "card-draw",
+    "name": "Card Draw",
+    "count": 11
+   },
+   {
+    "slug": "historic",
+    "name": "Historic",
+    "count": 11
+   },
+   {
+    "slug": "affinity",
+    "name": "Affinity",
+    "count": 10
+   },
+   {
+    "slug": "self-damage",
+    "name": "Self-Damage",
+    "count": 10
+   },
+   {
+    "slug": "landwalk",
+    "name": "Landwalk",
+    "count": 9
+   },
+   {
+    "slug": "x-spells",
+    "name": "X Spells",
+    "count": 9
+   },
+   {
+    "slug": "mill",
+    "name": "Mill",
+    "count": 8
+   },
+   {
+    "slug": "snow",
+    "name": "Snow",
+    "count": 7
+   },
+   {
+    "slug": "ad-nauseam",
+    "name": "Ad Nauseam",
+    "count": 6
+   },
+   {
+    "slug": "chaos",
+    "name": "Chaos",
+    "count": 6
+   },
+   {
+    "slug": "federation",
+    "name": "Federation",
+    "count": 6
+   },
+   {
+    "slug": "lands-matter",
+    "name": "Lands Matter",
+    "count": 6
+   },
+   {
+    "slug": "self-mill",
+    "name": "Self-Mill",
+    "count": 6
+   },
+   {
+    "slug": "stax",
+    "name": "Stax",
+    "count": 6
+   },
+   {
+    "slug": "attack-triggers",
+    "name": "Attack Triggers",
+    "count": 5
+   },
+   {
+    "slug": "monarch",
+    "name": "Monarch",
+    "count": 5
+   },
+   {
+    "slug": "storm",
+    "name": "Storm",
+    "count": 5
+   },
+   {
+    "slug": "unnatural",
+    "name": "Unnatural",
+    "count": 5
+   },
+   {
+    "slug": "dredge",
+    "name": "Dredge",
+    "count": 4
+   },
+   {
+    "slug": "druids",
+    "name": "Druids",
+    "count": 4
+   },
+   {
+    "slug": "etb",
+    "name": "ETB",
+    "count": 4
+   },
+   {
+    "slug": "glass-cannon",
+    "name": "Glass Cannon",
+    "count": 4
+   },
+   {
+    "slug": "pillow-fort",
+    "name": "Pillow Fort",
+    "count": 4
+   },
+   {
+    "slug": "proliferate",
+    "name": "Proliferate",
+    "count": 4
+   },
+   {
+    "slug": "reach",
+    "name": "Reach",
+    "count": 4
+   },
+   {
+    "slug": "triggered-abilities",
+    "name": "Triggered Abilities",
+    "count": 4
+   },
+   {
+    "slug": "amass",
+    "name": "Amass",
+    "count": 3
+   },
+   {
+    "slug": "clones",
+    "name": "Clones",
+    "count": 3
+   },
+   {
+    "slug": "counters-matter",
+    "name": "Counters Matter",
+    "count": 3
+   },
+   {
+    "slug": "devotion",
+    "name": "Devotion",
+    "count": 3
+   },
+   {
+    "slug": "discard",
+    "name": "Discard",
+    "count": 3
+   },
+   {
+    "slug": "dungeon",
+    "name": "Dungeon",
+    "count": 3
+   },
+   {
+    "slug": "extra-combats",
+    "name": "Extra Combats",
+    "count": 3
+   },
+   {
+    "slug": "group-hug",
+    "name": "Group Hug",
+    "count": 3
+   },
+   {
+    "slug": "hatebears",
+    "name": "Hatebears",
+    "count": 3
+   },
+   {
+    "slug": "land-destruction",
+    "name": "Land Destruction",
+    "count": 3
+   },
+   {
+    "slug": "modified-creatures",
+    "name": "Modified Creatures",
+    "count": 3
+   },
+   {
+    "slug": "pingers",
+    "name": "Pingers",
+    "count": 3
+   },
+   {
+    "slug": "planeswalkers",
+    "name": "Planeswalkers",
+    "count": 3
+   },
+   {
+    "slug": "primal-surge",
+    "name": "Primal Surge",
+    "count": 3
+   },
+   {
+    "slug": "stompy",
+    "name": "Stompy",
+    "count": 3
+   },
+   {
+    "slug": "type-hack",
+    "name": "Type Hack",
+    "count": 3
+   },
+   {
+    "slug": "umori-companion",
+    "name": "Umori Companion",
+    "count": 3
+   },
+   {
+    "slug": "archers",
+    "name": "Archers",
+    "count": 2
+   },
+   {
+    "slug": "cascade",
+    "name": "Cascade",
+    "count": 2
+   },
+   {
+    "slug": "energy",
+    "name": "Energy",
+    "count": 2
+   },
+   {
+    "slug": "extra-turns",
+    "name": "Extra Turns",
+    "count": 2
+   },
+   {
+    "slug": "flashback",
+    "name": "Flashback",
+    "count": 2
+   },
+   {
+    "slug": "flying",
+    "name": "Flying",
+    "count": 2
+   },
+   {
+    "slug": "landfall",
+    "name": "Landfall",
+    "count": 2
+   },
+   {
+    "slug": "power",
+    "name": "Power",
+    "count": 2
+   },
+   {
+    "slug": "rock",
+    "name": "Rock",
+    "count": 2
+   },
+   {
+    "slug": "speed",
+    "name": "Speed",
+    "count": 2
+   },
+   {
+    "slug": "squirrels",
+    "name": "Squirrels",
+    "count": 2
+   },
+   {
+    "slug": "weenies",
+    "name": "Weenies",
+    "count": 2
+   },
+   {
+    "slug": "aikido",
+    "name": "Aikido",
+    "count": 1
+   },
+   {
+    "slug": "allies",
+    "name": "Allies",
+    "count": 1
+   },
+   {
+    "slug": "attractions",
+    "name": "Attractions",
+    "count": 1
+   },
+   {
+    "slug": "blight",
+    "name": "Blight",
+    "count": 1
+   },
+   {
+    "slug": "blink",
+    "name": "Blink",
+    "count": 1
+   },
+   {
+    "slug": "blue-moon",
+    "name": "Blue Moon",
+    "count": 1
+   },
+   {
+    "slug": "coin-flip",
+    "name": "Coin Flip",
+    "count": 1
+   },
+   {
+    "slug": "cycling",
+    "name": "Cycling",
+    "count": 1
+   },
+   {
+    "slug": "defenders",
+    "name": "Defenders",
+    "count": 1
+   },
+   {
+    "slug": "delver",
+    "name": "Delver",
+    "count": 1
+   },
+   {
+    "slug": "dinosaurs",
+    "name": "Dinosaurs",
+    "count": 1
+   },
+   {
+    "slug": "discover",
+    "name": "Discover",
+    "count": 1
+   },
+   {
+    "slug": "donate",
+    "name": "Donate",
+    "count": 1
+   },
+   {
+    "slug": "eggs",
+    "name": "Eggs",
+    "count": 1
+   },
+   {
+    "slug": "eldrazi",
+    "name": "Eldrazi",
+    "count": 1
+   },
+   {
+    "slug": "fight",
+    "name": "Fight",
+    "count": 1
+   },
+   {
+    "slug": "flash",
+    "name": "Flash",
+    "count": 1
+   },
+   {
+    "slug": "fling",
+    "name": "Fling",
+    "count": 1
+   },
+   {
+    "slug": "food",
+    "name": "Food",
+    "count": 1
+   },
+   {
+    "slug": "forced-combat",
+    "name": "Forced Combat",
+    "count": 1
+   },
+   {
+    "slug": "foretell",
+    "name": "Foretell",
+    "count": 1
+   },
+   {
+    "slug": "guildgates",
+    "name": "Guildgates",
+    "count": 1
+   },
+   {
+    "slug": "indestructible",
+    "name": "Indestructible",
+    "count": 1
+   },
+   {
+    "slug": "menace",
+    "name": "Menace",
+    "count": 1
+   },
+   {
+    "slug": "modular",
+    "name": "Modular",
+    "count": 1
+   },
+   {
+    "slug": "morph",
+    "name": "Morph",
+    "count": 1
+   },
+   {
+    "slug": "mutate",
+    "name": "Mutate",
+    "count": 1
+   },
+   {
+    "slug": "paradigm",
+    "name": "Paradigm",
+    "count": 1
+   },
+   {
+    "slug": "power-matters",
+    "name": "Power Matters",
+    "count": 1
+   },
+   {
+    "slug": "prison",
+    "name": "Prison",
+    "count": 1
+   },
+   {
+    "slug": "saboteurs",
+    "name": "Saboteurs",
+    "count": 1
+   },
+   {
+    "slug": "shadowborn-apostles",
+    "name": "Shadowborn Apostles",
+    "count": 1
+   },
+   {
+    "slug": "shapeshifters",
+    "name": "Shapeshifters",
+    "count": 1
+   },
+   {
+    "slug": "stoneblade",
+    "name": "Stoneblade",
+    "count": 1
+   },
+   {
+    "slug": "theft",
+    "name": "Theft",
+    "count": 1
+   },
+   {
+    "slug": "topdeck",
+    "name": "Topdeck",
+    "count": 1
+   },
+   {
+    "slug": "treasure",
+    "name": "Treasure",
+    "count": 1
+   },
+   {
+    "slug": "tron",
+    "name": "Tron",
+    "count": 1
+   },
+   {
+    "slug": "vampires",
+    "name": "Vampires",
+    "count": 1
+   },
+   {
+    "slug": "vehicles",
+    "name": "Vehicles",
+    "count": 1
+   },
+   {
+    "slug": "wheels",
+    "name": "Wheels",
+    "count": 1
+   },
+   {
+    "slug": "wizards",
+    "name": "Wizards",
+    "count": 1
+   },
+   {
+    "slug": "wolves",
+    "name": "Wolves",
+    "count": 1
+   }
+  ],
+  "brackets": {
+   "1": 77,
+   "2": 3994,
+   "3": 3972,
+   "4": 1768,
+   "5": 119
+  },
+  "cards": [
+   {
+    "name": "Simulacrum Shaper",
+    "synergy": 0.038815357686576256,
+    "numDecks": 447,
+    "potentialDecks": 5363,
+    "inclusion": 0.08334887190005594,
+    "list": "newcards"
+   },
+   {
+    "name": "Ferocity of the Hunt",
+    "synergy": -0.00327919125898082,
+    "numDecks": 148,
+    "potentialDecks": 5240,
+    "inclusion": 0.028244274809160305,
+    "list": "newcards"
+   },
+   {
+    "name": "Roiling Canopy",
+    "synergy": 0.014240698858483633,
+    "numDecks": 140,
+    "potentialDecks": 5363,
+    "inclusion": 0.02610479209397725,
+    "list": "newcards"
+   },
+   {
+    "name": "Gardenize",
+    "synergy": -0.045931461150672925,
+    "numDecks": 114,
+    "potentialDecks": 5240,
+    "inclusion": 0.021755725190839695,
+    "list": "newcards"
+   },
+   {
+    "name": "Lich's Relic",
+    "synergy": 0.002895216191299215,
+    "numDecks": 101,
+    "potentialDecks": 5240,
+    "inclusion": 0.019274809160305342,
+    "list": "newcards"
+   },
+   {
+    "name": "Elvish Archdruid",
+    "synergy": 0.8089249668302629,
+    "numDecks": 33966,
+    "potentialDecks": 36408,
+    "inclusion": 0.9329268292682927,
+    "list": "topcards"
+   },
+   {
+    "name": "Llanowar Elves",
+    "synergy": 0.5058124180985245,
+    "numDecks": 31675,
+    "potentialDecks": 36408,
+    "inclusion": 0.8700010986596353,
+    "list": "topcards"
+   },
+   {
+    "name": "Priest of Titania",
+    "synergy": 0.6983386440432575,
+    "numDecks": 29748,
+    "potentialDecks": 36408,
+    "inclusion": 0.8170731707317073,
+    "list": "topcards"
+   },
+   {
+    "name": "Elvish Mystic",
+    "synergy": 0.5059240436576244,
+    "numDecks": 29276,
+    "potentialDecks": 36408,
+    "inclusion": 0.8041089870358163,
+    "list": "topcards"
+   },
+   {
+    "name": "Imperious Perfect",
+    "synergy": 0.6898594489070916,
+    "numDecks": 28886,
+    "potentialDecks": 36408,
+    "inclusion": 0.7933970555921775,
+    "list": "topcards"
+   },
+   {
+    "name": "Marwyn, the Nurturer",
+    "synergy": 0.6838869591602014,
+    "numDecks": 28623,
+    "potentialDecks": 36408,
+    "inclusion": 0.7861733684904416,
+    "list": "topcards"
+   },
+   {
+    "name": "Beast Whisperer",
+    "synergy": 0.5911605226754213,
+    "numDecks": 26335,
+    "potentialDecks": 36408,
+    "inclusion": 0.7233300373544276,
+    "list": "topcards"
+   },
+   {
+    "name": "Reclamation Sage",
+    "synergy": 0.5411583211781466,
+    "numDecks": 25673,
+    "potentialDecks": 36408,
+    "inclusion": 0.7051472203911229,
+    "list": "topcards"
+   },
+   {
+    "name": "Elvish Warmaster",
+    "synergy": 0.5910003134503773,
+    "numDecks": 24669,
+    "potentialDecks": 36408,
+    "inclusion": 0.6775708635464733,
+    "list": "topcards"
+   },
+   {
+    "name": "Dwynen, Gilt-Leaf Daen",
+    "synergy": 0.5604724840687254,
+    "numDecks": 23092,
+    "potentialDecks": 36408,
+    "inclusion": 0.6342562074269391,
+    "list": "topcards"
+   },
+   {
+    "name": "High Perfect Morcant",
+    "synergy": 0.37362718173201104,
+    "numDecks": 8718,
+    "potentialDecks": 21289,
+    "inclusion": 0.40950725726901216,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Crown of Skemfar",
+    "synergy": 0.28950158681752086,
+    "numDecks": 11572,
+    "potentialDecks": 36408,
+    "inclusion": 0.3178422324763788,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Serpent's Soul-Jar",
+    "synergy": 0.08127849583992666,
+    "numDecks": 3252,
+    "potentialDecks": 36408,
+    "inclusion": 0.0893210283454186,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Stoneforge Masterwork",
+    "synergy": 0.08694192194506095,
+    "numDecks": 3480,
+    "potentialDecks": 36408,
+    "inclusion": 0.0955833882663151,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Wirewood Pride",
+    "synergy": 0.07952474270994397,
+    "numDecks": 3188,
+    "potentialDecks": 36408,
+    "inclusion": 0.08756317292902659,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Timberwatch Elf",
+    "synergy": 0.43777216055692963,
+    "numDecks": 17564,
+    "potentialDecks": 36408,
+    "inclusion": 0.48242144583608,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Bounty of Skemfar",
+    "synergy": 0.19309138806621978,
+    "numDecks": 7754,
+    "potentialDecks": 36408,
+    "inclusion": 0.21297517029224347,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Sylvan Messenger",
+    "synergy": 0.12926163670970664,
+    "numDecks": 5195,
+    "potentialDecks": 36408,
+    "inclusion": 0.1426884201274445,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Voice of the Woods",
+    "synergy": 0.057871054770214016,
+    "numDecks": 2326,
+    "potentialDecks": 36408,
+    "inclusion": 0.06388705778949681,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Jagged-Scar Archers",
+    "synergy": 0.1873975257407013,
+    "numDecks": 7552,
+    "potentialDecks": 36408,
+    "inclusion": 0.2074269391342562,
+    "list": "highliftcards"
+   },
+   {
+    "name": "Leaf-Crowned Visionary",
+    "synergy": 0.532089306258627,
+    "numDecks": 22366,
+    "potentialDecks": 36408,
+    "inclusion": 0.6143155350472423,
+    "list": "creatures"
+   },
+   {
+    "name": "Shaman of the Pack",
+    "synergy": 0.5265571617692473,
+    "numDecks": 21680,
+    "potentialDecks": 36408,
+    "inclusion": 0.5954735223027906,
+    "list": "creatures"
+   },
+   {
+    "name": "Lys Alana Huntmaster",
+    "synergy": 0.5138396716491017,
+    "numDecks": 21636,
+    "potentialDecks": 36408,
+    "inclusion": 0.5942649967040211,
+    "list": "creatures"
+   },
+   {
+    "name": "Fyndhorn Elves",
+    "synergy": 0.4035057829684078,
+    "numDecks": 21049,
+    "potentialDecks": 36408,
+    "inclusion": 0.5781421665568007,
+    "list": "creatures"
+   },
+   {
+    "name": "Canopy Tactician",
+    "synergy": 0.5078318187804134,
+    "numDecks": 20702,
+    "potentialDecks": 36408,
+    "inclusion": 0.5686112942210503,
+    "list": "creatures"
+   },
+   {
+    "name": "Ezuri, Renegade Leader",
+    "synergy": 0.4915823198924786,
+    "numDecks": 20328,
+    "potentialDecks": 36408,
+    "inclusion": 0.5583388266315096,
+    "list": "creatures"
+   },
+   {
+    "name": "Skemfar Shadowsage",
+    "synergy": 0.4794615468120346,
+    "numDecks": 19552,
+    "potentialDecks": 36408,
+    "inclusion": 0.5370248297077566,
+    "list": "creatures"
+   },
+   {
+    "name": "Poison-Tip Archer",
+    "synergy": 0.32238421530185796,
+    "numDecks": 17916,
+    "potentialDecks": 36408,
+    "inclusion": 0.492089650626236,
+    "list": "creatures"
+   },
+   {
+    "name": "Wirewood Channeler",
+    "synergy": 0.43891958554722094,
+    "numDecks": 17890,
+    "potentialDecks": 36408,
+    "inclusion": 0.4913755218633267,
+    "list": "creatures"
+   },
+   {
+    "name": "Elvish Champion",
+    "synergy": 0.4306363104178817,
+    "numDecks": 17756,
+    "potentialDecks": 36408,
+    "inclusion": 0.487695012085256,
+    "list": "creatures"
+   },
+   {
+    "name": "Wolverine Riders",
+    "synergy": 0.4116306797918144,
+    "numDecks": 17132,
+    "potentialDecks": 36408,
+    "inclusion": 0.470555921775434,
+    "list": "creatures"
+   },
+   {
+    "name": "Immaculate Magistrate",
+    "synergy": 0.40194570061867224,
+    "numDecks": 16429,
+    "potentialDecks": 36408,
+    "inclusion": 0.45124697868600305,
+    "list": "creatures"
+   },
+   {
+    "name": "Circle of Dreams Druid",
+    "synergy": 0.36289012522345543,
+    "numDecks": 15915,
+    "potentialDecks": 36408,
+    "inclusion": 0.4371292023731048,
+    "list": "creatures"
+   },
+   {
+    "name": "Craterhoof Behemoth",
+    "synergy": 0.302254457974855,
+    "numDecks": 15685,
+    "potentialDecks": 36408,
+    "inclusion": 0.43081190947044606,
+    "list": "creatures"
+   },
+   {
+    "name": "Abomination of Llanowar",
+    "synergy": 0.37720876788110286,
+    "numDecks": 15587,
+    "potentialDecks": 36408,
+    "inclusion": 0.4281201933640958,
+    "list": "creatures"
+   },
+   {
+    "name": "Dionus, Elvish Archdruid",
+    "synergy": 0.3622540424932863,
+    "numDecks": 15426,
+    "potentialDecks": 36408,
+    "inclusion": 0.42369808833223466,
+    "list": "creatures"
+   },
+   {
+    "name": "Elves of Deep Shadow",
+    "synergy": 0.23268984762576342,
+    "numDecks": 15145,
+    "potentialDecks": 36408,
+    "inclusion": 0.41598000439463856,
+    "list": "creatures"
+   },
+   {
+    "name": "Ruthless Winnower",
+    "synergy": 0.32451389991671314,
+    "numDecks": 13178,
+    "potentialDecks": 36408,
+    "inclusion": 0.3619534168314656,
+    "list": "creatures"
+   },
+   {
+    "name": "Elvish Harbinger",
+    "synergy": 0.30890226667833315,
+    "numDecks": 13024,
+    "potentialDecks": 36408,
+    "inclusion": 0.35772357723577236,
+    "list": "creatures"
+   },
+   {
+    "name": "Morcant's Loyalist",
+    "synergy": 0.28366861020268164,
+    "numDecks": 7135,
+    "potentialDecks": 20115,
+    "inclusion": 0.3547104151130997,
+    "list": "creatures"
+   },
+   {
+    "name": "Champions of the Perfect",
+    "synergy": 0.28200576454240484,
+    "numDecks": 7089,
+    "potentialDecks": 20248,
+    "inclusion": 0.35010865270644015,
+    "list": "creatures"
+   },
+   {
+    "name": "Realmwalker",
+    "synergy": 0.2722169912549408,
+    "numDecks": 12619,
+    "potentialDecks": 36408,
+    "inclusion": 0.3465996484289167,
+    "list": "creatures"
+   },
+   {
+    "name": "Seedborn Muse",
+    "synergy": 0.2740184226475924,
+    "numDecks": 12177,
+    "potentialDecks": 36408,
+    "inclusion": 0.3344594594594595,
+    "list": "creatures"
+   },
+   {
+    "name": "Wood Elves",
+    "synergy": 0.25805055234697216,
+    "numDecks": 12075,
+    "potentialDecks": 36408,
+    "inclusion": 0.3316578773895847,
+    "list": "creatures"
+   },
+   {
+    "name": "Allosaurus Shepherd",
+    "synergy": 0.25353824535185765,
+    "numDecks": 11236,
+    "potentialDecks": 36408,
+    "inclusion": 0.3086134915403208,
+    "list": "creatures"
+   },
+   {
+    "name": "Llanowar Tribe",
+    "synergy": 0.2723014900395276,
+    "numDecks": 11225,
+    "potentialDecks": 36408,
+    "inclusion": 0.30831136014062843,
+    "list": "creatures"
+   },
+   {
+    "name": "Selfless Safewright",
+    "synergy": 0.24717788414859654,
+    "numDecks": 6185,
+    "potentialDecks": 20248,
+    "inclusion": 0.305462267878309,
+    "list": "creatures"
+   },
+   {
+    "name": "Arbor Elf",
+    "synergy": 0.23181437082741851,
+    "numDecks": 11095,
+    "potentialDecks": 36408,
+    "inclusion": 0.3047407163260822,
+    "list": "creatures"
+   },
+   {
+    "name": "Glissa Sunslayer",
+    "synergy": 0.21191347196684396,
+    "numDecks": 11089,
+    "potentialDecks": 36408,
+    "inclusion": 0.3045759173807954,
+    "list": "creatures"
+   },
+   {
+    "name": "Eladamri, Korvecdal",
+    "synergy": 0.25708378750707517,
+    "numDecks": 10869,
+    "potentialDecks": 36408,
+    "inclusion": 0.2985332893869479,
+    "list": "creatures"
+   },
+   {
+    "name": "Tyvar the Bellicose",
+    "synergy": 0.25073444650592225,
+    "numDecks": 10402,
+    "potentialDecks": 36408,
+    "inclusion": 0.28570643814546254,
+    "list": "creatures"
+   },
+   {
+    "name": "Miara, Thorn of the Glade",
+    "synergy": 0.2534288213576377,
+    "numDecks": 10337,
+    "potentialDecks": 36408,
+    "inclusion": 0.2839211162381894,
+    "list": "creatures"
+   },
+   {
+    "name": "Galadhrim Brigade",
+    "synergy": 0.24636312653587208,
+    "numDecks": 10289,
+    "potentialDecks": 36408,
+    "inclusion": 0.2826027246758954,
+    "list": "creatures"
+   },
+   {
+    "name": "Joraga Warcaller",
+    "synergy": 0.24610373534256882,
+    "numDecks": 10165,
+    "potentialDecks": 36408,
+    "inclusion": 0.2791968798066359,
+    "list": "creatures"
+   },
+   {
+    "name": "Rhys the Exiled",
+    "synergy": 0.24037563112827962,
+    "numDecks": 9690,
+    "potentialDecks": 36408,
+    "inclusion": 0.2661502966381015,
+    "list": "creatures"
+   },
+   {
+    "name": "Harald, King of Skemfar",
+    "synergy": 0.2275145494909155,
+    "numDecks": 9298,
+    "potentialDecks": 36408,
+    "inclusion": 0.2553834322127005,
+    "list": "creatures"
+   },
+   {
+    "name": "Nullmage Shepherd",
+    "synergy": 0.22653192919235698,
+    "numDecks": 9152,
+    "potentialDecks": 36408,
+    "inclusion": 0.25137332454405625,
+    "list": "creatures"
+   },
+   {
+    "name": "Skemfar Avenger",
+    "synergy": 0.21541392564740552,
+    "numDecks": 8977,
+    "potentialDecks": 36408,
+    "inclusion": 0.24656668863985937,
+    "list": "creatures"
+   },
+   {
+    "name": "Wirewood Symbiote",
+    "synergy": 0.21387141170428636,
+    "numDecks": 8762,
+    "potentialDecks": 36408,
+    "inclusion": 0.24066139310041748,
+    "list": "creatures"
+   },
+   {
+    "name": "Heritage Druid",
+    "synergy": 0.21079714454526904,
+    "numDecks": 8632,
+    "potentialDecks": 36408,
+    "inclusion": 0.23709074928587123,
+    "list": "creatures"
+   },
+   {
+    "name": "Wellwisher",
+    "synergy": 0.2068768193493184,
+    "numDecks": 8598,
+    "potentialDecks": 36408,
+    "inclusion": 0.236156888595913,
+    "list": "creatures"
+   },
+   {
+    "name": "Deathrite Shaman",
+    "synergy": 0.09806274513586635,
+    "numDecks": 8364,
+    "potentialDecks": 36408,
+    "inclusion": 0.22972972972972974,
+    "list": "creatures"
+   },
+   {
+    "name": "Copperhorn Scout",
+    "synergy": 0.19622611121768177,
+    "numDecks": 8072,
+    "potentialDecks": 36408,
+    "inclusion": 0.22170951439244121,
+    "list": "creatures"
+   },
+   {
+    "name": "Elvish Visionary",
+    "synergy": 0.17685458121840966,
+    "numDecks": 7621,
+    "potentialDecks": 36408,
+    "inclusion": 0.20932212700505384,
+    "list": "creatures"
+   },
+   {
+    "name": "Formidable Speaker",
+    "synergy": 0.13445331403620858,
+    "numDecks": 4760,
+    "potentialDecks": 23848,
+    "inclusion": 0.19959745051995975,
+    "list": "creatures"
+   },
+   {
+    "name": "Farhaven Elf",
+    "synergy": 0.15164211705826675,
+    "numDecks": 6892,
+    "potentialDecks": 36408,
+    "inclusion": 0.1892990551527137,
+    "list": "creatures"
+   },
+   {
+    "name": "Dwynen's Elite",
+    "synergy": 0.16087190773480303,
+    "numDecks": 6889,
+    "potentialDecks": 36408,
+    "inclusion": 0.18921665568007032,
+    "list": "creatures"
+   },
+   {
+    "name": "Fauna Shaman",
+    "synergy": 0.11766716912779446,
+    "numDecks": 6163,
+    "potentialDecks": 36408,
+    "inclusion": 0.16927598330037355,
+    "list": "creatures"
+   },
+   {
+    "name": "Virulent Emissary",
+    "synergy": 0.06888295439547926,
+    "numDecks": 3387,
+    "potentialDecks": 20248,
+    "inclusion": 0.1672757803239826,
+    "list": "creatures"
+   },
+   {
+    "name": "Nadier's Nightblade",
+    "synergy": 0.054965293183182676,
+    "numDecks": 5927,
+    "potentialDecks": 36408,
+    "inclusion": 0.16279389145242804,
+    "list": "creatures"
+   },
+   {
+    "name": "Elven Ambush",
+    "synergy": 0.5513733674057831,
+    "numDecks": 22800,
+    "potentialDecks": 36408,
+    "inclusion": 0.6262359920896506,
+    "list": "instants"
+   },
+   {
+    "name": "Heroic Intervention",
+    "synergy": 0.18589494469607504,
+    "numDecks": 18594,
+    "potentialDecks": 36408,
+    "inclusion": 0.5107119314436388,
+    "list": "instants"
+   },
+   {
+    "name": "Assassin's Trophy",
+    "synergy": 0.0025492385545948792,
+    "numDecks": 17775,
+    "potentialDecks": 36408,
+    "inclusion": 0.4882168754119974,
+    "list": "instants"
+   },
+   {
+    "name": "Putrefy",
+    "synergy": 0.14479492408607453,
+    "numDecks": 16722,
+    "potentialDecks": 36408,
+    "inclusion": 0.4592946605141727,
+    "list": "instants"
+   },
+   {
+    "name": "Beast Within",
+    "synergy": 0.05050495721493076,
+    "numDecks": 13919,
+    "potentialDecks": 36408,
+    "inclusion": 0.38230608657437926,
+    "list": "instants"
+   },
+   {
+    "name": "Galadhrim Ambush",
+    "synergy": 0.31022357388593236,
+    "numDecks": 13549,
+    "potentialDecks": 36408,
+    "inclusion": 0.372143484948363,
+    "list": "instants"
+   },
+   {
+    "name": "Golgari Charm",
+    "synergy": 0.11573150988270883,
+    "numDecks": 9943,
+    "potentialDecks": 36408,
+    "inclusion": 0.27309931883102617,
+    "list": "instants"
+   },
+   {
+    "name": "Vitalize",
+    "synergy": 0.20231777836782736,
+    "numDecks": 8302,
+    "potentialDecks": 36408,
+    "inclusion": 0.22802680729509997,
+    "list": "instants"
+   },
+   {
+    "name": "Abrupt Decay",
+    "synergy": 0.02104314748608921,
+    "numDecks": 6359,
+    "potentialDecks": 36408,
+    "inclusion": 0.17465941551307404,
+    "list": "instants"
+   },
+   {
+    "name": "Worldly Tutor",
+    "synergy": 0.0755067507483404,
+    "numDecks": 6315,
+    "potentialDecks": 36408,
+    "inclusion": 0.17345088991430455,
+    "list": "instants"
+   },
+   {
+    "name": "Dark Ritual",
+    "synergy": -0.04367224663882632,
+    "numDecks": 5323,
+    "potentialDecks": 36408,
+    "inclusion": 0.14620413096022852,
+    "list": "instants"
+   },
+   {
+    "name": "Revitalizing Repast",
+    "synergy": -0.05730686024882997,
+    "numDecks": 5184,
+    "potentialDecks": 36408,
+    "inclusion": 0.14238628872775214,
+    "list": "instants"
+   },
+   {
+    "name": "Deadly Rollick",
+    "synergy": 0.018078543474854367,
+    "numDecks": 5089,
+    "potentialDecks": 36408,
+    "inclusion": 0.13977697209404527,
+    "list": "instants"
+   },
+   {
+    "name": "Kindred Summons",
+    "synergy": 0.11099025552026556,
+    "numDecks": 4901,
+    "potentialDecks": 36408,
+    "inclusion": 0.13461327180839375,
+    "list": "instants"
+   },
+   {
+    "name": "Chord of Calling",
+    "synergy": 0.06652377584403424,
+    "numDecks": 4735,
+    "potentialDecks": 36408,
+    "inclusion": 0.130053834322127,
+    "list": "instants"
+   },
+   {
+    "name": "Return of the Wildspeaker",
+    "synergy": 0.00939073088331728,
+    "numDecks": 4522,
+    "potentialDecks": 36408,
+    "inclusion": 0.12420347176444738,
+    "list": "instants"
+   },
+   {
+    "name": "Vampiric Tutor",
+    "synergy": 0.012673307386790955,
+    "numDecks": 4308,
+    "potentialDecks": 36408,
+    "inclusion": 0.11832564271588662,
+    "list": "instants"
+   },
+   {
+    "name": "Second Harvest",
+    "synergy": -0.027431974008010673,
+    "numDecks": 4030,
+    "potentialDecks": 36408,
+    "inclusion": 0.11068995825093386,
+    "list": "instants"
+   },
+   {
+    "name": "Snakeskin Veil",
+    "synergy": 0.014868532584744215,
+    "numDecks": 3802,
+    "potentialDecks": 36408,
+    "inclusion": 0.10442759833003736,
+    "list": "instants"
+   },
+   {
+    "name": "Tyvar's Stand",
+    "synergy": 0.04257376311525067,
+    "numDecks": 3539,
+    "potentialDecks": 36408,
+    "inclusion": 0.09720391122830148,
+    "list": "instants"
+   },
+   {
+    "name": "Tear Asunder",
+    "synergy": -0.05556158312673408,
+    "numDecks": 3454,
+    "potentialDecks": 36408,
+    "inclusion": 0.09486925950340584,
+    "list": "instants"
+   },
+   {
+    "name": "Windswift Slice",
+    "synergy": 0.07131552845302654,
+    "numDecks": 3282,
+    "potentialDecks": 36408,
+    "inclusion": 0.09014502307185233,
+    "list": "instants"
+   },
+   {
+    "name": "Village Rites",
+    "synergy": -0.07631935213145101,
+    "numDecks": 3116,
+    "potentialDecks": 36408,
+    "inclusion": 0.08558558558558559,
+    "list": "instants"
+   },
+   {
+    "name": "Archdruid's Charm",
+    "synergy": 0.043831213617450224,
+    "numDecks": 2989,
+    "potentialDecks": 36408,
+    "inclusion": 0.0820973412436827,
+    "list": "instants"
+   },
+   {
+    "name": "Wrap in Vigor",
+    "synergy": 0.05892161394802042,
+    "numDecks": 2938,
+    "potentialDecks": 36408,
+    "inclusion": 0.08069655020874533,
+    "list": "instants"
+   },
+   {
+    "name": "Nature's Claim",
+    "synergy": -0.0031067509733306575,
+    "numDecks": 2859,
+    "potentialDecks": 36408,
+    "inclusion": 0.07852669742913646,
+    "list": "instants"
+   },
+   {
+    "name": "Fog",
+    "synergy": 0.02736939149251051,
+    "numDecks": 2780,
+    "potentialDecks": 36408,
+    "inclusion": 0.07635684464952758,
+    "list": "instants"
+   },
+   {
+    "name": "Veil of Summer",
+    "synergy": 0.009208592375176516,
+    "numDecks": 2757,
+    "potentialDecks": 36408,
+    "inclusion": 0.0757251153592617,
+    "list": "instants"
+   },
+   {
+    "name": "Crop Rotation",
+    "synergy": -0.012824959139625114,
+    "numDecks": 2570,
+    "potentialDecks": 36408,
+    "inclusion": 0.07058888156449132,
+    "list": "instants"
+   },
+   {
+    "name": "Infernal Grasp",
+    "synergy": -0.014925615075346024,
+    "numDecks": 2498,
+    "potentialDecks": 36408,
+    "inclusion": 0.06861129422105032,
+    "list": "instants"
+   },
+   {
+    "name": "Poison the Cup",
+    "synergy": 0.060553835998061085,
+    "numDecks": 2441,
+    "potentialDecks": 36408,
+    "inclusion": 0.06704570424082619,
+    "list": "instants"
+   },
+   {
+    "name": "Legolas's Quick Reflexes",
+    "synergy": 0.039920014284826506,
+    "numDecks": 2296,
+    "potentialDecks": 36408,
+    "inclusion": 0.06306306306306306,
+    "list": "instants"
+   },
+   {
+    "name": "Murder",
+    "synergy": 0.0287984562249824,
+    "numDecks": 2288,
+    "potentialDecks": 36408,
+    "inclusion": 0.06284333113601406,
+    "list": "instants"
+   },
+   {
+    "name": "Tamiyo's Safekeeping",
+    "synergy": -0.01598373116770145,
+    "numDecks": 2222,
+    "potentialDecks": 36408,
+    "inclusion": 0.06103054273785981,
+    "list": "instants"
+   },
+   {
+    "name": "Fell the Profane",
+    "synergy": -0.035236020890838105,
+    "numDecks": 2214,
+    "potentialDecks": 36408,
+    "inclusion": 0.060810810810810814,
+    "list": "instants"
+   },
+   {
+    "name": "Return to Nature",
+    "synergy": 0.01048843424233848,
+    "numDecks": 2020,
+    "potentialDecks": 36408,
+    "inclusion": 0.05548231157987255,
+    "list": "instants"
+   },
+   {
+    "name": "Dina's Guidance",
+    "synergy": -0.041734926954536136,
+    "numDecks": 808,
+    "potentialDecks": 14887,
+    "inclusion": 0.05427554241956069,
+    "list": "instants"
+   },
+   {
+    "name": "Krosan Grip",
+    "synergy": 0.004899747935322565,
+    "numDecks": 1875,
+    "potentialDecks": 36408,
+    "inclusion": 0.051499670402109426,
+    "list": "instants"
+   },
+   {
+    "name": "Elvish Promenade",
+    "synergy": 0.49970078187942923,
+    "numDecks": 20740,
+    "potentialDecks": 36408,
+    "inclusion": 0.5696550208745331,
+    "list": "sorceries"
+   },
+   {
+    "name": "Pact of the Serpent",
+    "synergy": 0.29831111302316776,
+    "numDecks": 12516,
+    "potentialDecks": 36408,
+    "inclusion": 0.34377059986816083,
+    "list": "sorceries"
+   },
+   {
+    "name": "Shamanic Revelation",
+    "synergy": 0.1665714051267014,
+    "numDecks": 10670,
+    "potentialDecks": 36408,
+    "inclusion": 0.29306745770160403,
+    "list": "sorceries"
+   },
+   {
+    "name": "Cultivate",
+    "synergy": -0.11763882309264528,
+    "numDecks": 9762,
+    "potentialDecks": 36408,
+    "inclusion": 0.2681278839815425,
+    "list": "sorceries"
+   },
+   {
+    "name": "Casualties of War",
+    "synergy": 0.15244244284957625,
+    "numDecks": 9116,
+    "potentialDecks": 36408,
+    "inclusion": 0.25038453087233575,
+    "list": "sorceries"
+   },
+   {
+    "name": "Kindred Dominance",
+    "synergy": 0.19005899424530748,
+    "numDecks": 9104,
+    "potentialDecks": 36408,
+    "inclusion": 0.25005493298176223,
+    "list": "sorceries"
+   },
+   {
+    "name": "Harvest Season",
+    "synergy": 0.21099141836432264,
+    "numDecks": 8772,
+    "potentialDecks": 36408,
+    "inclusion": 0.24093605800922874,
+    "list": "sorceries"
+   },
+   {
+    "name": "Finale of Devastation",
+    "synergy": 0.14676049358271995,
+    "numDecks": 8412,
+    "potentialDecks": 36408,
+    "inclusion": 0.23104812129202373,
+    "list": "sorceries"
+   },
+   {
+    "name": "Rampant Growth",
+    "synergy": -0.1263111172376789,
+    "numDecks": 6497,
+    "potentialDecks": 36408,
+    "inclusion": 0.1784497912546693,
+    "list": "sorceries"
+   },
+   {
+    "name": "Trystan's Command",
+    "synergy": 0.12751856816668455,
+    "numDecks": 3460,
+    "potentialDecks": 20115,
+    "inclusion": 0.17201093711160825,
+    "list": "sorceries"
+   },
+   {
+    "name": "Demonic Tutor",
+    "synergy": 0.019568064537797164,
+    "numDecks": 6223,
+    "potentialDecks": 36408,
+    "inclusion": 0.17092397275324103,
+    "list": "sorceries"
+   },
+   {
+    "name": "Return Upon the Tide",
+    "synergy": 0.13478014200944627,
+    "numDecks": 5516,
+    "potentialDecks": 36408,
+    "inclusion": 0.15150516370028566,
+    "list": "sorceries"
+   },
+   {
+    "name": "Green Sun's Zenith",
+    "synergy": 0.0832771342743013,
+    "numDecks": 5387,
+    "potentialDecks": 36408,
+    "inclusion": 0.14796198637662053,
+    "list": "sorceries"
+   },
+   {
+    "name": "Nature's Lore",
+    "synergy": -0.11457086739050767,
+    "numDecks": 5107,
+    "potentialDecks": 36408,
+    "inclusion": 0.14027136892990552,
+    "list": "sorceries"
+   },
+   {
+    "name": "Eyeblight Massacre",
+    "synergy": 0.12176159017363461,
+    "numDecks": 5012,
+    "potentialDecks": 36408,
+    "inclusion": 0.13766205229619863,
+    "list": "sorceries"
+   },
+   {
+    "name": "Triumph of the Hordes",
+    "synergy": 0.07938197614575618,
+    "numDecks": 4975,
+    "potentialDecks": 36408,
+    "inclusion": 0.136645792133597,
+    "list": "sorceries"
+   },
+   {
+    "name": "Natural Order",
+    "synergy": 0.08462819556533888,
+    "numDecks": 4506,
+    "potentialDecks": 36408,
+    "inclusion": 0.12376400791034937,
+    "list": "sorceries"
+   },
+   {
+    "name": "Genesis Wave",
+    "synergy": 0.08981869474005391,
+    "numDecks": 4469,
+    "potentialDecks": 36408,
+    "inclusion": 0.12274774774774774,
+    "list": "sorceries"
+   },
+   {
+    "name": "Harmonize",
+    "synergy": 0.03897159345274602,
+    "numDecks": 3994,
+    "potentialDecks": 36408,
+    "inclusion": 0.10970116457921336,
+    "list": "sorceries"
+   },
+   {
+    "name": "Overwhelming Stampede",
+    "synergy": 0.051431133047409386,
+    "numDecks": 3990,
+    "potentialDecks": 36408,
+    "inclusion": 0.10959129861568886,
+    "list": "sorceries"
+   },
+   {
+    "name": "Toxic Deluge",
+    "synergy": -0.1240530659763219,
+    "numDecks": 3700,
+    "potentialDecks": 36408,
+    "inclusion": 0.1016260162601626,
+    "list": "sorceries"
+   },
+   {
+    "name": "Crippling Fear",
+    "synergy": 0.07834898131825124,
+    "numDecks": 3648,
+    "potentialDecks": 36408,
+    "inclusion": 0.1001977587343441,
+    "list": "sorceries"
+   },
+   {
+    "name": "Overrun",
+    "synergy": 0.06906258307797582,
+    "numDecks": 3629,
+    "potentialDecks": 36408,
+    "inclusion": 0.09967589540760273,
+    "list": "sorceries"
+   },
+   {
+    "name": "Three Visits",
+    "synergy": -0.08231614731686923,
+    "numDecks": 3621,
+    "potentialDecks": 36408,
+    "inclusion": 0.09945616348055372,
+    "list": "sorceries"
+   },
+   {
+    "name": "Exsanguinate",
+    "synergy": 0.00033636551385969604,
+    "numDecks": 3618,
+    "potentialDecks": 36408,
+    "inclusion": 0.09937376400791036,
+    "list": "sorceries"
+   },
+   {
+    "name": "Kodama's Reach",
+    "synergy": -0.10243684942802872,
+    "numDecks": 3589,
+    "potentialDecks": 36408,
+    "inclusion": 0.09857723577235772,
+    "list": "sorceries"
+   },
+   {
+    "name": "Bloodline Bidding",
+    "synergy": 0.05745699444619681,
+    "numDecks": 1986,
+    "potentialDecks": 20201,
+    "inclusion": 0.09831196475422009,
+    "list": "sorceries"
+   },
+   {
+    "name": "Patriarch's Bidding",
+    "synergy": 0.06311934274135257,
+    "numDecks": 3098,
+    "potentialDecks": 36408,
+    "inclusion": 0.08509118874972534,
+    "list": "sorceries"
+   },
+   {
+    "name": "Diabolic Intent",
+    "synergy": -0.014262747653215335,
+    "numDecks": 3046,
+    "potentialDecks": 36408,
+    "inclusion": 0.08366293122390683,
+    "list": "sorceries"
+   },
+   {
+    "name": "Farseek",
+    "synergy": -0.10407153653440096,
+    "numDecks": 2975,
+    "potentialDecks": 36408,
+    "inclusion": 0.08171281037134695,
+    "list": "sorceries"
+   },
+   {
+    "name": "Bala Ged Recovery",
+    "synergy": -0.04064667131414883,
+    "numDecks": 2396,
+    "potentialDecks": 36408,
+    "inclusion": 0.06580971215117556,
+    "list": "sorceries"
+   },
+   {
+    "name": "In Garruk's Wake",
+    "synergy": 0.007958039636364295,
+    "numDecks": 2287,
+    "potentialDecks": 36408,
+    "inclusion": 0.06281586464513293,
+    "list": "sorceries"
+   },
+   {
+    "name": "Diabolic Tutor",
+    "synergy": 0.015029271665914348,
+    "numDecks": 2237,
+    "potentialDecks": 36408,
+    "inclusion": 0.061442540101076686,
+    "list": "sorceries"
+   },
+   {
+    "name": "Torment of Hailfire",
+    "synergy": 0.0004379809329973297,
+    "numDecks": 2230,
+    "potentialDecks": 36408,
+    "inclusion": 0.06125027466490881,
+    "list": "sorceries"
+   },
+   {
+    "name": "Preposterous Proportions",
+    "synergy": 0.023339747935538904,
+    "numDecks": 2190,
+    "potentialDecks": 36408,
+    "inclusion": 0.06015161502966381,
+    "list": "sorceries"
+   },
+   {
+    "name": "Feed the Swarm",
+    "synergy": -0.02093856859093389,
+    "numDecks": 2031,
+    "potentialDecks": 36408,
+    "inclusion": 0.05578444297956493,
+    "list": "sorceries"
+   },
+   {
+    "name": "Roots of Wisdom",
+    "synergy": 0.04738496304969629,
+    "numDecks": 1990,
+    "potentialDecks": 36408,
+    "inclusion": 0.054658316853438804,
+    "list": "sorceries"
+   },
+   {
+    "name": "Blasphemous Edict",
+    "synergy": -0.00222438874955605,
+    "numDecks": 1946,
+    "potentialDecks": 36408,
+    "inclusion": 0.0534497912546693,
+    "list": "sorceries"
+   },
+   {
+    "name": "Haunting Voyage",
+    "synergy": 0.04184123642934011,
+    "numDecks": 1832,
+    "potentialDecks": 36408,
+    "inclusion": 0.05031861129422105,
+    "list": "sorceries"
+   },
+   {
+    "name": "Ambition's Cost",
+    "synergy": 0.037285835652392754,
+    "numDecks": 1822,
+    "potentialDecks": 36408,
+    "inclusion": 0.0500439463854098,
+    "list": "sorceries"
+   },
+   {
+    "name": "Swiftfoot Boots",
+    "synergy": 0.13353500005660587,
+    "numDecks": 13256,
+    "potentialDecks": 36408,
+    "inclusion": 0.36409580312019335,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Skullclamp",
+    "synergy": 0.031638239315925965,
+    "numDecks": 12606,
+    "potentialDecks": 36408,
+    "inclusion": 0.3462425840474621,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Lightning Greaves",
+    "synergy": 0.1375842646845165,
+    "numDecks": 12586,
+    "potentialDecks": 36408,
+    "inclusion": 0.3456932542298396,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Staff of Domination",
+    "synergy": 0.24771159770087045,
+    "numDecks": 10221,
+    "potentialDecks": 36408,
+    "inclusion": 0.2807350032959789,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Banner of Kinship",
+    "synergy": 0.14118399396660486,
+    "numDecks": 6770,
+    "potentialDecks": 36408,
+    "inclusion": 0.18594814326521644,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Coat of Arms",
+    "synergy": 0.1337305046291875,
+    "numDecks": 6402,
+    "potentialDecks": 36408,
+    "inclusion": 0.17584047462096242,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Vanquisher's Banner",
+    "synergy": 0.13543485911196929,
+    "numDecks": 6279,
+    "potentialDecks": 36408,
+    "inclusion": 0.17246209624258405,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Chronicle of Victory",
+    "synergy": 0.10570433681970287,
+    "numDecks": 3099,
+    "potentialDecks": 20248,
+    "inclusion": 0.15305215329909128,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Throne of the God-Pharaoh",
+    "synergy": 0.13263306290247354,
+    "numDecks": 5404,
+    "potentialDecks": 36408,
+    "inclusion": 0.14842891672159964,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Emerald Medallion",
+    "synergy": 0.08213744585950385,
+    "numDecks": 4454,
+    "potentialDecks": 36408,
+    "inclusion": 0.12233575038453087,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Umbral Mantle",
+    "synergy": 0.10707687101703431,
+    "numDecks": 4433,
+    "potentialDecks": 36408,
+    "inclusion": 0.12175895407602724,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Whispersilk Cloak",
+    "synergy": 0.06701933363100465,
+    "numDecks": 4212,
+    "potentialDecks": 36408,
+    "inclusion": 0.11568885959129861,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Herald's Horn",
+    "synergy": 0.0703870682392399,
+    "numDecks": 4007,
+    "potentialDecks": 36408,
+    "inclusion": 0.11005822896066798,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Bolas's Citadel",
+    "synergy": 0.03405073239867538,
+    "numDecks": 3175,
+    "potentialDecks": 36408,
+    "inclusion": 0.08720610854757196,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Eldrazi Monument",
+    "synergy": 0.05781704054376328,
+    "numDecks": 3016,
+    "potentialDecks": 36408,
+    "inclusion": 0.08283893649747308,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "The Great Henge",
+    "synergy": 0.017553050929422,
+    "numDecks": 2975,
+    "potentialDecks": 36408,
+    "inclusion": 0.08171281037134695,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Cauldron of Essence",
+    "synergy": -0.18753447929037143,
+    "numDecks": 1031,
+    "potentialDecks": 14887,
+    "inclusion": 0.06925505474575133,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Door of Destinies",
+    "synergy": 0.0487449081772753,
+    "numDecks": 2402,
+    "potentialDecks": 36408,
+    "inclusion": 0.06597451109646231,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Thousand-Year Elixir",
+    "synergy": 0.04782729116911148,
+    "numDecks": 2355,
+    "potentialDecks": 36408,
+    "inclusion": 0.06468358602504944,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Lifecrafter's Bestiary",
+    "synergy": 0.05007581482295914,
+    "numDecks": 2330,
+    "potentialDecks": 36408,
+    "inclusion": 0.06399692375302131,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Orcrist, Goblin-cleaver",
+    "synergy": 0.043616087748437005,
+    "numDecks": 610,
+    "potentialDecks": 10044,
+    "inclusion": 0.060732775786539225,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Brotherhood Regalia",
+    "synergy": 0.034765365834756104,
+    "numDecks": 2063,
+    "potentialDecks": 36408,
+    "inclusion": 0.05666337068776093,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Dawn-Blessed Pennant",
+    "synergy": 0.038836008029707395,
+    "numDecks": 1089,
+    "potentialDecks": 20248,
+    "inclusion": 0.053783089687870406,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "My Precious",
+    "synergy": 0.03479009273699581,
+    "numDecks": 746,
+    "potentialDecks": 13934,
+    "inclusion": 0.05353810822448687,
+    "list": "utilityartifacts"
+   },
+   {
+    "name": "Elderfang Venom",
+    "synergy": 0.43092705067142145,
+    "numDecks": 17653,
+    "potentialDecks": 36408,
+    "inclusion": 0.4848659635245001,
+    "list": "enchantments"
+   },
+   {
+    "name": "Prowess of the Fair",
+    "synergy": 0.3125705409207119,
+    "numDecks": 13176,
+    "potentialDecks": 36408,
+    "inclusion": 0.36189848384970336,
+    "list": "enchantments"
+   },
+   {
+    "name": "Moldervine Reclamation",
+    "synergy": 0.034429613500489925,
+    "numDecks": 9873,
+    "potentialDecks": 36408,
+    "inclusion": 0.2711766644693474,
+    "list": "enchantments"
+   },
+   {
+    "name": "Growing Rites of Itlimoc",
+    "synergy": 0.18496136152565712,
+    "numDecks": 9830,
+    "potentialDecks": 36408,
+    "inclusion": 0.269995605361459,
+    "list": "enchantments"
+   },
+   {
+    "name": "Elven Chorus",
+    "synergy": 0.2165904917105549,
+    "numDecks": 9324,
+    "potentialDecks": 36408,
+    "inclusion": 0.25609756097560976,
+    "list": "enchantments"
+   },
+   {
+    "name": "Doubling Season",
+    "synergy": 0.07697553542277599,
+    "numDecks": 9204,
+    "potentialDecks": 36408,
+    "inclusion": 0.25280158206987474,
+    "list": "enchantments"
+   },
+   {
+    "name": "Guardian Project",
+    "synergy": 0.18082755180356527,
+    "numDecks": 9064,
+    "potentialDecks": 36408,
+    "inclusion": 0.24895627334651724,
+    "list": "enchantments"
+   },
+   {
+    "name": "Quest for Renewal",
+    "synergy": 0.19866357970696047,
+    "numDecks": 8165,
+    "potentialDecks": 36408,
+    "inclusion": 0.22426389804438585,
+    "list": "enchantments"
+   },
+   {
+    "name": "Elvish Guidance",
+    "synergy": 0.1864307326756135,
+    "numDecks": 7633,
+    "potentialDecks": 36408,
+    "inclusion": 0.20965172489562733,
+    "list": "enchantments"
+   },
+   {
+    "name": "Parallel Lives",
+    "synergy": 0.04778123695349709,
+    "numDecks": 6348,
+    "potentialDecks": 36408,
+    "inclusion": 0.17435728411338167,
+    "list": "enchantments"
+   },
+   {
+    "name": "Pride of the Perfect",
+    "synergy": 0.1367002032028497,
+    "numDecks": 5593,
+    "potentialDecks": 36408,
+    "inclusion": 0.15362008349813228,
+    "list": "enchantments"
+   },
+   {
+    "name": "Sylvan Library",
+    "synergy": 0.06147707083326677,
+    "numDecks": 5545,
+    "potentialDecks": 36408,
+    "inclusion": 0.15230169193583828,
+    "list": "enchantments"
+   },
+   {
+    "name": "Binding the Old Gods",
+    "synergy": 0.07023341824430712,
+    "numDecks": 5348,
+    "potentialDecks": 36408,
+    "inclusion": 0.14689079323225665,
+    "list": "enchantments"
+   },
+   {
+    "name": "Alpha Authority",
+    "synergy": 0.12447969446717073,
+    "numDecks": 5299,
+    "potentialDecks": 36408,
+    "inclusion": 0.1455449351790815,
+    "list": "enchantments"
+   },
+   {
+    "name": "Beastmaster Ascension",
+    "synergy": 0.034696463580733486,
+    "numDecks": 5265,
+    "potentialDecks": 36408,
+    "inclusion": 0.14461107448912328,
+    "list": "enchantments"
+   },
+   {
+    "name": "Phyrexian Arena",
+    "synergy": -0.008790633919274385,
+    "numDecks": 4284,
+    "potentialDecks": 36408,
+    "inclusion": 0.11766644693473961,
+    "list": "enchantments"
+   },
+   {
+    "name": "Alpha Status",
+    "synergy": 0.0980888640851546,
+    "numDecks": 3970,
+    "potentialDecks": 36408,
+    "inclusion": 0.10904196879806635,
+    "list": "enchantments"
+   },
+   {
+    "name": "Harald Unites the Elves",
+    "synergy": 0.08520366512086322,
+    "numDecks": 3617,
+    "potentialDecks": 36408,
+    "inclusion": 0.09934629751702923,
+    "list": "enchantments"
+   },
+   {
+    "name": "Cultist of the Absolute",
+    "synergy": 0.07603551420465277,
+    "numDecks": 3244,
+    "potentialDecks": 36408,
+    "inclusion": 0.08910129641836959,
+    "list": "enchantments"
+   },
+   {
+    "name": "Concordant Crossroads",
+    "synergy": 0.05173755754932174,
+    "numDecks": 2640,
+    "potentialDecks": 36408,
+    "inclusion": 0.07251153592617007,
+    "list": "enchantments"
+   },
+   {
+    "name": "Tribute to the World Tree",
+    "synergy": 0.037686165363995355,
+    "numDecks": 2631,
+    "potentialDecks": 36408,
+    "inclusion": 0.07226433750823995,
+    "list": "enchantments"
+   },
+   {
+    "name": "Sylvan Anthem",
+    "synergy": 0.047269594188050434,
+    "numDecks": 2409,
+    "potentialDecks": 36408,
+    "inclusion": 0.06616677653263019,
+    "list": "enchantments"
+   },
+   {
+    "name": "Cryptolith Rite",
+    "synergy": -0.006589004645252541,
+    "numDecks": 2087,
+    "potentialDecks": 36408,
+    "inclusion": 0.05732256646890793,
+    "list": "enchantments"
+   },
+   {
+    "name": "Unnatural Growth",
+    "synergy": 0.023544905016324363,
+    "numDecks": 2057,
+    "potentialDecks": 36408,
+    "inclusion": 0.056498571742474184,
+    "list": "enchantments"
+   },
+   {
+    "name": "Leyline of Abundance",
+    "synergy": 0.04539193652690435,
+    "numDecks": 2019,
+    "potentialDecks": 36408,
+    "inclusion": 0.05545484508899143,
+    "list": "enchantments"
+   },
+   {
+    "name": "Asceticism",
+    "synergy": 0.034946642375993126,
+    "numDecks": 2000,
+    "potentialDecks": 36408,
+    "inclusion": 0.054932981762250054,
+    "list": "enchantments"
+   },
+   {
+    "name": "Morcant's Eyes",
+    "synergy": 0.0318784492722108,
+    "numDecks": 1107,
+    "potentialDecks": 20201,
+    "inclusion": 0.05479926736300183,
+    "list": "enchantments"
+   },
+   {
+    "name": "Vraska Joins Up",
+    "synergy": 0.003203640785678384,
+    "numDecks": 1865,
+    "potentialDecks": 36408,
+    "inclusion": 0.05122500549329818,
+    "list": "enchantments"
+   },
+   {
+    "name": "Tyvar Kell",
+    "synergy": 0.42203389001427516,
+    "numDecks": 17861,
+    "potentialDecks": 36408,
+    "inclusion": 0.49057899362777413,
+    "list": "planeswalkers"
+   },
+   {
+    "name": "Freyalise, Llanowar's Fury",
+    "synergy": 0.20396085832763214,
+    "numDecks": 8906,
+    "potentialDecks": 36408,
+    "inclusion": 0.24461656778729948,
+    "list": "planeswalkers"
+   },
+   {
+    "name": "Tyvar, Jubilant Brawler",
+    "synergy": 0.16111981955710583,
+    "numDecks": 7797,
+    "potentialDecks": 36408,
+    "inclusion": 0.21415622940013185,
+    "list": "planeswalkers"
+   },
+   {
+    "name": "Wirewood Lodge",
+    "synergy": 0.36965772518583506,
+    "numDecks": 15389,
+    "potentialDecks": 36408,
+    "inclusion": 0.42268182816963307,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Rogue's Passage",
+    "synergy": 0.19381514094312896,
+    "numDecks": 15069,
+    "potentialDecks": 36408,
+    "inclusion": 0.41389255108767303,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Yavimaya, Cradle of Growth",
+    "synergy": 0.09352695545808398,
+    "numDecks": 13217,
+    "potentialDecks": 36408,
+    "inclusion": 0.36302460997582947,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Three Tree City",
+    "synergy": 0.15609655886302826,
+    "numDecks": 9606,
+    "potentialDecks": 36408,
+    "inclusion": 0.263843111404087,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Bojuka Bog",
+    "synergy": -0.17765942422333414,
+    "numDecks": 9002,
+    "potentialDecks": 36408,
+    "inclusion": 0.2472533509118875,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Boseiju, Who Endures",
+    "synergy": -0.008689730890430708,
+    "numDecks": 6311,
+    "potentialDecks": 36408,
+    "inclusion": 0.17334102395078005,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Reliquary Tower",
+    "synergy": -0.05622304909208714,
+    "numDecks": 6078,
+    "potentialDecks": 36408,
+    "inclusion": 0.1669413315754779,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Urborg, Tomb of Yawgmoth",
+    "synergy": -0.06318489735253943,
+    "numDecks": 5809,
+    "potentialDecks": 36408,
+    "inclusion": 0.15955284552845528,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Oran-Rief, the Vastwood",
+    "synergy": 0.06317257038075036,
+    "numDecks": 5718,
+    "potentialDecks": 36408,
+    "inclusion": 0.1570533948582729,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Gaea's Cradle",
+    "synergy": 0.0444582303149363,
+    "numDecks": 3807,
+    "potentialDecks": 36408,
+    "inclusion": 0.10456493078444298,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Shizo, Death's Storehouse",
+    "synergy": 0.056719465127672695,
+    "numDecks": 3681,
+    "potentialDecks": 36408,
+    "inclusion": 0.10110415293342123,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Nykthos, Shrine to Nyx",
+    "synergy": 0.06577734766012377,
+    "numDecks": 3287,
+    "potentialDecks": 36408,
+    "inclusion": 0.09028235552625796,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Evendo, Waking Haven",
+    "synergy": 0.02142786217775651,
+    "numDecks": 2369,
+    "potentialDecks": 26783,
+    "inclusion": 0.08845162976514953,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Castle Garenbrig",
+    "synergy": 0.043330788759709825,
+    "numDecks": 2485,
+    "potentialDecks": 36408,
+    "inclusion": 0.0682542298395957,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Grim Backwoods",
+    "synergy": -0.07993600283793847,
+    "numDecks": 1987,
+    "potentialDecks": 36408,
+    "inclusion": 0.05457591738079543,
+    "list": "utilitylands"
+   },
+   {
+    "name": "Sol Ring",
+    "synergy": 0.03542110208638294,
+    "numDecks": 30116,
+    "potentialDecks": 36408,
+    "inclusion": 0.8271808393759613,
+    "list": "manaartifacts"
+   },
+   {
+    "name": "Arcane Signet",
+    "synergy": -0.04855810609015909,
+    "numDecks": 20642,
+    "potentialDecks": 36408,
+    "inclusion": 0.5669633047681828,
+    "list": "manaartifacts"
+   },
+   {
+    "name": "Patchwork Banner",
+    "synergy": 0.07017566663076963,
+    "numDecks": 4951,
+    "potentialDecks": 36408,
+    "inclusion": 0.13598659635245,
+    "list": "manaartifacts"
+   },
+   {
+    "name": "Golgari Signet",
+    "synergy": -0.12309852264402808,
+    "numDecks": 3921,
+    "potentialDecks": 36408,
+    "inclusion": 0.10769611074489123,
+    "list": "manaartifacts"
+   },
+   {
+    "name": "Talisman of Resilience",
+    "synergy": -0.1400018940759335,
+    "numDecks": 3371,
+    "potentialDecks": 36408,
+    "inclusion": 0.09258954076027247,
+    "list": "manaartifacts"
+   },
+   {
+    "name": "Forest",
+    "synergy": -0.0016994564826110503,
+    "numDecks": 35639,
+    "potentialDecks": 36408,
+    "inclusion": 0.9788782685124149,
+    "list": "lands"
+   },
+   {
+    "name": "Swamp",
+    "synergy": -0.009407926616007534,
+    "numDecks": 35196,
+    "potentialDecks": 36408,
+    "inclusion": 0.9667106130520765,
+    "list": "lands"
+   },
+   {
+    "name": "Command Tower",
+    "synergy": 0.02129269687649593,
+    "numDecks": 31866,
+    "potentialDecks": 36408,
+    "inclusion": 0.8752471984179301,
+    "list": "lands"
+   },
+   {
+    "name": "Path of Ancestry",
+    "synergy": 0.34804618573756674,
+    "numDecks": 21483,
+    "potentialDecks": 36408,
+    "inclusion": 0.5900626235992089,
+    "list": "lands"
+   },
+   {
+    "name": "Woodland Cemetery",
+    "synergy": -0.07590980681055559,
+    "numDecks": 20975,
+    "potentialDecks": 36408,
+    "inclusion": 0.5761096462315974,
+    "list": "lands"
+   },
+   {
+    "name": "Llanowar Wastes",
+    "synergy": -0.029560015984368415,
+    "numDecks": 18529,
+    "potentialDecks": 36408,
+    "inclusion": 0.5089266095363656,
+    "list": "lands"
+   },
+   {
+    "name": "Overgrown Tomb",
+    "synergy": -0.014190957134012694,
+    "numDecks": 17339,
+    "potentialDecks": 36408,
+    "inclusion": 0.47624148538782685,
+    "list": "lands"
+   },
+   {
+    "name": "Gilt-Leaf Palace",
+    "synergy": 0.3440883335448634,
+    "numDecks": 14509,
+    "potentialDecks": 36408,
+    "inclusion": 0.398511316194243,
+    "list": "lands"
+   },
+   {
+    "name": "Undergrowth Stadium",
+    "synergy": -0.017307848387406843,
+    "numDecks": 13699,
+    "potentialDecks": 36408,
+    "inclusion": 0.37626345858053173,
+    "list": "lands"
+   },
+   {
+    "name": "Golgari Rot Farm",
+    "synergy": -0.017839151772862216,
+    "numDecks": 12678,
+    "potentialDecks": 36408,
+    "inclusion": 0.3482201713909031,
+    "list": "lands"
+   },
+   {
+    "name": "Deathcap Glade",
+    "synergy": -0.01788473055457457,
+    "numDecks": 12506,
+    "potentialDecks": 36408,
+    "inclusion": 0.3434959349593496,
+    "list": "lands"
+   },
+   {
+    "name": "Jungle Hollow",
+    "synergy": 0.10366029584291511,
+    "numDecks": 12069,
+    "potentialDecks": 36408,
+    "inclusion": 0.331493078444298,
+    "list": "lands"
+   },
+   {
+    "name": "Necroblossom Snarl",
+    "synergy": -0.07522524368145778,
+    "numDecks": 10980,
+    "potentialDecks": 36408,
+    "inclusion": 0.3015820698747528,
+    "list": "lands"
+   },
+   {
+    "name": "Twilight Mire",
+    "synergy": -0.11978854640985503,
+    "numDecks": 10967,
+    "potentialDecks": 36408,
+    "inclusion": 0.30122500549329817,
+    "list": "lands"
+   },
+   {
+    "name": "Verdant Catacombs",
+    "synergy": -0.03301258284007297,
+    "numDecks": 9317,
+    "potentialDecks": 36408,
+    "inclusion": 0.25590529553944186,
+    "list": "lands"
+   },
+   {
+    "name": "Tainted Wood",
+    "synergy": -0.18081320377290666,
+    "numDecks": 9195,
+    "potentialDecks": 36408,
+    "inclusion": 0.2525543836519446,
+    "list": "lands"
+   },
+   {
+    "name": "Temple of Malady",
+    "synergy": -0.08288951908156822,
+    "numDecks": 8778,
+    "potentialDecks": 36408,
+    "inclusion": 0.2411008569545155,
+    "list": "lands"
+   },
+   {
+    "name": "Darkbore Pathway",
+    "synergy": 0.05300268919071233,
+    "numDecks": 8371,
+    "potentialDecks": 36408,
+    "inclusion": 0.2299219951658976,
+    "list": "lands"
+   },
+   {
+    "name": "Elven Passage",
+    "synergy": 0.19641363488070385,
+    "numDecks": 2136,
+    "potentialDecks": 9397,
+    "inclusion": 0.22730658720868363,
+    "list": "lands"
+   },
+   {
+    "name": "Secluded Courtyard",
+    "synergy": 0.1725943596555432,
+    "numDecks": 7708,
+    "potentialDecks": 36408,
+    "inclusion": 0.21171171171171171,
+    "list": "lands"
+   },
+   {
+    "name": "Cavern of Souls",
+    "synergy": 0.13705951883904116,
+    "numDecks": 7382,
+    "potentialDecks": 36408,
+    "inclusion": 0.20275763568446495,
+    "list": "lands"
+   },
+   {
+    "name": "Myriad Landscape",
+    "synergy": 0.06126822250597587,
+    "numDecks": 6702,
+    "potentialDecks": 36408,
+    "inclusion": 0.18408042188529994,
+    "list": "lands"
+   },
+   {
+    "name": "Skemfar Elderhall",
+    "synergy": 0.15754479931687224,
+    "numDecks": 6505,
+    "potentialDecks": 36408,
+    "inclusion": 0.1786695231817183,
+    "list": "lands"
+   },
+   {
+    "name": "Wastewood Verge",
+    "synergy": -0.033011541886717816,
+    "numDecks": 5876,
+    "potentialDecks": 34567,
+    "inclusion": 0.1699887175629936,
+    "list": "lands"
+   },
+   {
+    "name": "Exotic Orchard",
+    "synergy": -0.12175403055487571,
+    "numDecks": 6156,
+    "potentialDecks": 36408,
+    "inclusion": 0.16908371786420567,
+    "list": "lands"
+   },
+   {
+    "name": "Evolving Wilds",
+    "synergy": -0.07779367266156603,
+    "numDecks": 6077,
+    "potentialDecks": 36408,
+    "inclusion": 0.1669138650845968,
+    "list": "lands"
+   },
+   {
+    "name": "Golgari Guildgate",
+    "synergy": 0.09112065755118884,
+    "numDecks": 6065,
+    "potentialDecks": 36408,
+    "inclusion": 0.16658426719402328,
+    "list": "lands"
+   },
+   {
+    "name": "Eclipsed Realms",
+    "synergy": 0.12446024861519725,
+    "numDecks": 3300,
+    "potentialDecks": 20159,
+    "inclusion": 0.16369859616052385,
+    "list": "lands"
+   },
+   {
+    "name": "Blooming Marsh",
+    "synergy": 0.014893586075334225,
+    "numDecks": 5696,
+    "potentialDecks": 36408,
+    "inclusion": 0.15644913205888816,
+    "list": "lands"
+   },
+   {
+    "name": "Unclaimed Territory",
+    "synergy": 0.12468809524772416,
+    "numDecks": 5582,
+    "potentialDecks": 36408,
+    "inclusion": 0.1533179520984399,
+    "list": "lands"
+   },
+   {
+    "name": "Revitalizing Repast",
+    "synergy": -0.05730686024882997,
+    "numDecks": 5184,
+    "potentialDecks": 36408,
+    "inclusion": 0.14238628872775214,
+    "list": "lands"
+   },
+   {
+    "name": "Vernal Fen",
+    "synergy": -0.11792229376901045,
+    "numDecks": 3783,
+    "potentialDecks": 26856,
+    "inclusion": 0.14086237712243074,
+    "list": "lands"
+   },
+   {
+    "name": "Foul Orchard",
+    "synergy": 0.08508675874687947,
+    "numDecks": 4597,
+    "potentialDecks": 36408,
+    "inclusion": 0.12626345858053176,
+    "list": "lands"
+   },
+   {
+    "name": "Nurturing Peatland",
+    "synergy": 0.003762371112945209,
+    "numDecks": 4545,
+    "potentialDecks": 36408,
+    "inclusion": 0.12483520105471325,
+    "list": "lands"
+   },
+   {
+    "name": "Disciple of Freyalise",
+    "synergy": 0.028472133808643107,
+    "numDecks": 4368,
+    "potentialDecks": 36408,
+    "inclusion": 0.11997363216875412,
+    "list": "lands"
+   },
+   {
+    "name": "Viridescent Bog",
+    "synergy": -0.12235942067176006,
+    "numDecks": 4124,
+    "potentialDecks": 36408,
+    "inclusion": 0.11327180839375961,
+    "list": "lands"
+   },
+   {
+    "name": "Bayou",
+    "synergy": -0.01965697169155066,
+    "numDecks": 3750,
+    "potentialDecks": 36408,
+    "inclusion": 0.10299934080421885,
+    "list": "lands"
+   },
+   {
+    "name": "Terramorphic Expanse",
+    "synergy": -0.10701630195481343,
+    "numDecks": 3462,
+    "potentialDecks": 36408,
+    "inclusion": 0.09508899143045485,
+    "list": "lands"
+   },
+   {
+    "name": "Underground Mortuary",
+    "synergy": -0.10776775354662839,
+    "numDecks": 3392,
+    "potentialDecks": 36408,
+    "inclusion": 0.0931663370687761,
+    "list": "lands"
+   },
+   {
+    "name": "Haunted Mire",
+    "synergy": -0.06645284272838113,
+    "numDecks": 2871,
+    "potentialDecks": 36408,
+    "inclusion": 0.07885629531970996,
+    "list": "lands"
+   },
+   {
+    "name": "Fabled Passage",
+    "synergy": -0.10049867053537424,
+    "numDecks": 2573,
+    "potentialDecks": 36408,
+    "inclusion": 0.0706712810371347,
+    "list": "lands"
+   },
+   {
+    "name": "Turbulent Fen",
+    "synergy": -0.09691628715277127,
+    "numDecks": 1066,
+    "potentialDecks": 15246,
+    "inclusion": 0.0699199790108881,
+    "list": "lands"
+   },
+   {
+    "name": "Bala Ged Recovery",
+    "synergy": -0.04064667131414883,
+    "numDecks": 2396,
+    "potentialDecks": 36408,
+    "inclusion": 0.06580971215117556,
+    "list": "lands"
+   },
+   {
+    "name": "Windswept Heath",
+    "synergy": -0.013798578982590536,
+    "numDecks": 2251,
+    "potentialDecks": 36408,
+    "inclusion": 0.06182707097341244,
+    "list": "lands"
+   },
+   {
+    "name": "Fell the Profane",
+    "synergy": -0.035236020890838105,
+    "numDecks": 2214,
+    "potentialDecks": 36408,
+    "inclusion": 0.060810810810810814,
+    "list": "lands"
+   },
+   {
+    "name": "Woodland Chasm",
+    "synergy": 0.010470239304092348,
+    "numDecks": 2202,
+    "potentialDecks": 36408,
+    "inclusion": 0.06048121292023731,
+    "list": "lands"
+   },
+   {
+    "name": "Misty Rainforest",
+    "synergy": -0.01693264315190396,
+    "numDecks": 1898,
+    "potentialDecks": 36408,
+    "inclusion": 0.052131399692375305,
+    "list": "lands"
+   }
+  ]
  }
 }
