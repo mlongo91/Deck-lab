@@ -87,7 +87,7 @@ Every candidate goes through `validate()`: legal, inside the color identity, not
 
 - `http.js` detects Capacitor and calls `CapacitorHttp.request` (no CORS in the app); in the browser it uses `fetch`. It sends `User-Agent: DeckLab/<version>`.
 - Storage: Capacitor Preferences in the app, `localStorage` in the browser.
-- Share extension (built, D-25): a small Swift target (`ios/App/ShareExtension/`). It turns shared text (3+ lines) or a web link into `decklab://import?text=…` / `?url=…` and opens the app; `share.js` (`deckFromLink`) reads it on launch and resume. If the app can't be opened, the deck is copied to the clipboard. No App Group is used (R-03 closed; see R-09).
+- Share extension (built, D-25): a small Swift target (`ios/App/ShareExtension/`). It turns shared text (3+ lines) or a web link into `decklab://import?text=…` / `?url=…` and opens the app; `share.js` (`deckFromLink`) reads it on launch and resume. If the app can't be opened, the deck is copied to the clipboard. No App Group is used (R-03 closed; see R-10).
 
 ## 6. Testing (cloud first, device last)
 

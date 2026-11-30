@@ -1,9 +1,13 @@
 # Commander Deck Lab
 
-A deck analyzer for Magic: The Gathering Commander, built as a single
-static page — no install, no account.
+A deck analyzer for Magic: The Gathering Commander.
 
-**Live:** https://mlongo91.github.io/Deck-lab/
+- **Website (legacy build 18):** https://mlongo91.github.io/Deck-lab/ is a single static
+  page with no install and no account. It's frozen: new work goes into the iOS app.
+- **iOS app (in development):** a rebuild under `app/`, wrapped for iPhone with Capacitor
+  (`ios/`). It adds Archidekt link import, Share → Deck Lab, and Paste from clipboard for
+  Moxfield exports. Start at `governance/00_DLAB_Project_Index.md`; the Mac/iPhone setup
+  is `governance/05_DLAB_M6_Mac_Guide.md`.
 
 ## What it does
 
@@ -18,9 +22,9 @@ static page — no install, no account.
 All card data is live from Scryfall. Combo and synergy data are refreshed
 by scheduled GitHub Actions in this repo (see `CLAUDE.md` for how and why).
 
-## Updating
+## Updating the legacy website
 
-`index.html` is the whole app — edit it, commit, push. GitHub Pages
+`index.html` is the whole website — edit it, commit, push. GitHub Pages
 redeploys automatically within a minute or two. There's a build number
 near the top of the page; bump it on every change so it's easy to tell
 whether the live site actually picked up an edit.

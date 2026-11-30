@@ -1,8 +1,8 @@
 # Deck Lab — M6 Mac Guide: put the app on your iPhone
 
-**Version:** 1.0 · **Date:** 30 Nov 2026 · **For:** the owner's Mac (Xcode 27.2) and iPhone · **Time:** about 30 minutes the first time
+**Version:** 1.1 (M6b and paste results added) · **Date:** 30 Nov 2026 · **For:** the owner's Mac (Xcode 27.2) and iPhone · **Time:** about 30 minutes the first time
 
-What's already prepared in the repo (branch `claude/new-project-p6a7ki`): the Xcode project (`ios/`, made with Capacitor 8.6.3 using Swift Package Manager, so no CocoaPods), app id `io.github.mlongo91.decklab`, display name "Deck Lab", iOS 17 or later (D-24; originally iOS 15), "Open in Deck Lab" for text files, and a `decklab://` link for the share extension later (M6b).
+What's already prepared in the repo (on `main` since D-28; first prepared on branch `claude/new-project-p6a7ki`): the Xcode project (`ios/`, made with Capacitor 8.6.3 using Swift Package Manager, so no CocoaPods), app id `io.github.mlongo91.decklab`, display name "Deck Lab", iOS 17 or later (D-24; originally iOS 15), "Open in Deck Lab" for text files, and a `decklab://` link for the share extension later (M6b).
 
 Work through the steps in order. After each **Expect**, stop if what you see is different. Send me a screenshot or the exact text and we'll fix it before going on.
 
@@ -20,7 +20,7 @@ node -v
 ```bash
 cd ~/PATH/TO/Deck-lab            # the folder you added to Remote Control
 git fetch origin
-git checkout claude/new-project-p6a7ki
+git checkout main
 git pull
 ```
 If it isn't a clone (or `git` says "not a git repository"):
@@ -28,8 +28,8 @@ If it isn't a clone (or `git` says "not a git repository"):
 mkdir -p ~/Developer && cd ~/Developer
 git clone https://github.com/mlongo91/Deck-lab.git
 cd Deck-lab
-git checkout claude/new-project-p6a7ki
 ```
+(The iOS work has been on `main` since D-28. Before that, these steps checked out `claude/new-project-p6a7ki`.)
 **Expect:** this prints `App.xcodeproj`:
 ```bash
 ls ios/App
@@ -75,6 +75,8 @@ npx cap open ios
 **Expect:** "Build Succeeded" (the first build takes a few minutes), and Deck Lab opens on the phone.
 
 **C4.** If the iPhone says **Untrusted Developer**: **Settings → General → VPN & Device Management →** your Apple ID **→ Trust**, then press ▶ again.
+
+> **After pulling new code:** run `npx cap sync ios` before building, so the app's web files and native plugins in `ios/` match `app/` and `package.json`. After signing, Xcode writes your team ID (`DEVELOPMENT_TEAM`) into `ios/App/App.xcodeproj/project.pbxproj`. Leave those lines uncommitted; the repo is public (ISS-10).
 
 > **Free Apple ID limits:** the app stops opening after **7 days**. Plug in and press ▶ again to renew it (nothing is lost). You can have at most 3 apps installed this way at once.
 

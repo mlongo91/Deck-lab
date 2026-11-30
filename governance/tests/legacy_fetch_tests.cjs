@@ -1,3 +1,5 @@
+// NOTE (D-28): these tests target build 19's per-route Archidekt diagnostics (commit b081735). The root
+// index.html on main is build 18, so they fail against it by design. Check out b081735 to run them.
 // Unit-test fetchArchidekt's route handling with a stubbed fetch.
 const fs=require('fs'),assert=require('assert');const src=fs.readFileSync(require('path').join(__dirname,'..','..','index.html'),'utf8');
 const grab=n=>src.match(new RegExp('(async )?function '+n+'\\([^)]*\\)\\{[\\s\\S]*?\\n\\}'))[0];

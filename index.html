@@ -78,7 +78,7 @@
   <div class="between" style="margin-bottom:14px">
     <div>
       <h1>Commander Deck Lab</h1>
-      <div class="sub" style="margin:2px 0 0">Legality, bracket, win paths, and upgrades — live Scryfall data</div><div class="sub" style="margin:2px 0 0;color:var(--gold);font-size:11px">build 19 · Archidekt import diagnostics + export fallback</div>
+      <div class="sub" style="margin:2px 0 0">Legality, bracket, win paths, and upgrades — live Scryfall data</div><div class="sub" style="margin:2px 0 0;color:var(--gold);font-size:11px">build 18 · Archidekt link import + MTGO/Moxfield commander fix</div>
     </div>
     <div id="cmdrBox" style="text-align:right"></div>
   </div>
@@ -238,22 +238,19 @@ function archidektToText(d){
 
 async function fetchArchidekt(id){
   const target="https://archidekt.com/api/decks/"+id+"/";
-  const routes=[["direct",target],
-    ["relay 1","https://corsproxy.io/?url="+encodeURIComponent(target)],
-    ["relay 2","https://api.allorigins.win/raw?url="+encodeURIComponent(target)]];
-  const tried=[];   // per-route outcome, shown to the user so failures are diagnosable
-  for(const [label,url] of routes){
-    let r;
-    try{ r=await fetch(url); }
-    catch(e){ tried.push(label+": blocked"); continue; }   // CORS or network: no response reached the page
-    if(r.status===404 && label==="direct") throw new Error("Archidekt couldn\u2019t find that deck. Check the link, or whether it was deleted.");
-    if(!r.ok){ tried.push(label+": HTTP "+r.status); continue; }
-    let d;
-    try{ d=await r.json(); }catch(e){ tried.push(label+": not JSON"); continue; }
-    return archidektToText(d);   // private / empty / malformed deck errors propagate as-is
+  const routes=[target,
+    "https://corsproxy.io/?url="+encodeURIComponent(target),
+    "https://api.allorigins.win/raw?url="+encodeURIComponent(target)];
+  let lastStatus=0;
+  for(const url of routes){
+    try{
+      const r=await fetch(url);
+      if(r.status===404) throw Object.assign(new Error("Archidekt couldn\u2019t find that deck. Check the link, or whether it was deleted."),{final:true});
+      if(!r.ok){ lastStatus=r.status; continue; }
+      return archidektToText(await r.json());
+    }catch(e){ if(e.final || /private|no cards|isn\u2019t a deck/.test(e.message)) throw e; }
   }
-  throw new Error("This browser couldn\u2019t read the Archidekt link ("+tried.join(" \u00b7 ")+"). "
-    + "In Archidekt, open the deck\u2019s Export option, copy the list, and paste it here.");
+  throw new Error("Couldn\u2019t reach Archidekt"+(lastStatus?" (HTTP "+lastStatus+")":"")+". Check your connection, or use Archidekt\u2019s Export and paste the list.");
 }
 
 /* Resolve any supported input to decklist text. Never leaves a half-loaded deck:

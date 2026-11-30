@@ -18,8 +18,9 @@ case-sensitive — `deck-lab` 404s.
 Work follows the AI-Assisted Project Development Framework. Start at
 `governance/00_DLAB_Project_Index.md`. Requirements: `governance/03_…`, design: `governance/04_…`.
 
-**Re-foundation (D-14…D-19, 30 Nov 2026):** the app is being rebuilt under `app/` as plain ES
-modules (no build step, no runtime dependencies) and will be wrapped with Capacitor for iOS.
+**Re-foundation (D-14…D-19, 30 Nov 2026):** the app is rebuilt under `app/` as plain ES
+modules (no build step, no JS runtime dependencies) and wrapped with Capacitor 8.6.3 for iOS.
+It runs on the owner's iPhone (M6, M6b, merged to `main` by D-28).
 The single-file rule below no longer applies to `app/` (D-15). The root `index.html` is the
 **frozen legacy web build 18**; don't add features to it (D-16/D-18).
 
@@ -32,6 +33,20 @@ The single-file rule below no longer applies to `app/` (D-15). The root `index.h
   `NODE_USE_ENV_PROXY=1 node tests/tools_fetch_fixture_cards.mjs`
 - Scryfall `/cards/collection` only matches **front-face** names ("Wear", not "Wear // Tear");
   `sources/scryfall.js` handles this.
+- `app/platform/` is the native doorway: `native.js` calls the injected bridge directly
+  (`Capacitor.nativePromise`); `Capacitor.Plugins` is NOT populated in this no-build app (ISS-09).
+  Native plugins: Preferences, App, Clipboard (pinned exact in `package.json`).
+- `ios/` is the committed Xcode project: target `App` plus `ShareExtension` (Swift; turns shared
+  text/links into `decklab://import?text=…|url=…`, read by `platform/share.js`, D-25).
+- **Mac build loop** (Node in `/usr/local/bin`): `npx cap sync ios`, then
+  `xcodebuild -project ios/App/App.xcodeproj -scheme App -destination 'id=<UDID>' -allowProvisioningUpdates build`,
+  then `xcrun devicectl device install app …` / `device process launch …`. A locked phone blocks launch only.
+- **Never commit `DEVELOPMENT_TEAM`** lines in `project.pbxproj` (public repo, ISS-10); stage the
+  file with those lines filtered out.
+- Keep text inputs at **16px or more**: iOS zooms into smaller fields and leaves the page cut off (ISS-11).
+- Moxfield blocks reading deck links (D-10). The import path is Moxfield Export → Copy for Moxfield
+  → Deck Lab's **Paste from clipboard**; pasted text carries no source, so don't guess the
+  commander from line order (D-27).
 
 ## Legacy web build (root `index.html`) — historical notes below
 
@@ -158,7 +173,8 @@ Python.
 ## Backlog
 
 - [ ] Confirm EDHREC's live/relay fetch actually succeeds from a real
-      browser session, not just reasoning about CORS.
+      browser session, not just reasoning about CORS. (Legacy website only; the iOS
+      app fetches EDHREC natively, so CORS doesn't apply there.)
 - [ ] If an API key gets set up: replace `deckArchetype()`'s hardcoded
       branches with a single Claude read of the decklist.
 - [ ] `combos3.json` at 6.5MB is a lot for a lazy phone load — consider

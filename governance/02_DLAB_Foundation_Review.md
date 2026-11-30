@@ -72,4 +72,4 @@
 2. Drop the single-file rule, keeping no build step? (B needs this.)
 3. Keep the website as a supported product, or make it app-first with the web build as a test harness only?
 4. An AI-written play-style narrative (Claude API) later? It needs a small server so no API key ships inside the app, plus running costs. Recommendation: defer, and design the engine so it can be added.
-5. Build 19 (Archidekt diagnostics) is still waiting to merge. It's independent of this decision.
+5. Build 19 (Archidekt diagnostics) is still waiting to merge. It's independent of this decision. *(Update, 30 Nov 2026: held by D-18 and not deployed when the branch merged, D-28; kept in history at `b081735`.)*
