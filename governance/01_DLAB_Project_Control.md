@@ -1,6 +1,6 @@
 # Deck Lab iOS — Project Control Document
 
-**Version:** 0.1 · **Status:** DISCOVERED · **Date:** 30 Nov 2026 · **Owner:** repo owner (`mlongo91`)
+**Version:** 0.2 · **Status:** PROPOSED · **Date:** 30 Nov 2026 · **Owner:** repo owner (`mlongo91`)
 
 This is the framework's combined control document, used because the project is *Lightweight / personal*. Split it into separate artifacts when the project becomes *Team operational* (at App Store submission, see D-04).
 
@@ -31,7 +31,10 @@ Knowledge-state labels used below: **[F]** fact verified in this repo · **[I]**
 - **[U]** Whether GitHub Pages returns `Access-Control-Allow-Origin` for the data files. Native HTTP makes this question irrelevant (D-05).
 - **[F, owner-reported 30 Nov 2026]** The owner's Mac has **Xcode 27.2 (build 27B52)**.
 - **[U]** Whether the current Capacitor release supports Xcode 27.2. Check with the first `npx cap add ios` run on the Mac.
-- **[U]** Moxfield's and Archidekt's deck endpoints. They couldn't be probed from this container because its network blocks outside hosts. The owner supplied test decks: Moxfield `7HGwyHiwzE27ue2Jadlwdg` and Archidekt `6182278` (Golgari elf tribal). The spike runs on the owner's Mac.
+- **[F] E-01 (spike, 30 Nov 2026, owner's Mac, curl, UA `DeckLab/0.1`):**
+  - Moxfield `api2.moxfield.com/v3/...` and `/v2/decks/all/7HGwyHiwzE27ue2Jadlwdg` both returned **HTTP 403** from `server: cloudflare` with an "Attention Required! | Cloudflare" HTML page. Moxfield's bot protection blocks automated API clients.
+  - Archidekt `archidekt.com/api/decks/6182278/` returned **HTTP 200** `application/json` (`server: nginx`), with deck `"Golgari Elf Tribal"`, `"deckFormat":3` and `"private":false`. Archidekt's public API works without credentials.
+- **[I]** The app's native HTTP would get the same Moxfield 403 as curl did. Getting around Cloudflare (browser impersonation, scraping through a hidden web view) would bypass the site's access control. That's rejected as a matter of principle, not just for technical risk.
 
 ## 3. Working agreement (project-specific)
 
@@ -48,8 +51,8 @@ Follows framework §2–§3 in full. For this project specifically:
 |---|---|---|---|---|
 | REQ-IMP-01 | Paste a decklist (current behavior) | owner | accepted | T-01 |
 | REQ-IMP-02 | Open a `.txt`/`.dek` decklist from Files, or via "Open in Deck Lab" | owner | accepted | T-02 |
-| REQ-IMP-03 | Paste or share a **Moxfield** deck URL and import it | owner | accepted, **feasibility OQ-02** | T-03 |
-| REQ-IMP-04 | Paste or share an **Archidekt** deck URL and import it | owner | accepted, feasibility [U] | T-04 |
+| REQ-IMP-03 | Paste or share a **Moxfield** deck URL and import it | owner | **blocked by E-01. Owner decision needed: OQ-02** | T-03 |
+| REQ-IMP-04 | Paste or share an **Archidekt** deck URL and import it | owner | accepted; feasible (E-01). Card-list JSON shape still to capture | T-04 |
 | REQ-IMP-05 | Receive a deck (text or URL) shared to Deck Lab from another app's share sheet | owner | accepted | T-05 |
 | REQ-IMP-06 | A failed import shows a specific reason (private deck, not found, offline, unsupported site) and never leaves a half-loaded deck | AI (framework §7.4) | proposed | T-06 |
 | REQ-APP-01 | The iOS app gives the same analysis results as web build N for the same list | owner | accepted | T-07 |
@@ -113,7 +116,7 @@ Key contract: the import router outputs plain decklist text in the format `parse
 |---|---|---|---|
 | OQ-01 | **Resolved by D-08 (free tier).** Consequences: installs expire after 7 days and must be reinstalled from Xcode; no TestFlight; **no App Store release until paid enrollment** (the objective's App Store step is deferred, not dropped) | owner | — |
 | R-03 | [U] A free Personal Team may not be allowed to use **App Groups**, which the planned share extension (REQ-IMP-05) relies on. The first Mac build will show whether it's allowed. Fallback: the extension passes the shared URL to the app through a custom `decklab://` link | AI | Share-sheet import may need the fallback design, or may have to wait for paid enrollment |
-| OQ-02 | Moxfield has no public API and has restricted automated access before [U]. Permission may be required | owner (contact Moxfield) / AI (spike) | REQ-IMP-03 might only work as "paste the exported text" |
+| OQ-02 | **Moxfield blocks API access (E-01).** Options: **(a, recommended)** when a Moxfield link is pasted or shared, the app recognizes it and shows a 2-step guide to Moxfield's text export (More → Export → Copy plain text), which then imports through REQ-IMP-01/05; in parallel the owner asks Moxfield for API access, and REQ-IMP-03 is upgraded if they grant it. **(b)** Defer Moxfield entirely. **(c)** Bypass Cloudflare: rejected (bypasses the site's access control; would break unpredictably) | owner | Changes an accepted requirement, so the owner must decide |
 | OQ-03 | **Resolved by D-07** | owner | — |
 | OQ-04 | Moving saved decks from the Safari Home Screen version into the app: storage is separate, so they won't carry over automatically | owner | Users lose saved decks unless an export/import feature is added |
 | R-01 | Apple guideline 4.2 ("minimum functionality") can reject apps that look like a web wrapper | AI | Mitigated by the share extension, file handling and offline data |
