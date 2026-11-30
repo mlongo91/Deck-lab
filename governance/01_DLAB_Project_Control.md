@@ -31,7 +31,7 @@ Knowledge-state labels used below: **[F]** fact verified in this repo · **[I]**
 - **[U]** Whether GitHub Pages returns `Access-Control-Allow-Origin` for the data files. Native HTTP makes this question irrelevant (D-05).
 - **[F, owner-reported 30 Nov 2026]** The owner's Mac has **Xcode 27.2 (build 27B52)**.
 - **[U]** Whether the current Capacitor release supports Xcode 27.2. Check with the first `npx cap add ios` run on the Mac.
-- **[U]** Moxfield's and Archidekt's deck endpoints. They couldn't be probed from this container because its network blocks outside hosts.
+- **[U]** Moxfield's and Archidekt's deck endpoints. They couldn't be probed from this container because its network blocks outside hosts. The owner supplied test decks: Moxfield `7HGwyHiwzE27ue2Jadlwdg` and Archidekt `6182278` (Golgari elf tribal). The spike runs on the owner's Mac.
 
 ## 3. Working agreement (project-specific)
 
@@ -97,6 +97,8 @@ Key contract: the import router outputs plain decklist text in the format `parse
 | D-04 | 30 Nov 2026 | Treat as Lightweight now, Team operational at submission | Public users and Apple review raise the stakes | — |
 | D-05 | 30 Nov 2026 | Use Capacitor and CapacitorHttp for the wrapper (AI technical choice; reversible) | Native HTTP removes the CORS blocks that shaped the current data design; mature tooling; minimal Swift | Hand-written WKWebView app (more native code); Cordova (declining) |
 | D-06 | 30 Nov 2026 | Exception to framework §4.1: version numbers go inside the document, not in the filename | git keeps the version history; renaming files breaks links | Versioned filenames |
+| D-07 | 30 Nov 2026 | App name **Deck Lab**, bundle ID **`io.github.mlongo91.decklab`** (owner-approved) | Resolves OQ-03 | — |
+| D-08 | 30 Nov 2026 | Start with a **free Apple ID (Personal Team)** instead of the paid Developer Program (owner decision) | No cost while proving the app works | Paid enrollment now |
 | D-PENDING-01 | — | Approve the §5 architecture | needs the owner | — |
 
 ## 7. Issue / lesson log
@@ -109,9 +111,10 @@ Key contract: the import router outputs plain decklist text in the format `parse
 
 | ID | Item | Owner | Consequence if unresolved |
 |---|---|---|---|
-| OQ-01 | Apple Developer Program enrollment | owner | No TestFlight or App Store; testing only on a cable-connected phone with a 7-day free provisioning profile |
+| OQ-01 | **Resolved by D-08 (free tier).** Consequences: installs expire after 7 days and must be reinstalled from Xcode; no TestFlight; **no App Store release until paid enrollment** (the objective's App Store step is deferred, not dropped) | owner | — |
+| R-03 | [U] A free Personal Team may not be allowed to use **App Groups**, which the planned share extension (REQ-IMP-05) relies on. The first Mac build will show whether it's allowed. Fallback: the extension passes the shared URL to the app through a custom `decklab://` link | AI | Share-sheet import may need the fallback design, or may have to wait for paid enrollment |
 | OQ-02 | Moxfield has no public API and has restricted automated access before [U]. Permission may be required | owner (contact Moxfield) / AI (spike) | REQ-IMP-03 might only work as "paste the exported text" |
-| OQ-03 | App name and bundle ID (e.g. `io.github.mlongo91.decklab`) | owner | Blocks Xcode project creation |
+| OQ-03 | **Resolved by D-07** | owner | — |
 | OQ-04 | Moving saved decks from the Safari Home Screen version into the app: storage is separate, so they won't carry over automatically | owner | Users lose saved decks unless an export/import feature is added |
 | R-01 | Apple guideline 4.2 ("minimum functionality") can reject apps that look like a web wrapper | AI | Mitigated by the share extension, file handling and offline data |
 | R-02 | Bundled data goes stale | AI | Mitigated by REQ-APP-04 (live fetch, bundled fallback) |

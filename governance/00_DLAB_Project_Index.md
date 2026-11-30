@@ -9,6 +9,7 @@
 | Current state | **DISCOVERED** (entered 30 Nov 2026) |
 | Web app baseline | `index.html` **build 17** · "categorized upgrades + rules-verified commander eligibility" |
 | Latest iOS release | none |
+| App identity | Deck Lab · `io.github.mlongo91.decklab` · free Personal Team (D-07, D-08) |
 | Build machine | Owner's Mac, Xcode 27.2 (27B52), owner-reported 30 Nov 2026 |
 
 ## Authoritative artifacts
@@ -25,14 +26,13 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Open gates (blocking PROPOSED → APPROVED)
 
-1. **OQ-01** Apple Developer Program enrollment ($99/yr) — not confirmed.
-2. **OQ-02** Moxfield link import — Moxfield has no public API; permission/feasibility unverified.
-3. **OQ-03** App name + bundle ID — not chosen.
-4. **D-PENDING-01** Owner approval of the architecture in Project Control §5.
+1. **OQ-02** Moxfield link import — Moxfield has no public API; permission/feasibility unverified.
+2. **R-03** Whether a free Personal Team can use App Groups (needed by the share extension); checked at the first Mac build.
+3. **D-PENDING-01** Owner approval of the architecture in Project Control §5.
 
 ## Next action
 
-**Owner:** Paste one real Moxfield deck URL and one Archidekt deck URL you'd want to import, and say whether you're enrolled in the Apple Developer Program (OQ-01). (Xcode version: done.) **AI then:** runs a reachability spike for both sites and moves the project to PROPOSED.
+**Owner:** Run the Moxfield/Archidekt reachability spike in Terminal on the Mac and paste the output back. **AI then:** records the result as evidence, settles OQ-02, and moves the project to PROPOSED.
 
 ## Fresh-session handoff prompt
 
