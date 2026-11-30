@@ -2,7 +2,7 @@
 
 **Version:** 1.0 · **Date:** 30 Nov 2026 · **For:** the owner's Mac (Xcode 27.2) and iPhone · **Time:** about 30 minutes the first time
 
-What's already prepared in the repo (branch `claude/new-project-p6a7ki`): the Xcode project (`ios/`, made with Capacitor 8.6.3 using Swift Package Manager, so no CocoaPods), app id `io.github.mlongo91.decklab`, display name "Deck Lab", iOS 15 or later, "Open in Deck Lab" for text files, and a `decklab://` link for the share extension later (M6b).
+What's already prepared in the repo (branch `claude/new-project-p6a7ki`): the Xcode project (`ios/`, made with Capacitor 8.6.3 using Swift Package Manager, so no CocoaPods), app id `io.github.mlongo91.decklab`, display name "Deck Lab", iOS 17 or later (D-24; originally iOS 15), "Open in Deck Lab" for text files, and a `decklab://` link for the share extension later (M6b).
 
 Work through the steps in order. After each **Expect**, stop if what you see is different. Send me a screenshot or the exact text and we'll fix it before going on.
 
@@ -114,7 +114,7 @@ If anything fails: take a screenshot, and in Xcode open **View → Debug Area �
 | D2 | About **5 seconds** (owner's timing) |
 | D3–D8 | **Pass** (owner) |
 
-Open item from this run: ISS-10 (uncommitted Xcode project changes, including the deployment target). See `01_DLAB_Project_Control.md` §7.
+Follow-up from this run: ISS-10, closed by D-24 (minimum iOS is now 17.0; the team ID is kept out of the committed project file). See `01_DLAB_Project_Control.md` §6–7.
 
 To rebuild from Terminal instead of pressing ▶ (replace the device id with yours from `xcrun devicectl list devices`):
 ```bash

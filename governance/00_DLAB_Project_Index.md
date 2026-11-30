@@ -30,13 +30,13 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Open gates
 
-1. ~~M6 on the owner's Mac~~ **passed 30 Nov 2026** (E-12). Leftover: the Xcode project file has uncommitted local changes from signing and Xcode's "recommended settings" (team ID, deployment target changed from `15.0` to `$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)`). Those changes are kept on the Mac and not committed until the owner decides (ISS-10).
+1. ~~M6 on the owner's Mac~~ **passed 30 Nov 2026** (E-12). ISS-10 closed by D-24: minimum iOS is now Xcode's recommended **iOS 17.0**.
 2. M6b: share extension (R-03: App Groups on a free Personal Team; fallback is the `decklab://` link, already registered).
 3. Open: R-05 (Spellbook E/P/S letters); no Spellslinger validation deck yet.
 
 ## Next action
 
-**Owner:** decide ISS-10 (keep the iOS 15 deployment target, or accept Xcode's recommended one). **AI then:** prepares M6b (share extension) and checks R-03 (App Groups on a free Personal Team). Re-run Part C every 7 days to renew the free-team signature.
+**AI next:** prepares M6b (share extension) and checks R-03 (App Groups on a free Personal Team). **Owner:** re-run Part C every 7 days to renew the free-team signature.
 
 ## Fresh-session handoff prompt
 
