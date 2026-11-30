@@ -9,6 +9,7 @@
 | Current state | **DISCOVERED** (entered 30 Nov 2026) |
 | Web app baseline | `index.html` **build 17** · "categorized upgrades + rules-verified commander eligibility" |
 | Latest iOS release | none |
+| Build machine | Owner's Mac, Xcode 27.2 (27B52), owner-reported 30 Nov 2026 |
 
 ## Authoritative artifacts
 
@@ -31,7 +32,7 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Next action
 
-**Owner:** On the Mac, confirm the Xcode version (`xcodebuild -version`) and whether you're enrolled in the Apple Developer Program, and paste one real Moxfield deck URL and one Archidekt deck URL you'd want to import. **AI then:** runs a reachability spike for both sites and moves the project to PROPOSED.
+**Owner:** Paste one real Moxfield deck URL and one Archidekt deck URL you'd want to import, and say whether you're enrolled in the Apple Developer Program (OQ-01). (Xcode version: done.) **AI then:** runs a reachability spike for both sites and moves the project to PROPOSED.
 
 ## Fresh-session handoff prompt
 

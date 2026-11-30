@@ -29,6 +29,8 @@ Knowledge-state labels used below: **[F]** fact verified in this repo · **[I]**
 - **[F]** The manifest and touch icon are inlined, so it can already be added to the Home Screen as a web app.
 - **[I]** In a native wrapper the page's origin becomes `capacitor://localhost`. Relative data URLs would then resolve to copies bundled inside the app, which go stale. The data base URL therefore has to be configurable (see REQ-APP-04).
 - **[U]** Whether GitHub Pages returns `Access-Control-Allow-Origin` for the data files. Native HTTP makes this question irrelevant (D-05).
+- **[F, owner-reported 30 Nov 2026]** The owner's Mac has **Xcode 27.2 (build 27B52)**.
+- **[U]** Whether the current Capacitor release supports Xcode 27.2. Check with the first `npx cap add ios` run on the Mac.
 - **[U]** Moxfield's and Archidekt's deck endpoints. They couldn't be probed from this container because its network blocks outside hosts.
 
 ## 3. Working agreement (project-specific)
