@@ -96,3 +96,27 @@ If anything fails: take a screenshot, and in Xcode open **View → Debug Area �
 ---
 
 **Next, after Part D passes (M6b):** the share-sheet extension, so "Share → Deck Lab" works from Safari and the Moxfield app. That's a small Swift addition that I'll prepare. Whether it works on a free Apple ID (R-03) is the first thing we'll find out.
+
+---
+
+## Results: first run, 30 Nov 2026 (owner's Mac + iPhone 16 Pro)
+
+| Step | Result |
+|---|---|
+| A1 | Node wasn't installed at first (`/bin/bash: node: command not found`). The owner installed the LTS `.pkg`; then `v26.13.1` (npm 11.20.0) |
+| A2 | `git fetch` brought in `claude/new-project-p6a7ki`; it was checked out and `Already up to date`; `ios/App/App.xcodeproj` present |
+| A3 | `added 100 packages`, `found 0 vulnerabilities`, no `ERR!` |
+| A4 | `Copying web assets from app to ios/App/App/public`, `Found 2 Capacitor plugins for ios: @capacitor/preferences@8.0.1, @capacitor/app@8.1.2`, `Sync finished` |
+| A5 | Xcode 27.2 (27B52) opened the workspace; `capacitor-swift-pm` resolved at 8.6.3 |
+| B1–B2 | Signed with the free Personal Team; bundle ID unchanged; no errors |
+| C | `xcodebuild` Debug for the iPhone: `** BUILD SUCCEEDED **` (one benign warning: `Metadata extraction skipped, no AppIntents.framework dependency found`); installed and launched with `xcrun devicectl`; C4 not needed |
+| D1 | **Pass**: footer reads "Deck Lab 0.2.0 · ios app · native HTTP on" (screenshot) |
+| D2 | About **5 seconds** (owner's timing) |
+| D3–D8 | **Pass** (owner) |
+
+Open item from this run: ISS-10 (uncommitted Xcode project changes, including the deployment target). See `01_DLAB_Project_Control.md` §7.
+
+To rebuild from Terminal instead of pressing ▶ (replace the device id with yours from `xcrun devicectl list devices`):
+```bash
+cd ios/App && xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination 'id=<DEVICE-UDID>' -allowProvisioningUpdates build
+```
