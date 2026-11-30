@@ -27,12 +27,13 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 
 ## Open gates (blocking DISCOVERED → PROPOSED)
 
-1. Owner decisions 1–5 in the Foundation Review (option A/B/C, single-file rule, website role, AI layer, build 19 merge).
+1. Rewrite the requirements register against O1–O5 and produce the re-foundation design (module map plus contracts), for owner approval.
 2. Confirm the current WotC bracket rules on WotC's own page (tutor rule, Bracket 3 combo rule).
+3. Cloud network access to the card-data hosts, so the engine can be tested against live data (environment request).
 
 ## Next action
 
-**Owner:** Answer the Foundation Review decisions. **AI then:** rewrites the requirements register against O1–O5 and, if B is chosen, writes the re-foundation design (module map plus contracts) for approval. **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
+**AI:** Write the requirements register (O1–O5) and the re-foundation design for owner approval. Decisions D-14–D-19 are recorded. **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
 
 ## Fresh-session handoff prompt
 
