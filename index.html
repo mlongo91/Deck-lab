@@ -78,7 +78,7 @@
   <div class="between" style="margin-bottom:14px">
     <div>
       <h1>Commander Deck Lab</h1>
-      <div class="sub" style="margin:2px 0 0">Legality, bracket, win paths, and upgrades — live Scryfall data</div><div class="sub" style="margin:2px 0 0;color:var(--gold);font-size:11px">build 17 · categorized upgrades + rules-verified commander eligibility</div>
+      <div class="sub" style="margin:2px 0 0">Legality, bracket, win paths, and upgrades — live Scryfall data</div><div class="sub" style="margin:2px 0 0;color:var(--gold);font-size:11px">build 18 · Archidekt link import + MTGO/Moxfield commander fix</div>
     </div>
     <div id="cmdrBox" style="text-align:right"></div>
   </div>
@@ -88,8 +88,8 @@
 
   <div id="inputScreen">
     <div class="panel">
-      <h2>Paste a decklist</h2>
-      <div class="sub">Plain text, or a Moxfield / Archidekt export. Set codes, collector numbers, and category tags are ignored. Mark your commander with <b>*CMDR*</b> if you like.</div>
+      <h2>Paste a decklist or deck link</h2>
+      <div class="sub">Plain text, a Moxfield / Archidekt export, or an Archidekt deck link. Set codes, collector numbers, and category tags are ignored. Mark your commander with <b>*CMDR*</b> if you like.</div>
       <textarea id="deckInput" placeholder="1 Zimone, Infinite Analyst *CMDR*&#10;1 Sol Ring&#10;1 Cultivate&#10;..."></textarea>
       <div class="row" style="margin-top:10px">
         <button class="primary" id="analyzeBtn">Analyze deck</button>
@@ -160,8 +160,11 @@ const S = {
 /* -------------------------- decklist parse ------------------------ */
 function parseDecklist(text){
   const out=[]; let section="main";
-  for (let raw of (text||"").split(/\r?\n/)){
-    let line = raw.trim(); if(!line) continue;
+  const lines=(text||"").split(/\r?\n/);
+  const trailingCmdr = mtgoCommanderBlock(lines);
+  for (let li=0; li<lines.length; li++){
+    let line = lines[li].trim(); if(!line) continue;
+    if(li===trailingCmdr.start) section="commander";
     if(line.startsWith("//")){
       section = /commander/i.test(line) ? "commander" : /sideboard|maybe/i.test(line) ? "side" : "main";
       continue;
@@ -174,10 +177,99 @@ function parseDecklist(text){
     name = name.replace(/\*[^*]*\*/g,"").replace(/\[[^\]]*\]/g,"")
                .replace(/\([^)]*\)\s*[\w-]*/g,"").replace(/\s*<[^>]*>/g,"")
                .replace(/\s{2,}/g," ").trim().replace(/[,;]$/,"");
+    // MTGO-style split/double-faced names ("Wear/Tear") -> Scryfall's "Wear // Tear"
+    name = name.replace(/\s*\/{1,2}\s*/g," // ");
     if(!name) continue;
     out.push({qty:parseInt(m[1],10), name, commander:isC||section==="commander", side:section==="side"});
   }
   return out.filter(e=>!e.side);
+}
+
+/* MTGO / Moxfield download layout: main deck, blank line, "SIDEBOARD:",
+   sideboard, blank line, then the commander(s) alone as the last block.
+   Returns {start} = line index where that last block begins, or -1. */
+function mtgoCommanderBlock(lines){
+  const none={start:-1};
+  const sb = lines.findIndex(l=>/^\s*sideboard\s*:?\s*$/i.test(l));
+  if(sb<0) return none;
+  let end=lines.length-1; while(end>sb && !lines[end].trim()) end--;
+  let start=end; while(start>sb && lines[start-1].trim()) start--;
+  if(start<=sb+1 || lines[start-1].trim()) return none;        // needs a blank line before it
+  if(!lines.slice(sb+1,start).some(l=>l.trim())) return none;  // a real sideboard must sit between
+  const block=lines.slice(start,end+1).map(l=>l.trim());
+  if(block.length<1 || block.length>2) return none;           // 1 commander or 2 partners
+  if(!block.every(l=>/^1\s*[xX]?\s+\S/.test(l))) return none; // each exactly one copy
+  return {start};
+}
+
+/* ------------------------- import router -------------------------- */
+/* Contract: every source is converted to plain decklist text that
+   parseDecklist() accepts. See governance/01_DLAB_Project_Control.md §5. */
+const MOXFIELD_GUIDE = "Moxfield doesn\u2019t let other apps read its decks directly. "
+  + "In Moxfield, open the deck \u2192 More \u2192 Export \u2192 Copy for Moxfield (or Copy Plain Text), then paste it here.";
+
+function detectDeckSource(text){
+  const t=(text||"").trim();
+  if(/\n/.test(t) || !/^https?:\/\//i.test(t)) return {kind:"text"};
+  let m = t.match(/^https?:\/\/(?:www\.)?archidekt\.com\/(?:api\/)?decks\/(\d+)/i);
+  if(m) return {kind:"archidekt", id:m[1]};
+  if(/^https?:\/\/(?:www\.)?moxfield\.com\/decks\//i.test(t)) return {kind:"moxfield"};
+  return {kind:"unsupported"};
+}
+
+function archidektToText(d){
+  if(!d || !Array.isArray(d.cards)) throw new Error("Archidekt returned something that isn\u2019t a deck.");
+  if(d.private) throw new Error("That Archidekt deck is private. Make it public in Archidekt, or use Export and paste the list.");
+  const cats={}; (d.categories||[]).forEach(c=>{ cats[c.name]=c; });
+  const lines=[];
+  for(const e of d.cards){
+    if(e.deletedAt) continue;
+    const name = e.card && e.card.oracleCard && e.card.oracleCard.name;
+    if(!name || !(e.quantity>0)) continue;
+    const ec = e.categories||[];
+    const isC = ec.some(n=>cats[n] && cats[n].isPremier);
+    const primary = cats[ec[0]];
+    if(!isC && primary && primary.includedInDeck===false) continue;   // maybeboard / sideboard
+    lines.push(e.quantity+" "+name+(isC?" *CMDR*":""));
+  }
+  if(!lines.length) throw new Error("That Archidekt deck has no cards.");
+  return lines.join("\n");
+}
+
+async function fetchArchidekt(id){
+  const target="https://archidekt.com/api/decks/"+id+"/";
+  const routes=[target,
+    "https://corsproxy.io/?url="+encodeURIComponent(target),
+    "https://api.allorigins.win/raw?url="+encodeURIComponent(target)];
+  let lastStatus=0;
+  for(const url of routes){
+    try{
+      const r=await fetch(url);
+      if(r.status===404) throw Object.assign(new Error("Archidekt couldn\u2019t find that deck. Check the link, or whether it was deleted."),{final:true});
+      if(!r.ok){ lastStatus=r.status; continue; }
+      return archidektToText(await r.json());
+    }catch(e){ if(e.final || /private|no cards|isn\u2019t a deck/.test(e.message)) throw e; }
+  }
+  throw new Error("Couldn\u2019t reach Archidekt"+(lastStatus?" (HTTP "+lastStatus+")":"")+". Check your connection, or use Archidekt\u2019s Export and paste the list.");
+}
+
+/* Resolve any supported input to decklist text. Never leaves a half-loaded deck:
+   on any failure it throws, and loadDeck() is not called. */
+async function resolveDeckInput(text){
+  const src=detectDeckSource(text);
+  if(src.kind==="text") return text;
+  if(src.kind==="moxfield") throw new Error(MOXFIELD_GUIDE);
+  if(src.kind==="unsupported") throw new Error("Deck Lab can import Archidekt links, or a pasted list from any site.");
+  busy("Fetching deck from Archidekt\u2026");
+  return await fetchArchidekt(src.id);
+}
+
+async function importAndLoad(raw){
+  try{
+    const text = await resolveDeckInput(raw);
+    if(text!==raw) document.getElementById("deckInput").value = text;   // so Save stores the real list
+    await loadDeck(text);
+  }catch(e){ err(e.message); }
 }
 
 /* ------------------------- scryfall access ------------------------ */
@@ -1445,7 +1537,7 @@ document.addEventListener("click", async ev=>{
   const t = ev.target.closest("button, .card-row, .card-link");
   if(!t) return;
 
-  if(t.id==="analyzeBtn"){ loadDeck(document.getElementById("deckInput").value); return; }
+  if(t.id==="analyzeBtn"){ importAndLoad(document.getElementById("deckInput").value); return; }
   if(t.id==="settingsBtn"||t.id==="settingsBtn2"){ showSettings(); return; }
   if(t.dataset && t.dataset.tab){ S.tab=t.dataset.tab; render(); return; }
   if(t.dataset && t.dataset.card){ showCard(t.dataset.card); return; }
