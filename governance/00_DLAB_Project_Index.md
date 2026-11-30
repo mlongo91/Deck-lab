@@ -6,7 +6,7 @@
 | Owner | Repo owner (`mlongo91`) — accountable human owner |
 | Governing framework | AI-Assisted Project Development Framework v1.0 (29 Nov 2026) |
 | Project class | Lightweight / personal → **Team operational at App Store submission** |
-| Current state | **APPROVED** (entered 30 Nov 2026; D-09, D-10) |
+| Current state | **DISCOVERED (re-baselining)**: the owner restated the objectives on 30 Nov 2026. Earlier approvals D-09/D-10 are suspended pending the Foundation Review decision |
 | Web app baseline | **build 18** on `main` ("Archidekt link import + MTGO/Moxfield commander fix"). Pages deploy **confirmed live** (E-05). **Build 19** (Archidekt diagnostics + export fallback) prepared on branch |
 | Latest iOS release | none |
 | App identity | Deck Lab · `io.github.mlongo91.decklab` · free Personal Team (D-07, D-08) |
@@ -17,6 +17,7 @@
 | Artifact | Location | Status |
 |---|---|---|
 | Project Index (this file) | `governance/00_DLAB_Project_Index.md` | active |
+| Foundation Review (objectives O1–O5, code review, options) | `governance/02_DLAB_Foundation_Review.md` | active, v1.0 |
 | Project Control (charter, baseline, requirements, architecture, decisions, issues, tests, working agreement) | `governance/01_DLAB_Project_Control.md` | active, v0.4 |
 | App source of truth | `index.html` (repo root) | build 18 on `main` (PR #1, merged 30 Nov 2026) |
 | Repo technical notes | `CLAUDE.md` | active |
@@ -24,15 +25,14 @@
 
 Note: this repo is published by GitHub Pages, so these governance files are publicly readable. Never put secrets, keys or personal data in them.
 
-## Open gates (blocking APPROVED → DESIGNED)
+## Open gates (blocking DISCOVERED → PROPOSED)
 
-1. **ISS-02:** Archidekt links don't work on the website (CORS). Build 19 (better error + export fallback) awaits the owner's go-ahead to merge. Direct links are planned for the iOS app.
-2. **R-03** Whether a free Personal Team can use App Groups (needed by the share extension); checked at the first Mac build.
-3. Optional, owner: send the Moxfield API-access request (draft in session chat, 30 Nov 2026).
+1. Owner decisions 1–5 in the Foundation Review (option A/B/C, single-file rule, website role, AI layer, build 19 merge).
+2. Confirm the current WotC bracket rules on WotC's own page (tutor rule, Bracket 3 combo rule).
 
 ## Next action
 
-**Owner:** Approve merging build 19, and test pasting the Moxfield Wyleth download text on the live site (expect 100 cards, Wyleth as commander). **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
+**Owner:** Answer the Foundation Review decisions. **AI then:** rewrites the requirements register against O1–O5 and, if B is chosen, writes the re-foundation design (module map plus contracts) for approval. **AI then:** records T-04 live and prepares the Capacitor setup package for the Mac.
 
 ## Fresh-session handoff prompt
 

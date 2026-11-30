@@ -131,6 +131,7 @@ Expected result for the fixture: 80 entries, total quantity **100**, commander *
 | D-09 | 30 Nov 2026 | **§5 architecture approved** by the owner (closes D-PENDING-01) | — | — |
 | D-11 | 30 Nov 2026 | On the **website**, Archidekt is tried directly first, then through the same two public CORS relays EDHREC already uses. In the app, native HTTP makes the relays unnecessary (AI technical choice; reversible) | Archidekt's CORS policy toward github.io is [U]; matches the existing EDHREC pattern | Website without Archidekt link import |
 | D-12 | 30 Nov 2026 | **Release:** owner authorized merging build 18 to `main` (PR #1, merge commit `d7910ac`) | Ships the ISS-01 fix to web users | Holding build 18 on the branch |
+| D-13 | 30 Nov 2026 | Owner restated objectives O1–O5 and reopened the foundation decision. Project returns to DISCOVERED; D-09 (architecture) and D-10 (Moxfield) are suspended until the review decisions are made | Framework §5: a gate must be re-met after material scope change | — |
 | D-10 | 30 Nov 2026 | Moxfield handled by **option (a)**: the app recognizes a Moxfield link and guides the user to Moxfield's text export. API access is requested separately; the AI drafts the request and the owner sends it. Inferred from the owner's reply, which asked how to request access and included a recording of the export flow | Moxfield blocks API clients (E-01) | (b) defer; (c) bypass Cloudflare, rejected |
 
 ## 7. Issue / lesson log
