@@ -87,7 +87,7 @@ Every candidate goes through `validate()`: legal, inside the color identity, not
 
 - `http.js` detects Capacitor and calls `CapacitorHttp.request` (no CORS in the app); in the browser it uses `fetch`. It sends `User-Agent: DeckLab/<version>`.
 - Storage: Capacitor Preferences in the app, `localStorage` in the browser.
-- Share extension: a small Swift target. It stores shared text or URLs through an App Group, or a `decklab://import?…` link if App Groups aren't available on a free Personal Team (R-03), then opens the app. `share.js` reads it on launch and resume.
+- Share extension (built, D-25): a small Swift target (`ios/App/ShareExtension/`). It turns shared text (3+ lines) or a web link into `decklab://import?text=…` / `?url=…` and opens the app; `share.js` (`deckFromLink`) reads it on launch and resume. If the app can't be opened, the deck is copied to the clipboard. No App Group is used (R-03 closed; see R-09).
 
 ## 6. Testing (cloud first, device last)
 
@@ -116,7 +116,7 @@ Reference decks: the owner's Wyleth (Voltron, Moxfield), Lathril (Elves, Archide
 
 | ID | Item | Plan |
 |---|---|---|
-| R-03 | App Groups on a free Personal Team | Fallback via a `decklab://` link (§5) |
+| R-03 | App Groups on a free Personal Team | **Closed**: not needed (D-25) |
 | R-05 | Spellbook `bracketTag` letters undocumented; R ≈ Bracket 4 inferred (E-10), E/P/S unmapped | Show our result first, with Spellbook's letter as a second opinion |
 | R-06 | **Closed (E-09):** 26 roles mapped to verified tags; text fallback for token makers and new cards | — |
 | R-07 | API terms (EDHREC and Spellbook have no published public API terms [U]) | Credit sources, cache politely, low request volume; ask both if the App Store release goes ahead |

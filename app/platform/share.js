@@ -4,6 +4,16 @@
 
 import { listen } from "./native.js";
 
+/** decklab://import?text=<decklist> or ?url=<deck link>, as built by the share extension (M6b). */
+export function deckFromLink(link){
+  try {
+    const u = new URL(link);
+    if (u.protocol !== "decklab:") return null;
+    const v = u.searchParams.get("text") || u.searchParams.get("url");
+    return v && v.trim() ? v : null;
+  } catch { return null; }
+}
+
 export function onIncomingDeck(handler){
   const q = new URLSearchParams(location.search).get("import");
   if (q) setTimeout(() => handler(q), 0);
@@ -11,7 +21,7 @@ export function onIncomingDeck(handler){
     listen("App", "appUrlOpen", ev => {
       try {
         const u = new URL(ev.url);
-        if (u.protocol === "decklab:"){ const v = u.searchParams.get("text") || u.searchParams.get("url"); if (v) handler(v); }
+        if (u.protocol === "decklab:"){ const v = deckFromLink(ev.url); if (v) handler(v); }
         // "Open in Deck Lab" from Files/Mail: iOS copies the file into the app's Inbox and opens a file:// URL.
         else if (u.protocol === "file:"){
           const src = globalThis.Capacitor && globalThis.Capacitor.convertFileSrc ? globalThis.Capacitor.convertFileSrc(ev.url) : ev.url;

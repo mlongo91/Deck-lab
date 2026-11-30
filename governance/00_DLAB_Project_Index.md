@@ -6,7 +6,7 @@
 | Owner | Repo owner (`mlongo91`) — accountable human owner |
 | Governing framework | AI-Assisted Project Development Framework v1.0 (29 Nov 2026) |
 | Project class | Lightweight / personal → **Team operational at App Store submission** |
-| Current state | **APPROVED** (D-20, D-22). **M1–M5 BUILT + TESTED in the cloud; M5 screens approved.** **M6 PASSED on the owner's iPhone 16 Pro (30 Nov 2026, E-12)**: Parts A–C done, device checks D1–D8 passed (see `05_DLAB_M6_Mac_Guide.md` § Results). 60 offline + 12 live tests |
+| Current state | **APPROVED** (D-20, D-22). **M1–M5 BUILT + TESTED in the cloud; M5 screens approved.** **M6 PASSED on the owner's iPhone 16 Pro (30 Nov 2026, E-12)**: Parts A–C done, device checks D1–D8 passed (see `05_DLAB_M6_Mac_Guide.md` § Results). **M6b share extension PASSED on device (E-13, D-25)**: Share → Deck Lab works from Safari and Notes. 60 offline + 12 live tests |
 | Web app baseline | **build 18** on `main` ("Archidekt link import + MTGO/Moxfield commander fix"). Pages deploy **confirmed live** (E-05). **Build 19** (Archidekt diagnostics + export fallback) prepared on branch |
 | Latest iOS release | none (Debug build 0.2.0 side-loaded with a free Personal Team, 30 Nov 2026; expires after 7 days) |
 | App identity | Deck Lab · `io.github.mlongo91.decklab` · free Personal Team (D-07, D-08) |
@@ -31,12 +31,12 @@ Note: this repo is published by GitHub Pages, so these governance files are publ
 ## Open gates
 
 1. ~~M6 on the owner's Mac~~ **passed 30 Nov 2026** (E-12). ISS-10 closed by D-24: minimum iOS is now Xcode's recommended **iOS 17.0**.
-2. M6b: share extension (R-03: App Groups on a free Personal Team; fallback is the `decklab://` link, already registered).
+2. ~~M6b share extension~~ **passed 30 Nov 2026** (E-13). Hands off through the `decklab://` link (D-25), so R-03 (App Groups) is closed. New risk R-09: Apple may question how the extension opens the app.
 3. Open: R-05 (Spellbook E/P/S letters); no Spellslinger validation deck yet.
 
 ## Next action
 
-**AI next:** prepares M6b (share extension) and checks R-03 (App Groups on a free Personal Team). **Owner:** re-run Part C every 7 days to renew the free-team signature.
+**Next (owner to choose):** make Moxfield exports one tap (for example a "Paste from clipboard" button on the export guide, since Moxfield's Export only copies). Or move on to the App Store track (paid program, R-09 review risk). **Owner:** re-run Part C every 7 days to renew the free-team signature.
 
 ## Fresh-session handoff prompt
 

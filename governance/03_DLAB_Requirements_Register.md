@@ -29,6 +29,10 @@ Built and tested: **STY-01** (17 styles + Kindred in `styles.json`; validation 1
 
 Built and tested: **REC-01 to REC-07** (`engine/recommend.js`, `data/recommend.json`), IMP-03 at the engine/adapter level (`sources/archidekt.js`, live), and `app/pipeline.js` (sources → engine, failing gracefully). Evidence: `npm test` 56/56, `npm run test:live` 12/12, including end-to-end runs on the owner's Archidekt link and Moxfield text. REC-06 is proven by applying the suggested swaps and re-grading: both owner decks reach Bracket 2. NF-02 timing in the cloud: 4.8 s cold analysis plus 5.0 s cold recommendations; 0.4 s cached. Device timing is pending (M7).
 
+## Status after M6b (30 Nov 2026, owner's iPhone)
+
+Built: **IMP-05** through the share extension `ios/App/ShareExtension/` (D-25). Evidence (E-13): sharing from Safari (Archidekt link) and Notes (decklist) imports, on a cold start and with the app in the background. A shared Moxfield link reaches the app and shows the export guide (D-10). `npm test` 64/64.
+
 ## Status after M5 (30 Nov 2026, cloud)
 
 Built: the UI under `app/` (`index.html`, `ui/main.js`, `ui/dom.js`, `ui/styles.css`) and the platform layer (`platform/storage.js`: Preferences/localStorage for saved decks, IndexedDB for the cache, deck export/import; `platform/share.js`: the inbound-deck hook for M6). Screens: import (paste, open file, saved decks), commander picker (including partner pairs), and tabs for overview, legality (with CR citations), bracket (reasons, combos, Spellbook second opinion, caveats), style (confidence, evidence, EDHREC themes), improve (goal, target, style, budget → swaps/adds/cuts) and deck (grouped, with roles), plus a card sheet. The footer carries the Fan Content Policy notice and source credits (DAT-06).

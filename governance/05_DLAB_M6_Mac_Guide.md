@@ -120,3 +120,19 @@ To rebuild from Terminal instead of pressing ▶ (replace the device id with you
 ```bash
 cd ios/App && xcodebuild -project App.xcodeproj -scheme App -configuration Debug -destination 'id=<DEVICE-UDID>' -allowProvisioningUpdates build
 ```
+
+---
+
+## M6b: share extension (30 Nov 2026)
+
+Built on the Mac by the Claude Code session: target `ShareExtension` (`ios/App/ShareExtension/`, bundle ID `io.github.mlongo91.decklab.share`), embedded in the app. No extra signing steps were needed: Xcode registered the extension's ID under the free Personal Team automatically. The free-team 7-day renewal covers the extension too.
+
+| # | Check | Result |
+|---|---|---|
+| S1 | Safari → Archidekt deck → Share → Deck Lab | **Pass** |
+| S2 | Notes → decklist → Share → Deck Lab | **Pass** |
+| S3 | Moxfield deck → Share → Deck Lab | Link arrives; the Moxfield export guide shows (designed behavior, D-10; Moxfield blocks direct reads). Owner reported it as not working because nothing was imported |
+| S4 | S1 with Deck Lab force-quit first | **Pass** |
+| S5 | Share while Deck Lab is in the background | **Pass** |
+
+If Deck Lab isn't in a share sheet: tap **More** at the end of the app row and switch Deck Lab on.
