@@ -1,0 +1,132 @@
+# Deck Lab iOS — Project Control Document
+
+**Version:** 0.1 · **Status:** DISCOVERED · **Date:** 30 Nov 2026 · **Owner:** repo owner (`mlongo91`)
+
+This is the framework's combined control document, used because the project is *Lightweight / personal*. Split it into separate artifacts when the project becomes *Team operational* (at App Store submission, see D-04).
+
+Knowledge-state labels used below: **[F]** fact verified in this repo · **[I]** inference · **[U]** unverified claim needing evidence · **[A]** assumption · **[OQ]** open question.
+
+---
+
+## 1. Charter
+
+| Field | Entry |
+|---|---|
+| Problem | Deck Lab exists only as a web page. On iPhone, a deck can only be imported by copying the list and pasting it into a text box. You can't share a deck to Deck Lab from Moxfield, Archidekt, Safari or Files, and the app isn't in the App Store. |
+| Objective | Publish Deck Lab as a **free** iOS App Store app that imports a Commander deck from every common source and runs the same analysis as the web build. |
+| Users | The owner first; then the public, through the App Store. |
+| In scope | A native iOS shell around the existing `index.html`; import by paste, `.txt` file, Moxfield link, Archidekt link and the iOS share sheet; App Store submission. |
+| Out of scope | Android; iPad-specific layout (it runs, but isn't optimized); accounts or sync; any paid feature; a native rewrite (option C was rejected, see D-01); changes to analysis logic unless a requirement needs them. |
+| Constraints | `index.html` stays the single source of truth and the website must keep working (D-02). Free and non-commercial (D-03). iOS builds can only be made on the owner's Mac, because this cloud container runs Linux. |
+| Success measures | See the acceptance tests in §4. Headline measure: an App Store-approved build that imports a deck from each of the 5 sources on a real iPhone, with analysis output matching the web build for the same list. |
+
+## 2. Current-state baseline (verified 30 Nov 2026 against this repo)
+
+- **[F]** The web app is a single `index.html` file of about 95 KB with vanilla JS and no build step. It is on build 17.
+- **[F]** Import is paste-only, handled by `parseDecklist()` (`index.html:161`). It understands plain text and copied Moxfield/Archidekt exports, `//Commander` and section headers, `*CMDR*` markers, and it ignores the sideboard and maybeboard. There's no file, link or share-sheet import.
+- **[F]** Network calls: Scryfall (live, from the browser); `combos.json`, `combos3.json` and `edhrec/<slug>.json` loaded by **relative URL against `location.href`** (`index.html:336`, `:705`); EDHREC live and through CORS relays (`:692`); and an Anthropic API call (`:1034`) when the user has saved a key.
+- **[F]** State is kept in `localStorage`: saved decks, and the optional Anthropic key in `cdl_key`.
+- **[F]** The manifest and touch icon are inlined, so it can already be added to the Home Screen as a web app.
+- **[I]** In a native wrapper the page's origin becomes `capacitor://localhost`. Relative data URLs would then resolve to copies bundled inside the app, which go stale. The data base URL therefore has to be configurable (see REQ-APP-04).
+- **[U]** Whether GitHub Pages returns `Access-Control-Allow-Origin` for the data files. Native HTTP makes this question irrelevant (D-05).
+- **[U]** Moxfield's and Archidekt's deck endpoints. They couldn't be probed from this container because its network blocks outside hosts.
+
+## 3. Working agreement (project-specific)
+
+Follows framework §2–§3 in full. For this project specifically:
+- **AI decides:** wrapper tooling, file layout, the JS bridge design, parser changes, test harnesses and naming.
+- **Owner decides:** app name, icon, App Store listing text, anything that changes what the website does, any paid element, the response if Moxfield refuses API access, and every App Store submission.
+- **Truthfulness boundary:** this container can't build, sign or run iOS code. Any iOS artifact the AI produces is **prepared, not built**, until the owner reports an Xcode build or device result. Status labels must reflect that.
+- **Delivery format:** complete files and ordered Mac-side steps ("run X, expect Y, stop and report").
+- **Build stamp:** every shipped change to `index.html` bumps the build stamp, as CLAUDE.md requires. iOS builds use the matching build number as `CFBundleVersion`.
+
+## 4. Requirements register
+
+| ID | Requirement | Source | Status | Acceptance test |
+|---|---|---|---|---|
+| REQ-IMP-01 | Paste a decklist (current behavior) | owner | accepted | T-01 |
+| REQ-IMP-02 | Open a `.txt`/`.dek` decklist from Files, or via "Open in Deck Lab" | owner | accepted | T-02 |
+| REQ-IMP-03 | Paste or share a **Moxfield** deck URL and import it | owner | accepted, **feasibility OQ-02** | T-03 |
+| REQ-IMP-04 | Paste or share an **Archidekt** deck URL and import it | owner | accepted, feasibility [U] | T-04 |
+| REQ-IMP-05 | Receive a deck (text or URL) shared to Deck Lab from another app's share sheet | owner | accepted | T-05 |
+| REQ-IMP-06 | A failed import shows a specific reason (private deck, not found, offline, unsupported site) and never leaves a half-loaded deck | AI (framework §7.4) | proposed | T-06 |
+| REQ-APP-01 | The iOS app gives the same analysis results as web build N for the same list | owner | accepted | T-07 |
+| REQ-APP-02 | The website keeps working unchanged for web visitors | AI (D-02) | proposed | T-08 |
+| REQ-APP-03 | `index.html` is the only app-logic source; no forked copy | CLAUDE.md | accepted | review |
+| REQ-APP-04 | Data base URL is configurable: same-origin on the web, GitHub Pages URL in the app, with the bundled copy as an offline fallback | AI (§2 inference) | proposed | T-09 |
+| REQ-APP-05 | Saved decks survive app restarts and iOS storage cleanup | AI | proposed | T-10 |
+| REQ-APP-06 | The Anthropic key is stored in the iOS Keychain, not `localStorage`, inside the app | AI (security) | proposed | review |
+| REQ-LEG-01 | Show the Wizards of the Coast Fan Content Policy disclaimer in the app and in the store listing | external policy | accepted | review |
+| REQ-LEG-02 | Credit Scryfall; no Scryfall data behind a paywall; send a descriptive `User-Agent` and `Accept` header on native requests | external policy [U: confirm current Scryfall API terms] | proposed | review |
+| REQ-LEG-03 | App Store privacy label is accurate (no tracking; decks stored on the device only) | Apple | proposed | review |
+
+## 5. Architecture (PROPOSED, needs owner approval: D-PENDING-01)
+
+```
+index.html  (single source of truth; web + app)
+   │  detects  window.Capacitor  → app mode
+   ▼
+Capacitor iOS shell (ios/ — Xcode project, generated on the Mac)
+   ├─ WKWebView loads bundled index.html + bundled data snapshot
+   ├─ CapacitorHttp: fetch() goes native → no CORS (Scryfall, Spellbook,
+   │                 EDHREC, Moxfield, Archidekt, Pages data)
+   ├─ Document types: open .txt/.dek  → JS bridge → parseDecklist()
+   └─ Share Extension (small Swift target) → App Group → main app
+                                           → JS bridge → import router
+```
+
+| Component | Layer | Responsibility |
+|---|---|---|
+| `index.html` | logic + presentation | All analysis, parsing and UI, for both web and app |
+| Import router (new, inside `index.html`) | integration | Takes text, a URL or a file, works out the source, fetches it, and normalizes it to the input `parseDecklist()` expects |
+| Capacitor shell | integration | Hosts the page; provides native HTTP, file opening and the share bridge |
+| Share Extension (Swift) | integration | Receives a shared URL or text, hands it to the app through an App Group, then opens the app |
+| GitHub Actions data | data | Unchanged. The app fetches it live and falls back to a bundled snapshot |
+
+Key contract: the import router outputs plain decklist text in the format `parseDecklist()` already accepts. Every source converts to that one format, so the parser and analysis code stay unchanged.
+
+## 6. Decision & change log
+
+| ID | Date | Decision | Rationale | Alternatives rejected |
+|---|---|---|---|---|
+| D-01 | 30 Nov 2026 | Build option **B**: wrap the existing web app in a native shell | Reuses build 17; gets App Store distribution and the share sheet | A (a Home Screen web app can't receive shares), C (two codebases) |
+| D-02 | 30 Nov 2026 | `index.html` stays the shared source for web and app | Keeps the single-file design; avoids drift between web and app | Forking the code for the app |
+| D-03 | 30 Nov 2026 | The app is free and non-commercial | Required by the Fan Content Policy and Scryfall's terms | Paid or in-app purchases |
+| D-04 | 30 Nov 2026 | Treat as Lightweight now, Team operational at submission | Public users and Apple review raise the stakes | — |
+| D-05 | 30 Nov 2026 | Use Capacitor and CapacitorHttp for the wrapper (AI technical choice; reversible) | Native HTTP removes the CORS blocks that shaped the current data design; mature tooling; minimal Swift | Hand-written WKWebView app (more native code); Cordova (declining) |
+| D-06 | 30 Nov 2026 | Exception to framework §4.1: version numbers go inside the document, not in the filename | git keeps the version history; renaming files breaks links | Versioned filenames |
+| D-PENDING-01 | — | Approve the §5 architecture | needs the owner | — |
+
+## 7. Issue / lesson log
+
+| ID | Observation | Status |
+|---|---|---|
+| — | none yet | — |
+
+## 8. Risks & open questions
+
+| ID | Item | Owner | Consequence if unresolved |
+|---|---|---|---|
+| OQ-01 | Apple Developer Program enrollment | owner | No TestFlight or App Store; testing only on a cable-connected phone with a 7-day free provisioning profile |
+| OQ-02 | Moxfield has no public API and has restricted automated access before [U]. Permission may be required | owner (contact Moxfield) / AI (spike) | REQ-IMP-03 might only work as "paste the exported text" |
+| OQ-03 | App name and bundle ID (e.g. `io.github.mlongo91.decklab`) | owner | Blocks Xcode project creation |
+| OQ-04 | Moving saved decks from the Safari Home Screen version into the app: storage is separate, so they won't carry over automatically | owner | Users lose saved decks unless an export/import feature is added |
+| R-01 | Apple guideline 4.2 ("minimum functionality") can reject apps that look like a web wrapper | AI | Mitigated by the share extension, file handling and offline data |
+| R-02 | Bundled data goes stale | AI | Mitigated by REQ-APP-04 (live fetch, bundled fallback) |
+
+## 9. Test & readiness tracker
+
+| Test | Scenario | Env | Status |
+|---|---|---|---|
+| T-01 | Paste a 100-card list, both a plain list and a Moxfield export | device | not run |
+| T-02 | Open a `.txt` deck from Files | device | not run |
+| T-03 | Moxfield URL: public, private, deleted | device | not run |
+| T-04 | Archidekt URL: public, private, deleted | device | not run |
+| T-05 | Share from Safari, the Moxfield app and Notes | device | not run |
+| T-06 | Offline, bad URL, unsupported site, empty file | device | not run |
+| T-07 | Same list analyzed on web and in the app gives identical output | device + web | not run |
+| T-08 | Website regression check after the app-mode changes | web | not run |
+| T-09 | Data loads live in the app; falls back to the bundled copy in airplane mode | device | not run |
+| T-10 | Saved decks persist after a force-quit and a device restart | device | not run |
+
+Harness-level tests (`node --check` and stubbed function tests, as described in CLAUDE.md) run in the cloud container before anything goes to the Mac.

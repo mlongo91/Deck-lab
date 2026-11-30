@@ -13,6 +13,12 @@ Live at **https://mlongo91.github.io/Deck-lab/**
 The repo name is `Deck-lab` (capital D). GitHub Pages URLs are
 case-sensitive — `deck-lab` 404s.
 
+## iOS app project (governed)
+
+Work on the iOS app (Capacitor wrapper around `index.html`) follows the
+AI-Assisted Project Development Framework. Start at
+`governance/00_DLAB_Project_Index.md` before changing anything for it.
+
 ## File map
 
 - `index.html` — the entire app. HTML, CSS, and JS in one file, vanilla JS,
