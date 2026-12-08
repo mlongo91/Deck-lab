@@ -27,7 +27,7 @@ test("STY-04/05: owner's Lathril → Kindred (Elves) first, Go-wide second", () 
   }
 });
 
-test("STY-01 validation on 17 EDHREC average decks, deck evidence only (no EDHREC prior)", () => {
+test("STY-01 validation on 18 EDHREC average decks, deck evidence only (no EDHREC prior)", () => {
   const dir = new URL("./fixtures/average/", import.meta.url);
   let top1 = 0, n = 0; const misses = [];
   for (const f of readdirSync(dir)){
@@ -40,9 +40,9 @@ test("STY-01 validation on 17 EDHREC average decks, deck evidence only (no EDHRE
     if (ids[0] === fx.expect) top1++;
     if (!ids.slice(0, 2).includes(fx.expect)) misses.push(fx.deck.commanders[0].name + " expected " + fx.expect + " got " + ids.join(","));
   }
-  assert.equal(n, 17);
+  assert.equal(n, 18);
   assert.deepEqual(misses, [], "every expected style is in the top two");
-  assert.ok(top1 >= 12, "top-1 accuracy regressed: " + top1 + "/" + n);
+  assert.ok(top1 >= 13, "top-1 accuracy regressed: " + top1 + "/" + n);
 });
 
 test("styles are labelled and bounded", () => {

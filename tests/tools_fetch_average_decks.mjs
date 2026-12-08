@@ -10,7 +10,7 @@ import { existsSync } from "node:fs";
 
 export const VALIDATION = [
   ["Uril, the Miststalker", "voltron"], ["Jetmir, Nexus of Revels", "go-wide"], ["Teysa Karlov", "aristocrats"],
-  ["Ezuri, Claw of Progress", "counters"], ["Mizzix, the Izzet Mastermind", "spellslinger"], ["Chainer, Dementia Master", "reanimator"],
+  ["Ezuri, Claw of Progress", "counters"], ["Talrand, Sky Summoner", "spellslinger"], ["Chainer, Dementia Master", "reanimator"],
   ["Tatyova, Benthic Druid", "landfall"], ["Jhoira, Weatherlight Captain", "artifacts"], ["Sythis, Harvest's Hand", "enchantress"],
   ["Grand Arbiter Augustin IV", "stax"], ["Baral, Chief of Compliance", "control"], ["Phelddagrif", "group-hug"],
   ["Phenax, God of Deception", "mill"], ["Oloro, Ageless Ascetic", "lifegain"], ["Selvala, Heart of the Wilds", "big-mana"],

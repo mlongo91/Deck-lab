@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { detectSource, archidektToDeck, importText, ImportError } from "../app/engine/importers.js";
+import { detectSource, archidektToDeck, importText, ImportError, assertLooksLikeDeck } from "../app/engine/importers.js";
 import { deckSize } from "../app/engine/parse.js";
 import { fixture } from "./helpers.js";
 
@@ -45,4 +45,11 @@ test("detectSource", () => {
 
 test("importText rejects input with no cards", () => {
   assert.throws(() => importText("----\n"), e => e.code === "no-cards");
+});
+
+test("T-06: a text file that isn't a decklist is rejected with a clear message", () => {
+  assert.throws(() => assertLooksLikeDeck(["Milk", "Eggs", "Bread"], ["Milk", "Eggs", "Bread"]), e => e.code === "not-a-deck" && /any of the card names/.test(e.message));
+  assert.throws(() => assertLooksLikeDeck(["Sol Ring", "Milk", "Eggs", "Bread"], ["Milk", "Eggs", "Bread"]), e => /most/.test(e.message));
+  assert.doesNotThrow(() => assertLooksLikeDeck(["Sol Ring", "Llanowar Elves", "Typo Card"], ["Typo Card"]), "a few typos are fine");
+  assert.doesNotThrow(() => assertLooksLikeDeck(["Sol Ring"], []));
 });

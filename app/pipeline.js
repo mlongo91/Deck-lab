@@ -3,7 +3,7 @@
 //   recommendFor(session, goal)  → Recs (C-REC-01)
 // Failures of optional sources (Spellbook, EDHREC) degrade gracefully and are reported in session.warnings.
 
-import { detectSource, importText, archidektToDeck, ImportError, MOXFIELD_GUIDE } from "./engine/importers.js";
+import { detectSource, importText, archidektToDeck, ImportError, MOXFIELD_GUIDE, assertLooksLikeDeck } from "./engine/importers.js";
 import { analyze } from "./engine/analyze.js";
 import { eligibleCommander } from "./engine/rules.js";
 import { roleIndex } from "./engine/roles.js";
@@ -49,6 +49,7 @@ export async function analyzeInput(input, opts = {}){
   step("Looking up cards on Scryfall…");
   const names = [...deck.commanders, ...deck.main, ...(deck.companion ? [deck.companion] : [])].map(e => e.name);
   const { cards, notFound } = await fetchCards(names, opts);
+  assertLooksLikeDeck(names, notFound);
   const warnings = [];
   if (notFound.length) warnings.push("Scryfall didn’t recognize: " + notFound.join(", "));
   step("Checking combos and bracket…");

@@ -52,3 +52,13 @@ export function importText(text){
     throw new ImportError("no-cards", "No cards found. Lines should look like: 1 Sol Ring");
   return deck;
 }
+
+/** After the Scryfall lookup: reject input that isn't really a decklist (e.g. a random text file).
+ *  Throws if no names were recognized, or fewer than half of them. */
+export function assertLooksLikeDeck(names, notFound){
+  const total = new Set(names).size, missing = new Set(notFound).size, known = total - missing;
+  if (total && (known === 0 || known < total / 2)){
+    const sample = [...new Set(notFound)].slice(0, 4).join(", ");
+    throw new ImportError("not-a-deck", "This doesn’t look like a decklist: Scryfall didn’t recognize " + (known === 0 ? "any" : "most") + " of the card names (" + sample + (missing > 4 ? ", …" : "") + ").");
+  }
+}
